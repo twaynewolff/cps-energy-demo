@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-17T17:48:45.798Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-17T17:49:32.494Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "capfix",
+          "at": "2026-12-17T17:59:45.366Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-17T18-56-46-491Z",
+          "at": "2026-12-17T18:57:28.866Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-17T18-57-42-772Z",
+          "at": "2026-12-17T18:58:00.728Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T19-41-09-870Z",
+          "at": "2026-12-17T19:42:32.853Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T21-09-13-389Z",
+          "at": "2026-12-17T21:10:26.914Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel/height pass on published origin; MISSING 2 = mobile-bar header links served inside <header> on EDS (chrome) vs outside the landmark live — documented content override",
+          "at": "2026-12-17T21:10:35.493Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

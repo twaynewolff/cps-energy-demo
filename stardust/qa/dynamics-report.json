@@ -1,0 +1,70 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-17T21:40:19.481Z",
+  "origin": "https://main--b58953e7--aemcoder.aem.page",
+  "parity": "stardust/dynamics/parity.json"
+ },
+ "results": [
+  {
+   "feature": "header site search",
+   "id": "s-site-search",
+   "class": "S",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × form[role=search][action$=\"/content/corporate/en/search.html\"] input[name=q] (min 3)",
+   "thirdParty": "",
+   "ms": 2065,
+   "environmentLimit": "source search backend is reCAPTCHA-gated (500 to the automated browser), so the results page itself is not replayed"
+  },
+  {
+   "feature": "header site search",
+   "id": "s-site-search",
+   "class": "S",
+   "status": "done",
+   "type": "fetch-json",
+   "pass": true,
+   "detail": "200 · 7 rows · keys columns,data,offset,limit,total,:type",
+   "thirdParty": "",
+   "ms": 2104,
+   "environmentLimit": "source search backend is reCAPTCHA-gated (500 to the automated browser), so the results page itself is not replayed"
+  },
+  {
+   "feature": "YouTube video (About Us intro)",
+   "id": "v-youtube",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: true · no <video> · playback requests 9 (ok)",
+   "thirdParty": "www.youtube.com:200×7 fonts.gstatic.com:200×1 static.doubleclick.net:200×1 googleads.g.doubleclick.net:302×1 googleads.g.doubleclick.net:200×1 www.google.com:200×1 i.ytimg.com:200×1 www.gstatic.com:200×1 yt3.ggpht.com:200×1 www.youtube.com:204×2 jnn-pa.googleapis.com:200×1",
+   "ms": 5548,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Manage My Account sign-in forms",
+   "id": "f-login",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × input#username, input[type=password] (min 2)",
+   "thirdParty": "",
+   "ms": 2230,
+   "environmentLimit": null
+  },
+  {
+   "feature": "no script errors on delivered pages",
+   "id": "pages-clean",
+   "class": "X",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 7 page(s)",
+   "thirdParty": "",
+   "ms": 14016,
+   "environmentLimit": null
+  }
+ ]
+}

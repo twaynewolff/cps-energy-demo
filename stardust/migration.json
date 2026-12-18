@@ -1,0 +1,186 @@
+{
+  "modules": [
+    {
+      "id": "candidate-cps-card-teaser",
+      "description": "image-on-top shadow card: image, title, body, CTA",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-html",
+          "selector": ".cps-card.img-on-top"
+        },
+        {
+          "slug": "en-customer-support-html",
+          "selector": ".cps-card.img-on-top"
+        },
+        {
+          "slug": "en-about-us-html",
+          "selector": ".cps-card.img-on-top"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-icon-tile",
+      "description": "gray stepbox tile: icon + label link",
+      "slots": [
+        {
+          "name": "icon",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "label",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-html",
+          "selector": ".stepbox .gray-tile"
+        },
+        {
+          "slug": "en-about-us-html",
+          "selector": ".stepbox .gray-tile"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-link-list",
+      "description": "orange-headed childNav link list",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "links",
+          "type": "link[]",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-my-home-html",
+          "selector": ".listdynamic .childNav"
+        },
+        {
+          "slug": "en-my-business-html",
+          "selector": ".listdynamic .childNav"
+        },
+        {
+          "slug": "en-customer-support-html",
+          "selector": ".listdynamic .childNav"
+        },
+        {
+          "slug": "en-about-us-html",
+          "selector": ".listdynamic .childNav"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-title-bar",
+      "description": "dark-blue heading banner",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-my-business-html",
+          "selector": ".heading-banner.bg-dark-blue"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-image-tile",
+      "description": "titled image tile with overlay link",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-my-business-html",
+          "selector": ".heroimage .t2-banner"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-icon-card",
+      "description": "centered icon card with title, text, link",
+      "slots": [
+        {
+          "name": "icon",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-construction-and-renovation-html",
+          "selector": ".cps-card"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

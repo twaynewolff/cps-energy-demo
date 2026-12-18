@@ -1,0 +1,67 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "en-html",
+        "en-my-home-html",
+        "en-my-business-html",
+        "en-about-us-html",
+        "en-work-with-us-html",
+        "en-construction-and-renovation-html"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-17T18:06:05Z",
+      "endedAt": "2026-12-17T18:07:00Z",
+      "verdict": "plan: 7 in scope — Path A 6 (approved archetypes, gated 1440+360 pass), Path A' 1 (en-customer-support-html of en-my-business-html, renders inside C-deliver after C-archetype en-my-business-html), Path B 0; pagemap 7 entries, 0 collisions",
+      "plan": {
+        "pathA": [
+          "en-html",
+          "en-my-home-html",
+          "en-my-business-html",
+          "en-about-us-html",
+          "en-work-with-us-html",
+          "en-construction-and-renovation-html"
+        ],
+        "pathAPrime": {
+          "en-customer-support-html": "en-my-business-html"
+        },
+        "pathB": [],
+        "deferred": {
+          "en-customer-support-html": "render cluster after unit C-archetype en-my-business-html is done (Stardust 0.27.0, #126)"
+        },
+        "gatedArchetypePrecondition": "pass — every archetype pass:true at 1440 and 360 (stardust/replica/progress.json)",
+        "dynamicFeatures": "stardust/dynamic-features.md present"
+      }
+    },
+    "archetypes": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "en-html",
+        "en-my-home-html",
+        "en-my-business-html",
+        "en-about-us-html",
+        "en-work-with-us-html",
+        "en-construction-and-renovation-html"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-17T18:07:10Z",
+      "endedAt": "2026-12-17T18:07:35Z",
+      "verdict": "rendered 6, unchanged 0, refused 0, passthrough 0",
+      "note": "Path A archetypes only (rollout A input); sources are <slug>-main.html (<main> wrap, strict 2) — sibling en-customer-support-html deferred to C-deliver"
+    },
+    "render-en-my-business-html": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "en-my-business-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T18:57:46Z",
+      "endedAt": "2026-12-17T19:02:30Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0 — en-customer-support-html A′ sibling of en-my-business-html (variance probe exit 2: no title bar + cps-card teaser family → image-tile variants cards/teasers); state → migrated"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-12-17T17:32:10.126Z",
+        "reason": "Same-design replica: Roboto is the source site's captured brand face; register empty, no design changes permitted"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:32:10.133Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "helvetica",
+        "createdAt": "2026-12-17T17:44:16.227Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-about-us-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.233Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-construction-and-renovation-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.240Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.246Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-my-business-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.252Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-about-us-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.259Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-construction-and-renovation-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.265Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.272Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-my-business-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.278Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-about-us-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.287Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-construction-and-renovation-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.294Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/en-my-business-html-proposed.html"
+        ],
+        "createdAt": "2026-12-17T17:44:16.310Z",
+        "reason": "Same-design replica: measured from and mirrors the live source; any change needs an inconsistency-register entry (register empty)"
+      }
+    ]
+  }
+}

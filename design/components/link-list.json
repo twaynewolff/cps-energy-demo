@@ -1,0 +1,78 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "link-list",
+  "title": "Link list",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".link-list .link-list-title",
+      "description": "authored page h1, visually hidden (the banner image carries the title)"
+    },
+    {
+      "part": "hero",
+      "selector": ".link-list .link-list-hero",
+      "description": "optional banner image, block, max 1100px, 20px below"
+    },
+    {
+      "part": "columns",
+      "selector": ".link-list .link-list-cols",
+      "description": "flex row of columns, 32px gap (16px < 992), wraps to one column < 768"
+    },
+    {
+      "part": "column",
+      "selector": ".link-list .link-list-col",
+      "description": "33% column capped 360 / 290 / 226px by breakpoint, 100% < 768"
+    },
+    {
+      "part": "group-heading",
+      "selector": ".link-list .link-list-heading",
+      "description": "orange bar heading, 24px white text, 5px 10px padding"
+    },
+    {
+      "part": "items",
+      "selector": ".link-list .link-list-items",
+      "description": "unstyled link list, 14/18 text, rotated orange caret bullet (CSS)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "banner",
+      "type": "image"
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "of": [
+        {
+          "name": "groups",
+          "type": "list",
+          "of": [
+            {
+              "name": "heading",
+              "type": "text"
+            },
+            {
+              "name": "links",
+              "type": "list",
+              "of": [
+                {
+                  "name": "link",
+                  "type": "link"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

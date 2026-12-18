@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "promo-columns",
+  "title": "Promo columns",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "cols",
+      "selector": ".promo-columns .promo-columns-cols",
+      "description": "flex row of promo columns; wraps to one column below 768, gap 16 (32 from 992)"
+    },
+    {
+      "part": "col",
+      "selector": ".promo-columns .promo-columns-col",
+      "description": "one linked promo image, 50% wide capped 346/451/555 per breakpoint, 20px below"
+    },
+    {
+      "part": "heading",
+      "selector": ".promo-columns .promo-columns-heading",
+      "description": "centred 24px dark-blue title with #eee hairlines either side"
+    },
+    {
+      "part": "text",
+      "selector": ".promo-columns .promo-columns-text",
+      "description": "body copy, 13px navy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "promos",
+      "type": "image",
+      "description": "linked images, one cell per column"
+    },
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "text",
+      "type": "richtext"
+    }
+  ]
+}

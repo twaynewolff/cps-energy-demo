@@ -1,0 +1,158 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-17T18:08:00.719Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T18:08:00.719Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "en-my-business-html",
+    "en-customer-support-html",
+    "en-about-us-html",
+    "en-construction-and-renovation-html",
+    "en-html",
+    "en-my-home-html",
+    "en-work-with-us-html"
+  ],
+  "steps": [
+    {
+      "slug": "en-my-business-html",
+      "path": "/en/my-business",
+      "templateId": "en-my-business-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "title-bar",
+          "edsBlockName": "title-bar"
+        },
+        {
+          "id": "image-tile",
+          "edsBlockName": "image-tile"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-customer-support-html",
+      "path": "/en/customer-support",
+      "templateId": "en-my-business-html",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "title-bar",
+          "edsBlockName": "title-bar",
+          "convertedBy": "en-my-business-html"
+        },
+        {
+          "id": "image-tile",
+          "edsBlockName": "image-tile",
+          "convertedBy": "en-my-business-html"
+        }
+      ]
+    },
+    {
+      "slug": "en-about-us-html",
+      "path": "/en/about-us",
+      "templateId": "en-about-us-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "two-column",
+          "edsBlockName": "two-column"
+        },
+        {
+          "id": "video-embed",
+          "edsBlockName": "video-embed"
+        },
+        {
+          "id": "icon-tile",
+          "edsBlockName": "icon-tile"
+        },
+        {
+          "id": "row-tile",
+          "edsBlockName": "row-tile"
+        },
+        {
+          "id": "cps-card-teaser",
+          "edsBlockName": "cps-card-teaser"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-construction-and-renovation-html",
+      "path": "/en/construction-and-renovation",
+      "templateId": "en-construction-and-renovation-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "icon-card",
+          "edsBlockName": "icon-card"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-html",
+      "path": "/en",
+      "templateId": "en-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "home-hero",
+          "edsBlockName": "home-hero"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "cps-card-teaser",
+          "edsBlockName": "cps-card-teaser",
+          "convertedBy": "en-about-us-html"
+        },
+        {
+          "id": "icon-tile",
+          "edsBlockName": "icon-tile",
+          "convertedBy": "en-about-us-html"
+        }
+      ]
+    },
+    {
+      "slug": "en-my-home-html",
+      "path": "/en/my-home",
+      "templateId": "en-my-home-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "link-list",
+          "edsBlockName": "link-list"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-work-with-us-html",
+      "path": "/en/work-with-us",
+      "templateId": "en-work-with-us-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "promo-columns",
+          "edsBlockName": "promo-columns"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

@@ -1,0 +1,969 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-17T16:51:47.171Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "en-construction-and-renovation-html",
+  "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-17T16:51:47.171Z",
+  "finalUrl": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+  "title": "Construction & Renovation",
+  "description": "See the processes and tools below for your construction or renovation project.",
+  "og": {
+    "title": null,
+    "description": "See the processes and tools below for your construction or renovation project.",
+    "image": null,
+    "type": null
+  },
+  "headings": [],
+  "body": [
+    "Search",
+    "Español",
+    "Contact Us",
+    "Contact Us",
+    "Manage My Account",
+    "My Home My Home Savings Programs & Energy Tips Bill Estimator - Residential Energy Cost Calculator Energy Saving Tips Request Services for My Home Doing Business with Us Moving Safety Around My Home One Time Payment Payment and Assistance Programs New I Need Help with Payments I Need Help with Weatherization I Need Extra Time to Make Payments I Need Help Due to Special Circumstances Sustainable Tomorrow Energy Plan (STEP) New Home Efficiency Rebates Home Services Solar",
+    "My Business My Business My Business Energy Portal New Bill Estimator - Small Commercial Request Services for My Business Request a Meter Can School Pipe Testing Commercial Power Quality FAQs Manage My Properties Property Manager FAQs Energy2Business (E2B) Team Community Partnerships One Time Payment New Sustainable Tomorrow Energy Plan (STEP) New Rebates & Services Demand Response Solar",
+    "Construction & Renovation Construction & Renovation Large Load Customer Growth Step-by-Step Processes New Home Construction Underground Service Multi-Family Buildings New Home Construction Overhead Service New Commercial Construction Home Renovation Commercial Building Renovation Residential Subdivision Development Removal of Service Construction & Renovation Web Portal Online Tools and Information Start a New Project Track an Existing Request (no login needed) Pay an Invoice (no login needed) Construction Drawings Search Distribution Electric Material Specifications Search Electric Service Standards (Size 8.5 x 11) Electric Service Standards (Size 5.5 x 8.5) Gas Service Standards Service Applications Safety on the Job Natural Gas Excess Flow Valve Customer Notification Distributed Generation All Night Security Lights (ANSL) Request Pole Attachment Services Joint Trench Program Alternative Residential Meter Sockets Customer Construction Cost Underground Strategy",
+    "Work With Us Work With Us Procurement & Suppliers (Bids) Bid Opportunities Register as a Supplier Economic Development Materials Management Contract Services Career Center (Jobs) Benefits Overview (Employee & Retiree) Employee Benefits Overview Retiree Benefits Overview",
+    "Customer Support Customer Support Manage My Account (MMA) My Energy Portal Critical Load Outage Center Sign Up for CPS Energy Alerts What Should You Do During a Power Outage? Outage Causes Outage Tips Request Services for My Home Request Services for My Business Contact Us Appointments & Wait Times Schedule a call back Ways to Pay My Bill Service Center Locations Reconnection of Service (Self-Serve) Understanding Your CPS Energy Bill Automatic Payments Temporary Hardships Emergency Assistance Programs",
+    "About Us About Us Vision 2030 New Horizon 2050 Knowledge is Power Energizing Progress Together Rate Request Environment, Climate & Sustainability Newsroom Customer Terms & Conditions Programs & Services Electric Vehicles (EV) Sustainable Tomorrow Energy Plan (STEP) Evolve ERP Not-for-Profit Our History Board Meetings & Presentations Community Input Committee (CIC) Public Feedback Community Investment Company Financial Information Board of Trustees Senior Leadership CPS Energy Honors & Awards Rates Community Upcoming Events Give to REAP CPS Energy Angels Lakes & Parks Teacher & Student Resources Road Closures & Infrastructure Projects Overall Safety Beware of Scammers Call 811 Before You Dig Carbon Monoxide Poisoning Copper Theft Emergency Preparation & Safety Tips Gas Pilot Lighting Generator Safety Let's Prepare! (Winter Preparedness & Safety) Mylar Balloon & Kite Safety Natural Gas Safety Theft of Service Tree Trimming Safety Underground Transformer Box Safety Wildfire Safety & Mitigation",
+    "Latest Updates",
+    "Find the latest communications and information for construction and renovation projects and customers.",
+    "Step-by-Step Processes",
+    "See the step-by-step process for your Construction or Renovation project.",
+    "Construction & Renovation Web Portal",
+    "Initiate and track projects on the Construction & Renovation Web Portal, Track Existing Requests, or Pay an Invoice.",
+    "Online Tools and Information",
+    "Initiate and track projects on the Construction & Renovation Web Portal, Track Existing Requests, or Pay an Invoice.",
+    "Distributed Generation",
+    "Install a small-scale generation system on your home or business.",
+    "All Night Security Lights (ANSL) Request",
+    "CPS Energy has transitioned to LEDs as the new lighting standard for All Night Security Lights (ANSL). To request a new ANSL, complete our online form.",
+    "Pole Attachments",
+    "With a streamlined pole attachment process, we’re dedicated to partnering with companies to assist with speed-to-market processes for future technologies.",
+    "Joint Trench Program",
+    "CPS Energy works with our joint trench partners to share our underground trench space.",
+    "Alternative ResidentialMeter Sockets",
+    "CPS Energy is responding to global supply chain issues with temporary exceptions to our Standard Residential Meter Socket Specifications.",
+    "Customer Construction Costs (AKA Contribution in Aid of Construction (CIAC) )",
+    "Contributions from customers offset the cost of building electric and gas infrastructure to serve them.",
+    "Electric or Gas Emergency? Call 210-353-HELP (4357)",
+    "Billing or Service Questions? Residential 210-353-2222 Business 210-353-3333",
+    "Schedule a callback"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Español",
+      "href": "javascript:toggleLanguage('/content/corporate/en/construction-and-renovation', '/content/corporate/es')"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/content/corporate/en/customer-support/contact-us.html"
+    },
+    {
+      "label": "Manage My Account",
+      "href": "#"
+    },
+    {
+      "label": "Log In",
+      "href": null
+    },
+    {
+      "label": "Enroll My Account",
+      "href": "https://secure.cpsenergy.com/mma/existingCust.jsp"
+    },
+    {
+      "label": "Forgot Password?",
+      "href": "https://secure.cpsenergy.com/mma/resetPassword.jsp"
+    },
+    {
+      "label": "Ways to Pay",
+      "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=new-mainmobile"
+    },
+    {
+      "label": "Customer Assistance Programs",
+      "href": "https://www.cpsenergy.com/en/customer-support/customer-assist-programs.html"
+    },
+    {
+      "label": "Reconnect My Services",
+      "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill/reconnect-service.html"
+    },
+    {
+      "label": "Understand My Bill",
+      "href": "https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html"
+    },
+    {
+      "label": "Outage Center",
+      "href": "https://www.cpsenergy.com/en/customer-support/outage-center.html"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/content/corporate/en/customer-support/contact-us.html"
+    },
+    {
+      "label": "My Home",
+      "href": null
+    },
+    {
+      "label": "My Business",
+      "href": null
+    },
+    {
+      "label": "Construction & Renovation",
+      "href": null
+    },
+    {
+      "label": "Work With Us",
+      "href": null
+    },
+    {
+      "label": "Customer Support",
+      "href": null
+    },
+    {
+      "label": "About Us",
+      "href": null
+    },
+    {
+      "label": "Latest Updates >",
+      "href": "https://www.cpsenergy.com/en/construction-and-renovation/latest-updates.html"
+    },
+    {
+      "label": "Step-by-Step Process >",
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process.html"
+    },
+    {
+      "label": "Construction & Renovation Web Portal >",
+      "href": "https://secure.cpsenergy.com/crportal/#/sso"
+    },
+    {
+      "label": "Online Tools and Information >",
+      "href": "/content/corporate/en/construction-and-renovation/online-tools.html"
+    },
+    {
+      "label": "Distributed Generation >",
+      "href": "/content/corporate/en/construction-and-renovation/distributed-generation.html"
+    },
+    {
+      "label": "All Night Security Lights Request >",
+      "href": "https://www.cpsenergy.com/en/construction-and-renovation/ansl-request.html"
+    },
+    {
+      "label": "Pole Attachment Services >",
+      "href": "/content/corporate/en/construction-and-renovation/pole-attachment-services.html"
+    },
+    {
+      "label": "Joint Trench Program >",
+      "href": "https://www.cpsenergy.com/en/construction-and-renovation/joint-trench-program.html"
+    },
+    {
+      "label": "Alternative Residential Meter Sockets >",
+      "href": "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/meter-socket.html"
+    },
+    {
+      "label": "Customer Construction Costs >",
+      "href": "https://www.cpsenergy.com/en/construction-and-renovation/customer-construction-cost.html"
+    },
+    {
+      "label": "Manage My Account",
+      "href": "/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink"
+    },
+    {
+      "label": "Sign Up For MMA",
+      "href": "/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+    },
+    {
+      "label": "My Home Billing Acct",
+      "href": "/content/corporate/en/customer-support/my-home-billing-acct.html?linkvar=footerlink"
+    },
+    {
+      "label": "Smart Grid",
+      "href": "/content/corporate/en/about-us/programs-services/smart-grid.html?linkvar=footerlink"
+    },
+    {
+      "label": "Outage Center",
+      "href": "/content/corporate/en/customer-support/outage-center.html?linkvar=footerlink"
+    },
+    {
+      "label": "My Home",
+      "href": "/content/corporate/en/my-home.html?linkvar=footerlink"
+    },
+    {
+      "label": "Sustainable Tomorrow Energy Plan (STEP)",
+      "href": "/content/corporate/en/my-home/savenow.html?linkvar=footerlink"
+    },
+    {
+      "label": "Doing Business with Us",
+      "href": "/content/corporate/en/my-home/services-for-my-home.html?linkvar=footerlink"
+    },
+    {
+      "label": "WiFi Thermostat Rewards",
+      "href": "/content/corporate/en/my-home/savenow/my-thermostat-rewards.html?linkvar=footerlink"
+    },
+    {
+      "label": "Solar",
+      "href": "/content/corporate/en/my-home/savenow/solar.html?linkvar=footerlink"
+    },
+    {
+      "label": "Efficiency Programs",
+      "href": "/content/corporate/en/my-home/savenow/efficiency-programs.html?linkvar=footerlink"
+    },
+    {
+      "label": "My Business",
+      "href": "/content/corporate/en/my-business.html?linkvar=footerlink"
+    },
+    {
+      "label": "Construction & Renovation",
+      "href": "/content/corporate/en/construction-and-renovation.html?linkvar=footerlink"
+    },
+    {
+      "label": "Sustainable Tomorrow Energy Plan (STEP)",
+      "href": "/content/corporate/en/my-business/savenow.html?linkvar=footerlink"
+    },
+    {
+      "label": "Request Services for My Business",
+      "href": "/content/corporate/en/my-business/services-for-my-business.html?linkvar=footerlink"
+    },
+    {
+      "label": "Commercial Demand Response",
+      "href": "/content/corporate/en/my-business/savenow/comm-dr.html?linkvar=footerlink"
+    },
+    {
+      "label": "About CPS Energy",
+      "href": "/content/corporate/en/about-us.html?linkvar=footerlink"
+    },
+    {
+      "label": "Our History",
+      "href": "/content/corporate/en/about-us/who-we-are.html?linkvar=footerlink"
+    },
+    {
+      "label": "Community",
+      "href": "/content/corporate/en/about-us/community.html?linkvar=footerlink"
+    },
+    {
+      "label": "Agency Partner Portal",
+      "href": "/content/corporate/en/about-us/community/agency-partner-portal.html?linkvar=footerlink"
+    },
+    {
+      "label": "Work With Us",
+      "href": "/content/corporate/en/work-with-us.html?linkvar=footerlink"
+    },
+    {
+      "label": "Newsroom",
+      "href": "/content/corporate/en/about-us/blog.html?linkvar=footerlink"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/content/corporate/en/customer-support/contact-us.html?linkvar=footerlink"
+    },
+    {
+      "label": "Schedule a callback",
+      "href": "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us/waittimes.html"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/content/corporate/en/footers/privacy-policies.html"
+    },
+    {
+      "label": "Accessibility",
+      "href": "/content/corporate/en/footers/accessibility-statement.html"
+    },
+    {
+      "label": "Employee Access",
+      "href": "/content/corporate/en/footers/employee-access.html"
+    }
+  ],
+  "links": [
+    "https://www.cpsenergy.com/en/construction-and-renovation.html#maincontent",
+    "https://www.cpsenergy.com/en.html",
+    "javascript:toggleLanguage('/content/corporate/en/construction-and-renovation', '/content/corporate/es')",
+    "https://www.cpsenergy.com/en/construction-and-renovation.html#",
+    "tel:210-353-4357",
+    "tel: 210-353-2222",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us.html",
+    "https://secure.cpsenergy.com/mma/existingCust.jsp",
+    "https://secure.cpsenergy.com/mma/resetPassword.jsp",
+    "javascript: void(0);",
+    "https://secure.cpsenergy.com/mma/wssHome.jsp",
+    "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=new-mainmobile",
+    "https://www.cpsenergy.com/en/customer-support/customer-assist-programs.html",
+    "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill/reconnect-service.html",
+    "https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html",
+    "https://www.cpsenergy.com/en/customer-support/outage-center.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savings-programs.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savings-programs/rate_estimator_residential.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savings-programs/energy-cost-calculator.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savings-programs/energy-saving--tips.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/redirect-request-services-home.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/services-for-my-home.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/moving.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/safety-around-my-home.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/onetime-payment.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/customer-assist-programs.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/customer-assist-programs/Ineedhelpwithpayments.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/customer-assist-programs/Ineedhelpwithfreeweatherization.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/customer-assist-programs/Ineedextratimetomakepayments.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/customer-assist-programs/Ineedhelpduetospecialcircumstances.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow/home-efficiency-rebates.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow/home-services.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow/solar.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/my-business-energy-portal.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/rate_estimator_commercial.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/services-for-my-business.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/services-for-my-business/request-meter-can.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/services-for-my-business/school-pipe-testing.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/services-for-my-business/commercial-power-quality-faqs.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/manage-my-properties.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/manage-my-properties/property-manage-faqs.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/small-midsize-business.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/small-midsize-business/resources.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/onetime-payment.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/savenow.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/savenow/comm-rebate-services.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/savenow/commercial-dr.html",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/savenow/rooftop-solar-comm.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/large-load-customer-growth.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/new-home-construction-underground-service.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/multi-family-buildings.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/new-home-construction-overhead-service.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/new-commercial-construction.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/home-renovation.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/commercial-renovation.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/subdivision-development.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process/removal-of-service.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/construction-renovation-portal-link.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/csi-web-portal.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/track-existing-request.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/pay-an-invoice.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/construction-drawings-search.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/standards-and-specifications.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/electric-standards.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/electric-service-standards-small.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/gas-standards.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools/service-applications.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/safety-on-the-job.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/safety-on-the-job/natural-gas-excess-flow-valve-cust-notification.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/distributed-generation.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/ansl-request.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/pole-attachment-services.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/joint-trench-program.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/meter-socket.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/customer-construction-cost.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/UndergroundStrategy.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/bid-opportunities.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/new-supplier-registration.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/economic-development.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/materials-mgt.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/contract-services.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/career-center-jobs.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/cps-energy-benefits-overview.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/cps-energy-benefits-overview/employee-benefits.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/cps-energy-benefits-overview/retiree-benefits.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/my-energy-portal.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/critical-load.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/outage-center.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/outage-center/energy-alerts.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/outage-center/during-a-power-outage.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/outage-center/outage-causes.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/outage-center/outage-tips.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/my-home.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/redirect-request-services-business.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us/waittimes.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us/virtual_hold.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/ways-to-pay-my-bill.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/ways-to-pay-my-bill/customer-srv-centers.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/ways-to-pay-my-bill/reconnect-service.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/ways-to-pay-my-bill/understanding-my-bill-redirect.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/ways-to-pay-my-bill/automatic-payments.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/temporary-hardships.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/emergency-assistance.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/vision-2030.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/horizon-2050.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/knowledge-is-power.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energizing-progress-together.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/2023-rate-request.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/environment.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/blog.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/terms-and-conditions.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/programs-services.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/programs-services/electric-vehicles.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/programs-services/sustainable-tomorrow-energy-plan.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/evolve-erp.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/not-for-profit.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/board-meetings.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/cic-community-input-committee.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/public-input.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/community-investment.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/financial-information.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/trustees.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/senior-leadership.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/honors-and-awards.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/rates.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community/upcoming-events.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community/reap.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community/energy-angels.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community/lakes-and-parks.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community/teachers-students.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/new-infrastructure.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/scammers.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/811-call-before-you-dig.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/carbon-monoxide-poisoning.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/copper-theft.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/emergency-prepare-safety-tips.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/gas-pilot-lighting.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/generator-safety.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/winter-safety.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/mylar-balloon-safety.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/natural-gas-safety-faq.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/theftservice.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/look-up-and-live.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/underground-transformer-box-safety.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/wildfire-safety.html",
+    "https://www.cpsenergy.com/en/construction-and-renovation/latest-updates.html",
+    "https://secure.cpsenergy.com/crportal/#/sso",
+    "https://www.cpsenergy.com/en/construction-and-renovation/ansl-request.html",
+    "https://www.cpsenergy.com/en/construction-and-renovation/joint-trench-program.html",
+    "https://www.cpsenergy.com/en/construction-and-renovation/customer-construction-cost.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/my-home-billing-acct.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/programs-services/smart-grid.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/outage-center.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-home.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/services-for-my-home.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow/my-thermostat-rewards.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow/solar.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-home/savenow/efficiency-programs.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-business.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/savenow.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/services-for-my-business.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/my-business/savenow/comm-dr.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/about-us.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/community/agency-partner-portal.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/blog.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/footers/privacy-policies.html",
+    "https://www.cpsenergy.com/content/corporate/en/footers/accessibility-statement.html",
+    "https://www.cpsenergy.com/content/corporate/en/footers/employee-access.html",
+    "http://www.facebook.com/CPSEnergy",
+    "http://twitter.com/cpsenergy",
+    "http://www.youtube.com/user/CPSEnergyvideo",
+    "https://www.instagram.com/cpsenergy/",
+    "https://www.linkedin.com/company/cps-energy"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/CPS-Logo-dark-bg.svg",
+        "alt": "CPS Energy Home",
+        "w": 93,
+        "h": 32
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/CPS-Logo-dark-bg.svg",
+        "alt": "CPS Energy Home",
+        "w": 93,
+        "h": 32
+      },
+      {
+        "src": "https://www.cpsenergy.com/en/construction-and-renovation/_jcr_content/content/image.coreimg.jpeg/1579707039263/banner-group-4379.jpeg",
+        "alt": "Construction & Renovation",
+        "w": 1110,
+        "h": 400
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/ApplyPermanentService.png",
+        "alt": "Latest Updates",
+        "w": 43,
+        "h": 42
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/StepByStepBox.png",
+        "alt": "Step-by-Step Processes",
+        "w": 54,
+        "h": 52
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/OnlineToolsBox.png",
+        "alt": "Construction & Renovation Web Portal",
+        "w": 27,
+        "h": 52
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/CSIComputer.png",
+        "alt": "Online Tools and Information",
+        "w": 52,
+        "h": 51
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/DistributedGenerationBox.png",
+        "alt": "Distributed Generation",
+        "w": 43,
+        "h": 52
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/ResidentialSecurityLightingBox.png",
+        "alt": "ANSL Request",
+        "w": 37,
+        "h": 52
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/PoleAttachmentServicesBox.png",
+        "alt": "Pole Attachments",
+        "w": 36,
+        "h": 52
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/CPSEnergyInstallsInfra.png",
+        "alt": "Joint Trench Program",
+        "w": 47,
+        "h": 42
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/CPSEnergyDesigns.png",
+        "alt": "Alternative Residential Meter Sockets",
+        "w": 47,
+        "h": 42
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/corporate/en/Images/CSI/CPSEnergyInstallsInfra.png",
+        "alt": "Customer Construction Costs (AKA Contribution in Aid of Construction (CIAC) ) ",
+        "w": 47,
+        "h": 42
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/CPS-Logo-light-bg.svg",
+        "alt": "CPS Energy Logo",
+        "w": 94,
+        "h": 32
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/Social-icon-fb.svg",
+        "alt": "Facebook",
+        "w": 25,
+        "h": 24
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/Socialicon-X.svg",
+        "alt": "Twitter",
+        "w": 25,
+        "h": 24
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/youtube.svg",
+        "alt": "YouTube",
+        "w": 25,
+        "h": 18
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/Insta.svg",
+        "alt": "Instagram",
+        "w": 25,
+        "h": 24
+      },
+      {
+        "src": "https://www.cpsenergy.com/content/dam/global/icons/linkdin.svg",
+        "alt": "LinkedIn",
+        "w": 25,
+        "h": 24
+      }
+    ],
+    "allImgCount": 19,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--colors-brand-blue-800": "#0d1d37",
+    "--colors-brand-blue-500": "#173464",
+    "--colors-brand-blue-400": "#455d83",
+    "--colors-brand-blue-300": "#647797",
+    "--colors-brand-blue-200": "#94a2b8",
+    "--colors-brand-blue-100": "#b7c0cf",
+    "--colors-brand-blue-50": "#e8ebf0",
+    "--colors-brand-blue-25": "#f3f4f7",
+    "--colors-charcoal-500": "#292826",
+    "--colors-charcoal-400": "#545351",
+    "--colors-charcoal-300": "#706f6e",
+    "--colors-charcoal-75": "#f7f7f7",
+    "--colors-charcoal-50": "#eaeae9",
+    "--colors-charcoal-25": "#f4f4f3",
+    "--colors-red-700": "#970000",
+    "--colors-red-500": "#d50000",
+    "--colors-red-300": "#e35454",
+    "--colors-red-100": "#f2b0b0",
+    "--colors-red-50": "#fbe6e6",
+    "--colors-red-25": "#fcf2f2",
+    "--colors-green-500": "#01835c",
+    "--colors-green-200": "#8ac6b4",
+    "--colors-green-100": "#f6fef9",
+    "--colors-green-700": "#015d41",
+    "--colors-black-pearl": "#000f27",
+    "--colors-dark-blue": "#152f5b",
+    "--colors-sapphire": "#002c73",
+    "--colors-blue-gray": "#15415e",
+    "--colors-alice-blue": "#e9f1f7",
+    "--colors-teal": "#057e94",
+    "--colors-teal-700": "#045969",
+    "--colors-teal-500": "#057e94",
+    "--colors-teal-25": "#f3f7fa",
+    "--colors-med-blue-700": "#1c5479",
+    "--colors-med-blue-500": "#2776aa",
+    "--colors-med-blue-25": "#f2f8f9",
+    "--colors-blue-gray-500": "#697587",
+    "--colors-orange-500": "#e57310",
+    "--Misc-Banner-Oranger-50": "#fcf1e7",
+    "--white": "#fff",
+    "--black": "#000",
+    "--border": "#0a162a",
+    "--light-gray": "#bdbcbc",
+    "--light-gray-50": "#f2f0f0",
+    "--text-body-500": "#292826",
+    "--text-title-800": "#0d1d37",
+    "--colors-links-link": "#00368c",
+    "--colors-links-link-hover": "#002054",
+    "--font-family": "Roboto",
+    "--font-style": "normal",
+    "--text-xxl": "2.4rem",
+    "--text-xl": "2rem",
+    "--text-lg": "1.8rem",
+    "--text-md": "1.6rem",
+    "--text-sm": "1.4rem",
+    "--text-xs": "1.2rem",
+    "--heading-5xl": "60px",
+    "--heading-4xl": "48px",
+    "--heading-3xl": "36px",
+    "--heading-2xl": "24px",
+    "--heading-xl": "22px",
+    "--heading-lg": "20px",
+    "--heading-md": "18px",
+    "--spacing-none": "0",
+    "--spacing-xxs": "2px",
+    "--spacing-xs": "4px",
+    "--spacing-sm": "6px",
+    "--spacing-md": "8px",
+    "--spacing-lg": "12px",
+    "--spacing-xl": "16px",
+    "--spacing-2xl": "20px",
+    "--spacing-3xl": "24px",
+    "--spacing-4xl": "32px",
+    "--spacing-5xl": "40px",
+    "--spacing-6xl": "48px",
+    "--spacing-7xl": "64px",
+    "--spacing-8xl": "80px",
+    "--gap-none": "0",
+    "--gap-xs": "4px",
+    "--gap-sm": "8px",
+    "--gap-md": "12px",
+    "--gap-lg": "16px",
+    "--gap-xl": "32px",
+    "--gap": "16px",
+    "--font-weight-regular": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-semi-bold": "600",
+    "--font-weight-bold": "700",
+    "--bs-blue": "#0d6efd",
+    "--bs-indigo": "#6610f2",
+    "--bs-purple": "#6f42c1",
+    "--bs-pink": "#d63384",
+    "--bs-red": "#dc3545",
+    "--bs-orange": "#fd7e14",
+    "--bs-yellow": "#ffc107",
+    "--bs-green": "#198754",
+    "--bs-teal": "#20c997",
+    "--bs-cyan": "#0dcaf0",
+    "--bs-black": "#000",
+    "--bs-white": "#fff",
+    "--bs-gray": "#6c757d",
+    "--bs-gray-dark": "#343a40",
+    "--bs-gray-100": "#f8f9fa",
+    "--bs-gray-200": "#e9ecef",
+    "--bs-gray-300": "#dee2e6",
+    "--bs-gray-400": "#ced4da",
+    "--bs-gray-500": "#adb5bd",
+    "--bs-gray-600": "#6c757d",
+    "--bs-gray-700": "#495057",
+    "--bs-gray-800": "#343a40",
+    "--bs-gray-900": "#212529",
+    "--bs-primary": "#0d6efd",
+    "--bs-secondary": "#6c757d",
+    "--bs-success": "#198754",
+    "--bs-info": "#0dcaf0",
+    "--bs-warning": "#ffc107",
+    "--bs-danger": "#dc3545",
+    "--bs-light": "#f8f9fa",
+    "--bs-dark": "#212529",
+    "--bs-primary-rgb": "13,110,253",
+    "--bs-secondary-rgb": "108,117,125",
+    "--bs-success-rgb": "25,135,84",
+    "--bs-info-rgb": "13,202,240",
+    "--bs-warning-rgb": "255,193,7",
+    "--bs-danger-rgb": "220,53,69",
+    "--bs-light-rgb": "248,249,250",
+    "--bs-dark-rgb": "33,37,41",
+    "--bs-primary-text-emphasis": "rgb(2.0392156863%,17.2549019608%,39.6862745098%)",
+    "--bs-secondary-text-emphasis": "rgb(16.9411764706%,18.3529411765%,19.6078431373%)",
+    "--bs-success-text-emphasis": "rgb(3.9215686275%,21.1764705882%,13.1764705882%)",
+    "--bs-info-text-emphasis": "rgb(2.0392156863%,31.6862745098%,37.6470588235%)",
+    "--bs-warning-text-emphasis": "rgb(40%,30.2745098039%,1.0980392157%)",
+    "--bs-danger-text-emphasis": "rgb(34.5098039216%,8.3137254902%,10.8235294118%)",
+    "--bs-light-text-emphasis": "#495057",
+    "--bs-dark-text-emphasis": "#495057",
+    "--bs-primary-bg-subtle": "rgb(81.0196078431%,88.6274509804%,99.8431372549%)",
+    "--bs-secondary-bg-subtle": "rgb(88.4705882353%,89.1764705882%,89.8039215686%)",
+    "--bs-success-bg-subtle": "rgb(81.9607843137%,90.5882352941%,86.5882352941%)",
+    "--bs-info-bg-subtle": "rgb(81.0196078431%,95.8431372549%,98.8235294118%)",
+    "--bs-warning-bg-subtle": "rgb(100%,95.137254902%,80.5490196078%)",
+    "--bs-danger-bg-subtle": "rgb(97.2549019608%,84.1568627451%,85.4117647059%)",
+    "--bs-light-bg-subtle": "rgb(98.6274509804%,98.8235294118%,99.0196078431%)",
+    "--bs-dark-bg-subtle": "#ced4da",
+    "--bs-primary-border-subtle": "rgb(62.0392156863%,77.2549019608%,99.6862745098%)",
+    "--bs-secondary-border-subtle": "rgb(76.9411764706%,78.3529411765%,79.6078431373%)",
+    "--bs-success-border-subtle": "rgb(63.9215686275%,81.1764705882%,73.1764705882%)",
+    "--bs-info-border-subtle": "rgb(62.0392156863%,91.6862745098%,97.6470588235%)",
+    "--bs-warning-border-subtle": "rgb(100%,90.2745098039%,61.0980392157%)",
+    "--bs-danger-border-subtle": "rgb(94.5098039216%,68.3137254902%,70.8235294118%)",
+    "--bs-light-border-subtle": "#e9ecef",
+    "--bs-dark-border-subtle": "#adb5bd",
+    "--bs-white-rgb": "255,255,255",
+    "--bs-black-rgb": "0,0,0",
+    "--bs-font-sans-serif": "system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue','Noto Sans','Liberation Sans',Arial,sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji'",
+    "--bs-font-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace",
+    "--bs-gradient": "linear-gradient(180deg,rgba(255,255,255,0.15),rgba(255,255,255,0))",
+    "--bs-body-font-family": "system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue','Noto Sans','Liberation Sans',Arial,sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji'",
+    "--bs-body-font-size": "1rem",
+    "--bs-body-font-weight": "400",
+    "--bs-body-line-height": "1.5",
+    "--bs-body-color": "#212529",
+    "--bs-body-color-rgb": "33,37,41",
+    "--bs-body-bg": "#fff",
+    "--bs-body-bg-rgb": "255,255,255",
+    "--bs-emphasis-color": "#000",
+    "--bs-emphasis-color-rgb": "0,0,0",
+    "--bs-secondary-color": "rgba(33,37,41,0.75)",
+    "--bs-secondary-color-rgb": "33,37,41",
+    "--bs-secondary-bg": "#e9ecef",
+    "--bs-secondary-bg-rgb": "233,236,239",
+    "--bs-tertiary-color": "rgba(33,37,41,0.5)",
+    "--bs-tertiary-color-rgb": "33,37,41",
+    "--bs-tertiary-bg": "#f8f9fa",
+    "--bs-tertiary-bg-rgb": "248,249,250",
+    "--bs-heading-color": "inherit",
+    "--bs-link-color": "#0d6efd",
+    "--bs-link-color-rgb": "13,110,253",
+    "--bs-link-decoration": "underline",
+    "--bs-link-hover-color": "rgb(4.0784313725%,34.5098039216%,79.3725490196%)",
+    "--bs-link-hover-color-rgb": "10,88,202",
+    "--bs-code-color": "#d63384",
+    "--bs-highlight-color": "#212529",
+    "--bs-highlight-bg": "rgb(100%,95.137254902%,80.5490196078%)",
+    "--bs-border-width": "1px",
+    "--bs-border-style": "solid",
+    "--bs-border-color": "#dee2e6",
+    "--bs-border-color-translucent": "rgba(0,0,0,0.175)",
+    "--bs-border-radius": ".375rem",
+    "--bs-border-radius-sm": ".25rem",
+    "--bs-border-radius-lg": ".5rem",
+    "--bs-border-radius-xl": "1rem",
+    "--bs-border-radius-xxl": "2rem",
+    "--bs-border-radius-2xl": "2rem",
+    "--bs-border-radius-pill": "50rem",
+    "--bs-box-shadow": "0 .5rem 1rem rgba(0,0,0,0.15)",
+    "--bs-box-shadow-sm": "0 .125rem .25rem rgba(0,0,0,0.075)",
+    "--bs-box-shadow-lg": "0 1rem 3rem rgba(0,0,0,0.175)",
+    "--bs-box-shadow-inset": "inset 0 1px 2px rgba(0,0,0,0.075)",
+    "--bs-focus-ring-width": ".25rem",
+    "--bs-focus-ring-opacity": ".25",
+    "--bs-focus-ring-color": "rgba(13,110,253,0.25)",
+    "--bs-form-valid-color": "#198754",
+    "--bs-form-valid-border-color": "#198754",
+    "--bs-form-invalid-color": "#dc3545",
+    "--bs-form-invalid-border-color": "#dc3545",
+    "--bs-breakpoint-xs": "0",
+    "--bs-breakpoint-sm": "576px",
+    "--bs-breakpoint-md": "768px",
+    "--bs-breakpoint-lg": "992px",
+    "--bs-breakpoint-xl": "1200px",
+    "--bs-breakpoint-xxl": "1400px",
+    "--bs-carousel-indicator-active-bg": "#fff",
+    "--bs-carousel-caption-color": "#fff",
+    "--cps-brand-blue-500": "#173464",
+    "--button-primary-hover": "#647797",
+    "--button-primary-border": "#173464",
+    "--button-primary-bg": "#173464",
+    "--button-primary-border_hover": "#647797",
+    "--button-primary-bg_hover": "#647797",
+    "--radius-full": "9999px",
+    "--Colors-Background-bg-brand-secondary": "#b7c0cf",
+    "--colors-text-text-brand-secondary-400": "#455d83",
+    "--Colors-Border-border-secondary": "#e8ebf0",
+    "--Colors-Background-bg-primary_hover": "#eaeae9",
+    "--Colors-Border-border-tertiary": "#94a2b8",
+    "--colors-text-text-primary-800": "#0d1d37"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 0,
+    "mainTextLen": 14373,
+    "realImageCount": 19,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 2062
+    },
+    "duplicateOfCleared": {
+      "was": "en-my-home-html",
+      "by": "phase-2.5 vision: distinct page, distinct content; hash collided on shared chrome"
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.cpsenergy.com",
+        "path": "/libs/granite/csrf/token.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "www.cpsenergy.com",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.cpsenergy.com/cdn-cgi/rum",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "siteintercept.qualtrics.com",
+        "path": "/WRSiteInterceptEngine/Targeting.php",
+        "query": [
+          "Q_CLIENTTYPE",
+          "Q_CLIENTVERSION",
+          "Q_ZoneID"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+        "sameSite": false
+      },
+      {
+        "method": "PUT",
+        "host": "pdx1.sr.qualtrics.com",
+        "path": "/sr-data-ingestion-service/v2/sessions/validate",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/validate",
+        "sameSite": false
+      },
+      {
+        "method": "PUT",
+        "host": "pdx1.sr.qualtrics.com",
+        "path": "/sr-data-ingestion-service/v2/sessions/record-playback",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 20,
+        "hits": 1,
+        "example": "https://pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "siteintercept.qualtrics.com",
+        "count": 4
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "count": 3
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "count": 1
+      },
+      {
+        "host": "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [
+      {
+        "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+        "hasAction": true,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "q"
+        ],
+        "search": true
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 2,
+      "thirdPartyEndpoints": 3,
+      "thirdPartyScriptHosts": 4,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 1,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/en-construction-and-renovation-html.png",
+  "renderedHtml": "pages/en-construction-and-renovation-html.html"
+}

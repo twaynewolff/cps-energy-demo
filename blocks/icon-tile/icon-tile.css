@@ -1,0 +1,93 @@
+/* icon-tile — live .cols-4 .stepbox .gray-tile (canon § 10).
+   Mobile-first: stacked < 768, wrapping quarters 768–991, four-up grid >= 992. */
+.icon-tile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.icon-tile .icon-tile-item {
+  width: 100%;
+  max-width: 262px;
+  min-width: 0;
+}
+
+.icon-tile .icon-tile-tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 150px;
+  margin: 1px;
+  padding: 10px 15px 7px;
+  text-align: center;
+  color: inherit;
+  background-color: var(--colors-tile-gray);
+}
+
+.icon-tile .icon-tile-icon {
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.icon-tile .icon-tile-icon p {
+  margin: 0;
+}
+
+.icon-tile .icon-tile-icon picture {
+  display: block;
+}
+
+.icon-tile .icon-tile-icon img {
+  display: block;
+  margin: 0 auto;
+}
+
+.icon-tile .icon-tile-label p {
+  margin: 5px 0 10px;
+  padding: 10px 0;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.25;
+  color: var(--colors-brand-blue-500);
+}
+
+/* the whole tile is the link (live .gt-link-overlay) */
+.icon-tile .icon-tile-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  text-indent: -9999px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.icon-tile .icon-tile-footer {
+  height: 17.1406px;
+}
+
+@media (width >= 768px) {
+  .icon-tile .icon-tile-item {
+    width: 25%;
+    max-width: 300px;
+  }
+}
+
+@media (width >= 992px) {
+  .icon-tile {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 210px));
+    gap: 0 32px;
+  }
+
+  .icon-tile .icon-tile-item {
+    width: auto;
+    max-width: none;
+  }
+}
+
+@media (width >= 1200px) {
+  .icon-tile {
+    grid-template-columns: repeat(4, minmax(0, 262px));
+  }
+}

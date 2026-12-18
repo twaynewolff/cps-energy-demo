@@ -1,0 +1,827 @@
+{
+  "_provenance": {
+    "writtenBy": "replica recreate (capfix shared sizing-model agent)",
+    "writtenAt": "2026-12-17T18:02:17.774Z"
+  },
+  "types": {
+    "en-html": {
+      "pageType": "landing",
+      "archetype": "en-html",
+      "url": "https://www.cpsenergy.com/en.html",
+      "prototype": "stardust/prototypes/en-html-proposed.html",
+      "shared": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.22,
+            "alignedPct": 0.22,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "headerContract": "PASS",
+            "pass": true,
+            "capProbe": "PASS (2560, 0 of 5 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "100% match",
+            "footer": "99.99% match"
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT <p> \"Contact Us\" at left -542px",
+              "why": "mobile-only Contact Us item inside the off-canvas nav panel (translateX(-100%) at rest), same element and position as live (live .cps-main-menu-row at x -558)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 0–6857 (scattered)",
+              "pct": 0.22,
+              "cause": "glyph-antialiasing / sub-pixel text rendering; no offset step",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-html-360/*-capfix.*",
+            "result": {
+              "pixelPct": 0.22,
+              "alignedPct": 0.22,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.03,
+            "alignedPct": 0.03,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "headerContract": "PASS",
+            "capProbe": "PASS (2560, 0 of 5 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-html-2560/cap-capfix.json)",
+            "pass": true
+          },
+          "chromeCrops": {
+            "header": "99.81% match",
+            "footer": "99.99% match"
+          },
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "REST STATE advisory: 1 live / 0 build hidden text",
+              "why": "zero-size-clipped panel text on live; equivalent hidden dropdown content present in build"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 0–500",
+              "pct": 0.1,
+              "cause": "glyph-antialiasing on header/menu text (texture mixed, 214 px in header crop)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-html-1440/*-capfix.*",
+            "result": {
+              "pixelPct": 0.03,
+              "alignedPct": 0.03,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        }
+      },
+      "motion": {
+        "observed": "1440: click on a mega-menu top item adds li.active + .cps-secondary-menu.open (no transition); gray-tile hover changes only the invisible overlay link colour. 360: hamburger click adds .menuOpened (toggle li + ul) and .cps-main-menu-row.open (transform .25s linear); .mm-page transform transition .4s.",
+        "implemented": "canon.js: desktop click-to-open mega-menu panels (one at a time, aria-expanded), panel styles lifted from live CSS; mobile hamburger toggles .menuOpened (x-close icon) + off-canvas nav .open with transform .25s linear. motion-compare 1440: 3 parity / 0 missing / 0 extra; 360: 3 parity / 0 missing / 0 extra.",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "card / card-button / menu-title / contact pill / Log In / footer link hovers (no measured diff)",
+          "mobile search button (no observed change)"
+        ],
+        "notImplemented": [
+          {
+            "what": ".mm-page transform transition .4s on hamburger open (mmenu page shift)",
+            "why": "target transform value not observed by the instrument; off-canvas row open reproduced, page shift left as residual",
+            "flaggedFor": "delivery"
+          },
+          {
+            "what": "mobile mega-menu drill-down panels",
+            "why": "not poked/observed at 360; panels stay closed on mobile"
+          }
+        ]
+      },
+      "notes": [
+        "sign-in form keeps live action=\"javascript:login();\" method GET, fields appUname/appPwrd (owner decision: posts to existing CPS endpoint)",
+        "Roboto declared as static 400/500/700 faces like live (600 renders as 700)"
+      ]
+    },
+    "en-construction-and-renovation-html": {
+      "pageType": "card-hub",
+      "archetype": "en-construction-and-renovation-html",
+      "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+      "prototype": "stardust/prototypes/en-construction-and-renovation-html-proposed.html",
+      "shared": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 1.08,
+            "alignedPct": 0.28,
+            "heightDelta": -1,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-construction-and-renovation-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "100% match",
+            "footer": "99.85% match"
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT <p> \"Contact Us\" at left -542px",
+              "why": "mobile Contact Us inside the off-canvas nav (translateX(-100%) at rest), same as live and home"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 2445–2745",
+              "pct": 0.8,
+              "cause": "three ±1px sub-pixel offset steps (live 17.14px horiz_5 spacers / 2595.52px main height rounding); 3px total, bound 8px; aligned residue 0.28% is glyph antialiasing",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-construction-and-renovation-html-360/*-capfix.*",
+            "result": {
+              "pixelPct": 1.08,
+              "alignedPct": 0.28,
+              "heightDelta": -1,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.07,
+            "alignedPct": 0.07,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-construction-and-renovation-html-2560/cap-capfix.json)",
+            "pass": true
+          },
+          "chromeCrops": {
+            "header": "99.82% match",
+            "footer": "99.96% match"
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK body \"Log In\" Helvetica vs Helvetica (-10%)",
+              "why": "Log In button inside the visually-hidden MMA login dropdown (live .header-options-login-dropdown.visually-hidden); never rendered at rest, same family"
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "REST STATE advisory: 13 live / 12 build hidden texts",
+              "why": "zero-size-clipped panel text; equivalent hidden dropdown content present in build"
+            },
+            {
+              "probe": "cap-probe",
+              "flag": "sections live 2 vs build 3 (advisory)",
+              "why": "build keeps the 2px row-rule as its own row as on home; rows compared by order, 0 failed"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 0–80 + scattered tile text",
+              "pct": 0.07,
+              "cause": "glyph-antialiasing / sub-pixel text rendering; no offset step",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-construction-and-renovation-html-1440/*-capfix.*",
+            "result": {
+              "pixelPct": 0.07,
+              "alignedPct": 0.07,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        }
+      },
+      "motion": {
+        "observed": "1440: MMA pill click focuses the hidden login username input (border-color/box-shadow .15s transitions), dropdown stays visually hidden; .gray-tile hover changes only the invisible overlay link colour; .gt-link hover colour #0077c4 -> #000f27. 360: same tile/link hovers.",
+        "implemented": "page-level: .gt-link hover/focus colour, .form-control focus transition (live values), inline script focusing #username on MMA pill click. motion-compare 1440: 7 parity / 0 missing / 0 extra; 360: 2 parity / 0 missing / 0 extra. Mega menu + hamburger from canon.js.",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "MMA pill widget (no sampled visual change)"
+        ]
+      }
+    },
+    "en-my-business-html": {
+      "pageType": "tile-hub",
+      "archetype": "en-my-business-html",
+      "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+      "prototype": "stardust/prototypes/en-my-business-html-proposed.html",
+      "shared": {
+        "canon": "stardust/prototypes/canon.css + canon.js (unchanged)",
+        "modules": "en-my-business-html.css: title bar (h1/h3 heading-banner sizes + dodger-blue rule), banner image (<picture> renditions as live adaptiveimage), image tile (.image-tile + .btn-tile), reusable link list (.link-list = live listdynamic .childNav), non-home MMA sign-in markup (header dropdown + off-canvas item)"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "2 justified",
+            "pixelPct": 0.04,
+            "alignedPct": 0.04,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-my-business-html-2560/cap-capfix.json)"
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT: Contact Us at left -542px",
+              "why": "off-canvas mobile nav closed at rest (same as gated home)"
+            },
+            {
+              "probe": "visual",
+              "flag": "CONTENT GAP: 11 vs 6 content-boxes",
+              "why": "same 8 headings and identical 3628px main height; fewer wrapper boxes from clean re-authoring (no AEM parsys wrappers)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-my-business-html-360/*-capfix.*",
+            "result": {
+              "pixelPct": 0.04,
+              "alignedPct": 0.04,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.03,
+            "alignedPct": 0.03,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-my-business-html-2560/cap-capfix.json)",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "1 advisory group",
+              "why": "as home: zero-size-clipped panel text on live; equivalent hidden content in build"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "cap-probe 2560",
+              "pct": 0,
+              "cause": "wrapper cap PASS (live 1200 = build 1200, symmetric --main/--build-main .content-wrap); 2 of 4 module rows FAIL on shared canon chrome (#navigationMenu live 1013 fixed vs build full-bleed nav row; footer live full-bleed vs build .footer-options 657) — the gated home fails the same 2 rows under the same symmetric run (gates/en-html-2560/cap-sym-check.json)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-my-business-html-1440/*-capfix.*",
+            "result": {
+              "pixelPct": 0.03,
+              "alignedPct": 0.03,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        }
+      },
+      "motion": {
+        "observed": "1440: MMA pill click focuses the hidden sign-in username field (border-color ×4 + box-shadow transitions .15s, no class mutation, dropdown stays visually hidden); tile 'Learn More' hover opacity 1→.8; link-list link hover colour change. Header static on scroll.",
+        "implemented": "inline script: MMA pill click focuses #username; .form-control transition border-color/box-shadow .15s; .btn-tile:hover opacity .8; link hover colour from canon. motion-compare 1440: 7 parity / 0 missing / 0 extra. Mega-menu + hamburger from canon.js (gated on home).",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "MMA pill widget frames (no visible change on live)"
+        ]
+      },
+      "notes": "Non-home chrome additions carried in the page HTML (not canon): MMA pill, header MMA sign-in dropdown (visually hidden), off-canvas 'Manage My Account' item (<1200 only), page-specific toggleLanguage path. Siblings (en-customer-support-html) should reuse .link-list and the MMA chrome markup."
+    },
+    "en-about-us-html": {
+      "pageType": "about",
+      "archetype": "en-about-us-html",
+      "url": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+      "prototype": "stardust/prototypes/en-about-us-html-proposed.html",
+      "pageAssets": [
+        "stardust/prototypes/en-about-us-html.css",
+        "stardust/prototypes/en-about-us-html.js"
+      ],
+      "shared": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 1.1,
+            "alignedPct": 0.51,
+            "heightDelta": -1,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-about-us-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "100% match",
+            "footer": "99.97% match"
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT <p> \"Contact Us\" at left -542px",
+              "why": "mobile-only Contact Us inside the off-canvas nav (translateX(-100%) at rest), same as live and en-html"
+            },
+            {
+              "probe": "clip-probe",
+              "flag": "advisory horizontal 4",
+              "why": "row-tile copy is white-space:nowrap + overflow hidden + ellipsis at <=450px exactly as live (.duxp-teaser-row-tile)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3958-8402",
+              "pct": 0.51,
+              "cause": "five alternating ±1px sub-pixel offset steps (card/tile stacks, fractional 222.86px image heights); remaining glyph antialiasing",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "YouTube embed (iframe player1)",
+              "policy": "same-src live embed — identical src https://www.youtube.com/embed/431rIkAgspA?si=Jicwq-biqq9c3EUu&enablejsapi=1&rel=0"
+            }
+          ],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-about-us-html-360/*-capfix.*",
+            "result": {
+              "pixelPct": 1.1,
+              "alignedPct": 0.51,
+              "heightDelta": -1,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.14,
+            "alignedPct": 0.14,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-about-us-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "99.82% match",
+            "footer": "99.96% match"
+          },
+          "justified": [
+            {
+              "probe": "content-diff",
+              "flag": "FONT FORK advisory: 'Log In' (visually hidden header sign-in button) Helvetica -10% width",
+              "why": "button inside the visually hidden MMA dropdown; not rendered"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "scattered",
+              "pct": 0.14,
+              "cause": "glyph-antialiasing / sub-pixel text rendering; no offset step",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "YouTube embed (iframe player1)",
+              "policy": "same-src live embed — identical src https://www.youtube.com/embed/431rIkAgspA?si=Jicwq-biqq9c3EUu&enablejsapi=1&rel=0"
+            }
+          ],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-about-us-html-1440/*-capfix.*",
+            "result": {
+              "pixelPct": 0.14,
+              "alignedPct": 0.14,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        }
+      },
+      "motion": {
+        "observed": "1440: click on the Manage My Account pill focuses the username field of the visually hidden sign-in dropdown (Bootstrap .form-control border-color/box-shadow .15s transitions); gray-tile, row-tile and card-button hovers change colour only; header static on scroll.",
+        "implemented": "en-about-us-html.js: MMA pill click focuses #username (preventDefault); en-about-us-html.css: .form-control transition border-color/box-shadow .15s + focus ring. Mega menu + hamburger from canon.js. motion-compare 1440: 8 parity / 0 missing / 0 extra.",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "Learn more duxp-button hover (no measured diff)",
+          "MMA dropdown visual open (stays visually hidden on live after click)"
+        ],
+        "notImplemented": [
+          {
+            "what": "360 motion not re-observed for this page",
+            "why": "only chrome motion (hamburger/off-canvas) at 360, owned by canon.js and verified on en-html",
+            "flaggedFor": "delivery"
+          }
+        ]
+      },
+      "notes": [
+        "header carries the live MMA sign-in dropdown (visually hidden) and the off-canvas carries the mobile MMA item (li.nav-mma, <1200 only) — both required by content-diff; other non-home archetypes need the same (candidate for canon)",
+        "gray-tile aria-labels keep the live literal '<br>' text (Senior <br>Leadership, Board of <br>Trustees)",
+        "Community / Energizing Progress cards wrapped in a column div (.teaser-col) so the 15px card margin stretches the row like live parsys_column"
+      ]
+    },
+    "en-my-home-html": {
+      "pageType": "link-hub",
+      "archetype": "en-my-home-html",
+      "url": "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+      "prototype": "stardust/prototypes/en-my-home-html-proposed.html",
+      "shared": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "pixelPct": 0.02,
+            "alignedPct": 0.02,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "visualFlags": "1 justified",
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-my-home-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "100% match",
+            "footer": "99.97% match"
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT <p> \"Contact Us\" at left -542px",
+              "why": "mobile Contact Us inside the off-canvas nav (translateX(-100%) at rest), same as live and home"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "scattered (header/footer/list text)",
+              "pct": 0.02,
+              "cause": "glyph-antialiasing / sub-pixel text rendering; no offset step",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-my-home-html-360/*-capfix.*",
+            "result": {
+              "pixelPct": 0.02,
+              "alignedPct": 0.02,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        },
+        "1440": {
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "pixelPct": 0.02,
+            "alignedPct": 0.02,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "visualFlags": "0",
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-my-home-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "99.82% match",
+            "footer": "99.96% match"
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK [header] body \"Log In\" Helvetica vs Helvetica (-10%)",
+              "why": "Log In button inside the visually-hidden MMA login dropdown (live .header-options-login-dropdown.visually-hidden); never rendered at rest, same family (as construction)"
+            },
+            {
+              "probe": "cap-probe",
+              "flag": "sections live 2 vs build 3 (advisory)",
+              "why": "build keeps the 2px row-rule as its own row as on home/construction; rows compared by order, 0 failed"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "scattered (header/footer/list text)",
+              "pct": 0.02,
+              "cause": "glyph-antialiasing / sub-pixel text rendering; no offset step",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-my-home-html-1440/*-capfix.*",
+            "result": {
+              "pixelPct": 0.02,
+              "alignedPct": 0.02,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        }
+      },
+      "motion": {
+        "observed": "1440 + 360: .childNav link hover colour change only; header static on scroll.",
+        "implemented": "canon a:hover colour (live values); MMA pill click focus script + .form-control focus transition copied from construction; mega menu + hamburger from canon.js. motion-compare 1440: 1 parity / 0 missing / 0 extra; 360: 1 parity / 0 missing / 0 extra.",
+        "dead": [
+          "header scroll-morph (static on live)"
+        ]
+      }
+    },
+    "en-work-with-us-html": {
+      "pageType": "promo-hub",
+      "archetype": "en-work-with-us-html",
+      "url": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+      "prototype": "stardust/prototypes/en-work-with-us-html-proposed.html",
+      "shared": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0,
+            "alignedPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "pass": true,
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-work-with-us-html-2560/cap-capfix.json)"
+          },
+          "chromeCrops": {
+            "header": "100% match",
+            "footer": "99.99% match"
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK [header] body \"Log In\" Helvetica vs Helvetica (-10%)",
+              "why": "Log In button inside the visually-hidden MMA login dropdown (live .header-options-login-dropdown.visually-hidden); never rendered at rest, same family (as construction)"
+            },
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT <p> \"Contact Us\" at left -542px",
+              "why": "mobile Contact Us inside the off-canvas nav (translateX(-100%) at rest), same as live and home"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "scattered",
+              "pct": 0,
+              "cause": "34 px glyph antialiasing",
+              "flaggedFor": "none"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-work-with-us-html-360/*-capfix.*",
+            "result": {
+              "pixelPct": 0,
+              "alignedPct": 0,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        },
+        "1440": {
+          "iterations": 1,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.03,
+            "alignedPct": 0.03,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "pass",
+            "capProbe": "PASS (2560, 0 of 4 rows failed; --main \".content-wrap\" --build-main \".content-wrap\"; evidence stardust/replica/gates/en-work-with-us-html-2560/cap-capfix.json)",
+            "pass": true
+          },
+          "chromeCrops": {
+            "header": "99.82% match",
+            "footer": "99.96% match"
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK [header] body \"Log In\" Helvetica vs Helvetica (-10%)",
+              "why": "Log In button inside the visually-hidden MMA login dropdown (live .header-options-login-dropdown.visually-hidden); never rendered at rest, same family (as construction)"
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "1 advisory group",
+              "why": "hidden-at-rest dropdown text; crop-compare header/footer PASS"
+            },
+            {
+              "probe": "cap-probe",
+              "flag": "sections live 2 vs build 3 (advisory)",
+              "why": "build keeps the 2px row-rule as its own row as on home/construction; rows compared by order, 0 failed"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 0–80 + footer text",
+              "pct": 0.03,
+              "cause": "glyph-antialiasing texture (522 px), no offset step",
+              "flaggedFor": "none"
+            }
+          ],
+          "captureState": [],
+          "confirmation": {
+            "round": "capfix",
+            "kind": "--full confirmation after shared sizing-model fix (canon/shared markup: div.mm-page wrapper, .content-wrap.container, menu row div[role=navigation], .footer[role=contentinfo]); not a counted fix round",
+            "at": "2026-12-17T18:02:17.774Z",
+            "evidence": "stardust/replica/gates/en-work-with-us-html-1440/*-capfix.*",
+            "result": {
+              "pixelPct": 0.03,
+              "alignedPct": 0.03,
+              "heightDelta": 0,
+              "contentDiff": "0 red / 0 nothing-lost",
+              "clipped": 0,
+              "overflow": "none",
+              "pass": true
+            }
+          }
+        }
+      },
+      "motion": {
+        "observed": "1440: #maincontent promo link hover changes only link colour (invisible over image); MMA pill click focuses the hidden login username input (border-color/box-shadow .15s transitions).",
+        "implemented": "page-level: .form-control focus transition + inline script focusing #username on MMA pill click (copied from construction); link hover from canon. motion-compare 1440: 6 parity / 0 missing / 0 extra. Mega menu + hamburger from canon.js.",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "MMA pill widget (no sampled visual change)"
+        ]
+      }
+    }
+  },
+  "siblings": {
+    "en-customer-support-html": {
+      "archetype": "en-my-business-html",
+      "variants": [
+        "cards",
+        "teasers"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/customer-support.html"
+    }
+  }
+}

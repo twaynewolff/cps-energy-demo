@@ -1,0 +1,316 @@
+{
+ "source": "file:///workspace/b58953e7/stardust/.work/rollout/en-html/roundtrip-proto.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "home-hero",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Manage My Account"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Valid username and password are required"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Username"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Password"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Log In"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Enroll My Account",
+     "href": "https://secure.cpsenergy.com/mma/existingCust.jsp"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Forgot Password?",
+     "href": "https://secure.cpsenergy.com/mma/resetPassword.jsp"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "You are currently logged in."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Click here to log out",
+     "href": "javascript:void(0);"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Return to Agency Portal",
+     "href": "https://secure.cpsenergy.com/mma/wssHome.jsp"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.col",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Welcome to CPS Energy!"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "CPS Energy Services"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "How can we help with your bill?"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Payment and assistance programs"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "There are various payment options available for your CPS Energy bill, and we offer several assistance programs to support your payment needs."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Explore assistance programs",
+     "href": "./en/my-home/customer-assist-programs.html?ptlinks"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "How can you help other residents?"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Help other residents by donating to REAP"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "REAP helps families in need pay their utility bills throughout the year and educates them on energy-saving conservation measures to help them save money."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Donate to REAP",
+     "href": "./en/about-us/community/reap.html"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "How can you help other residents?"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Give to residents in need"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "With our Energy Angels Gift of Energy program, you can brighten someone’s day by making a payment toward the energy bill of a friend, loved one or neighbor."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Make a gift payment",
+     "href": "./content/corporate/en/about-us/community/energy-angels.html"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Outage Center"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Ways to Pay"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Supplier Information"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Construction & Renovation"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Careers (Jobs)"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "About Us"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Board Meetings"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Newsroom"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Learn More:"
+    },
+    {
+     "role": "heading",
+     "order": 23,
+     "text": "Call 811 Before You Dig"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Whether you're a homeowner, or a contractor, calling 811 or making a request online at texas811.org is a cruicial step to ensure your safety."
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "Safety when digging starts with you",
+     "href": "./content/corporate/en/about-us/energy-safety-and-preparedness/811-call-before-you-dig.html"
+    },
+    {
+     "role": "heading",
+     "order": 26,
+     "text": "Natural Gas Safety"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Natural gas safety starts with awareness. Learn helpful information about natural gas safety. Identify potential hazards and maintain a safe environment."
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "Learn about natural gas safety",
+     "href": "./content/corporate/en/about-us/energy-safety-and-preparedness/natural-gas-safety-faq.html"
+    },
+    {
+     "role": "heading",
+     "order": 29,
+     "text": "CPS Energy’s Vision 2030"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Vision 2030 connects today’s priorities with our long-term Horizon 2050 commitment —advancing our Mission and strengthening our Vision for the future."
+    },
+    {
+     "role": "cta",
+     "order": 31,
+     "text": "Explore our vision",
+     "href": "./content/corporate/en/about-us/vision-2030.html"
+    },
+    {
+     "role": "heading",
+     "order": 32,
+     "text": "Today is a green day"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Energy conservation levels help customers use simple tips to conserve energy and control their energy use while also protecting grid reliability."
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "Find tips to conserve and save",
+     "href": "./en/customer-support/outage-center/conservation-levels.html"
+    }
+   ],
+   "imgCount": 15,
+   "editableTexts": 28,
+   "repeats": [
+    {
+     "unitSelector": "SECTION.cps-card-teaser",
+     "count": 2,
+     "unit": {
+      "headings": 6,
+      "ctas": 3,
+      "imgs": 3,
+      "textRuns": 12
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.cols-4",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 4,
+      "textRuns": 4
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.stepbox",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.stepbox",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

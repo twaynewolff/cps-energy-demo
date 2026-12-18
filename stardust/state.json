@@ -1,0 +1,436 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-17T19:02:27Z",
+    "stardustVersion": "1.0.0"
+  },
+  "site": {
+    "originUrl": "https://www.cpsenergy.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-17T16:55:22.447Z",
+    "pageCap": 7,
+    "totalDiscovered": 7,
+    "crawled": 7,
+    "captureGaps": [],
+    "redirects": []
+  },
+  "direction": {
+    "resolvedAt": "2026-12-17T17:00:20.325Z",
+    "phrase": "same-design migration (replica, hands-off)",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-17T16:55:22.447Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "en-html",
+      "url": "https://www.cpsenergy.com/en.html",
+      "title": "Welcome to CPS Energy",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:35.366Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T17:31:08Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T17:31:08Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-html.json",
+      "prototypePath": "stardust/prototypes/en-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-my-home-html",
+      "url": "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+      "title": "My Home",
+      "type": "link-hub",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:34.304Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T17:50:41Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T17:50:41Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-my-home-html.json",
+      "prototypePath": "stardust/prototypes/en-my-home-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-my-business-html",
+      "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+      "title": "My Business",
+      "type": "tile-hub",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:36.692Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T17:44:37Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T18:02:21Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-my-business-html.json",
+      "prototypePath": "stardust/prototypes/en-my-business-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-about-us-html",
+      "url": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+      "title": "About Us",
+      "type": "about",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:41.210Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T17:49:22Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T17:49:22Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-about-us-html.json",
+      "prototypePath": "stardust/prototypes/en-about-us-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-work-with-us-html",
+      "url": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+      "title": "Work With Us",
+      "type": "promo-hub",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:41.609Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T17:51:47Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T17:51:47Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-work-with-us-html.json",
+      "prototypePath": "stardust/prototypes/en-work-with-us-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-customer-support-html",
+      "url": "https://www.cpsenergy.com/en/customer-support.html",
+      "title": "Customer Support",
+      "type": "tile-hub",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:43.081Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-17T19:02:27Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-customer-support-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/customer-support.html",
+      "representative": "en-my-business-html"
+    },
+    {
+      "slug": "en-construction-and-renovation-html",
+      "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+      "title": "Construction & Renovation",
+      "type": "card-hub",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T16:51:47.171Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T17:00:23Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T17:43:32Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T17:43:32Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-construction-and-renovation-html.json",
+      "prototypePath": "stardust/prototypes/en-construction-and-renovation-html-proposed.html",
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-17T19:04:42Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/en.html",
+        "outputPath": "en.html",
+        "slug": "en-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/my-home.html",
+        "outputPath": "en/my-home.html",
+        "slug": "en-my-home-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/my-business.html",
+        "outputPath": "en/my-business.html",
+        "slug": "en-my-business-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/about-us.html",
+        "outputPath": "en/about-us.html",
+        "slug": "en-about-us-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/work-with-us.html",
+        "outputPath": "en/work-with-us.html",
+        "slug": "en-work-with-us-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/customer-support.html",
+        "outputPath": "en/customer-support.html",
+        "slug": "en-customer-support-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/construction-and-renovation.html",
+        "outputPath": "en/construction-and-renovation.html",
+        "slug": "en-construction-and-renovation-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 94,
+    "bundledAssets": [
+      "canon.css",
+      "canon.js",
+      "content/corporate/en/my-business/jcr_content/content/heroimage.img.jpg/1689805076088.jpg",
+      "content/corporate/en/my-business/jcr_content/content/heroimage_0.img.jpg/1689805049503.jpg",
+      "content/corporate/en/my-business/jcr_content/content/heroimage_1.img.jpg/1689805057963.jpg",
+      "content/corporate/en/my-business/jcr_content/content/heroimage_1269156080.img.jpg/1689805083631.jpg",
+      "content/corporate/en/my-business/jcr_content/content/heroimage_384960657.img.jpg/1689805103717.jpg",
+      "content/corporate/en/my-business/jcr_content/content/image.img.320.low.jpg/1673449946886.jpg",
+      "content/corporate/en/my-business/jcr_content/content/image.img.320.medium.jpg/1673449946886.jpg",
+      "content/corporate/en/my-business/jcr_content/content/image.img.476.high.jpg/1673449946886.jpg",
+      "content/corporate/en/my-business/jcr_content/content/image.img.480.medium.jpg/1673449946886.jpg",
+      "content/corporate/en/my-business/jcr_content/content/image.img.620.high.jpg/1673449946886.jpg",
+      "content/corporate/en/my-business/jcr_content/content/image.img.full.high.jpg/1673449946886.jpg",
+      "content/dam/corporate/en/Images/350x240/WEB_OutageMap1.jpg",
+      "content/dam/corporate/en/Images/350x440/pay-bill-350x240.jpg",
+      "content/dam/corporate/en/Images/CSI/ApplyPermanentService.png",
+      "content/dam/corporate/en/Images/CSI/CPSEnergyDesigns.png",
+      "content/dam/corporate/en/Images/CSI/CPSEnergyInstallsInfra.png",
+      "content/dam/corporate/en/Images/CSI/CSIComputer.png",
+      "content/dam/corporate/en/Images/CSI/DistributedGenerationBox.png",
+      "content/dam/corporate/en/Images/CSI/OnlineToolsBox.png",
+      "content/dam/corporate/en/Images/CSI/PoleAttachmentServicesBox.png",
+      "content/dam/corporate/en/Images/CSI/ResidentialSecurityLightingBox.png",
+      "content/dam/corporate/en/Images/CSI/StepByStepBox.png",
+      "content/dam/corporate/en/Images/Call_811_ENG.jpg",
+      "content/dam/corporate/en/Images/Icon40x40-About Us.png",
+      "content/dam/corporate/en/Images/Icon40x40-Board Meetings.png",
+      "content/dam/corporate/en/Images/Icon40x40-Careers.png",
+      "content/dam/corporate/en/Images/Icon40x40-Construction and Renovation.png",
+      "content/dam/corporate/en/Images/Icon40x40-Newsroom.png",
+      "content/dam/corporate/en/Images/Icon40x40-Outage.png",
+      "content/dam/corporate/en/Images/Icon40x40-Supplier Information.png",
+      "content/dam/corporate/en/Images/Icon40x40-Ways to Pay.png",
+      "content/dam/corporate/en/Images/PayOptionsAssistance-GFX700x480.jpg",
+      "content/dam/corporate/en/Images/Stock Images 350x240/Stock-76.jpg",
+      "content/dam/corporate/en/Images/achievements/icons/arrow-right.svg",
+      "content/dam/corporate/en/Images/award_50x50.png",
+      "content/dam/corporate/en/Images/communityengagement/community-engagment-update9624.jpg",
+      "content/dam/corporate/en/Images/crusgivingcommunityinvestment-700x600.jpg",
+      "content/dam/corporate/en/Images/financial_program/CPSE-tile_Energy-Angels.jpg",
+      "content/dam/corporate/en/Images/financial_program/CPSE-tile_REAP.jpg",
+      "content/dam/corporate/en/Images/financial_program/assistance-image.png",
+      "content/dam/corporate/en/Images/icon-companyfinancials-50x50.png",
+      "content/dam/corporate/en/Images/icon-customerAssistance-50x50px.jpg",
+      "content/dam/corporate/en/Images/icon-factsheet-50x50px.png",
+      "content/dam/corporate/en/Images/icon-outage-50x50.jpg",
+      "content/dam/corporate/en/Images/icon-savingsprogram-50x50px.jpg",
+      "content/dam/corporate/en/Images/icon-wayspay-50x50px.jpg",
+      "content/dam/corporate/en/Images/icon_50X50_construction_and_renovation copy.png",
+      "content/dam/corporate/en/Images/icon_CIC_50x50px.png",
+      "content/dam/corporate/en/Images/icon_bot_50px.png",
+      "content/dam/corporate/en/Images/icon_botmaterial_50px.png",
+      "content/dam/corporate/en/Images/icon_seniorleadership-50x50.png",
+      "content/dam/corporate/en/Images/icons/expand_less.svg",
+      "content/dam/corporate/en/Images/icons/expand_more.svg",
+      "content/dam/corporate/en/Images/pic-tile-700x600.jpg",
+      "content/dam/corporate/en/Images/pic-tile-environment-700x600px.jpg",
+      "content/dam/corporate/en/Images/pic-tile-upcoming-events-700x600.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/2026/Vision-2030-Pic-Tile-700x600.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/Pic-Tile-Gas Safety.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/Pic-Tile-Green-Day-700x600.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/Pic-Tile-HORIZON2050-700X600.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/Pic-tile-Knowledge-Is-Power-700x600.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/PicTile-Vision-2030-700x600.jpg",
+      "content/dam/corporate/en/Images/pic-tiles/pic-tile-SA-Skyline-Gen-Plan-700x600.png",
+      "content/dam/global/icons/CPS-Logo-dark-bg.svg",
+      "content/dam/global/icons/CPS-Logo-light-bg.svg",
+      "content/dam/global/icons/Insta.svg",
+      "content/dam/global/icons/Social-icon-fb.svg",
+      "content/dam/global/icons/Socialicon-X.svg",
+      "content/dam/global/icons/hamburger.svg",
+      "content/dam/global/icons/icon-go-white.svg",
+      "content/dam/global/icons/linkdin.svg",
+      "content/dam/global/icons/mobile-nav.svg",
+      "content/dam/global/icons/search-lg.svg",
+      "content/dam/global/icons/search-md.svg",
+      "content/dam/global/icons/x-close.svg",
+      "content/dam/global/icons/youtube.svg",
+      "en-about-us-html.css",
+      "en-about-us-html.js",
+      "en-construction-and-renovation-html.css",
+      "en-html.css",
+      "en-my-business-html.css",
+      "en-my-home-html.css",
+      "en-work-with-us-html.css",
+      "en/_jcr_content/content_top_left/image.coreimg.jpeg/1793995751997/hero-stepsurvey-1024x408-en.jpeg",
+      "en/about-us/_jcr_content/content/image.coreimg.jpeg/1787849942970/cityskyscrapers-700x600.jpeg",
+      "en/about-us/_jcr_content/content/image_copy.coreimg.jpeg/1761927758313/vision2027-core-values-1200px.jpeg",
+      "en/construction-and-renovation/_jcr_content/content/image.coreimg.jpeg/1579707039263/banner-group-4379.jpeg",
+      "en/my-home/_jcr_content/content/image.coreimg.jpeg/1759507308484/cpse-resources-for-your-home-banner.jpeg",
+      "en/work-with-us/_jcr_content/content/image.coreimg.jpeg/1653600117023/peoplepower.jpeg",
+      "en/work-with-us/_jcr_content/content/image_304682876.coreimg.jpeg/1653600178430/dobusiness.jpeg",
+      "fonts/roboto-latin-italic.woff2",
+      "fonts/roboto-latin-normal.woff2"
+    ],
+    "pages": [
+      {
+        "slug": "en-html",
+        "file": "stardust/migrated/en.html",
+        "assetsBundled": 36
+      },
+      {
+        "slug": "en-my-home-html",
+        "file": "stardust/migrated/en/my-home.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "en-my-business-html",
+        "file": "stardust/migrated/en/my-business.html",
+        "assetsBundled": 22
+      },
+      {
+        "slug": "en-about-us-html",
+        "file": "stardust/migrated/en/about-us.html",
+        "assetsBundled": 35
+      },
+      {
+        "slug": "en-work-with-us-html",
+        "file": "stardust/migrated/en/work-with-us.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "en-construction-and-renovation-html",
+        "file": "stardust/migrated/en/construction-and-renovation.html",
+        "assetsBundled": 21
+      },
+      {
+        "slug": "en-customer-support-html",
+        "file": "stardust/migrated/en/customer-support.html",
+        "assetsBundled": 23
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-17T19:04:42Z",
+      "rendered": [
+        "en-customer-support-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

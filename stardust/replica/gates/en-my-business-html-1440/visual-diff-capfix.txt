@@ -1,0 +1,430 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-my-business-html-1440/vdiff-capfix/
+source side: the live snapshot stardust/replica/gates/en-my-business-html-1440/live-snapshot.json (frozen 2026-12-17T17:35:32.955Z) — no live navigation; proto-full.png = stardust/replica/gates/en-my-business-html-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1895,
+  "textLen": 1277,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1673449946886.jpg",
+    "natural": "1110x499",
+    "rendered": "1110x499",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805049503.jpg",
+    "natural": "350x240",
+    "rendered": "360x247",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805076088.jpg",
+    "natural": "1280x849",
+    "rendered": "360x239",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805057963.jpg",
+    "natural": "350x240",
+    "rendered": "360x247",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805083631.jpg",
+    "natural": "350x240",
+    "rendered": "360x247",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805103717.jpg",
+    "natural": "352x240",
+    "rendered": "360x245",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "20px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "My Business",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "More services for your business",
+    "color": "rgb(23, 52, 100)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Services for My Business",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Commercial Demand Response",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Construction & Renovation",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Manage My Account (MMA)",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Current / Report an Outage",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cps-main-menu",
+    "width": 1013,
+    "left": 213
+   },
+   {
+    "sel": "title",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "parsys-column",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "footer-navigation-content",
+    "width": 1088,
+    "left": 176
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1895,
+  "textLen": 1265,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1673449946886.jpg",
+    "natural": "1110x499",
+    "rendered": "1110x499",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805049503.jpg",
+    "natural": "350x240",
+    "rendered": "360x247",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805076088.jpg",
+    "natural": "1280x849",
+    "rendered": "360x239",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805057963.jpg",
+    "natural": "350x240",
+    "rendered": "360x247",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805083631.jpg",
+    "natural": "350x240",
+    "rendered": "360x247",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1689805103717.jpg",
+    "natural": "352x240",
+    "rendered": "360x245",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "20px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "My Business",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "More services for your business",
+    "color": "rgb(23, 52, 100)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Services for My Business",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Commercial Demand Response",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Construction & Renovation",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Manage My Account (MMA)",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Current / Report an Outage",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cps-main-menu",
+    "width": 1013,
+    "left": 213
+   },
+   {
+    "sel": "cols-3",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "footer-navigation-content",
+    "width": 1088,
+    "left": 176
+   }
+  ]
+ }
+}

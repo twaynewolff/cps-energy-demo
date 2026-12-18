@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-icon-tile",
+  "title": "Candidate icon tile",
+  "properties": [
+    {
+      "name": "icon",
+      "type": "image"
+    },
+    {
+      "name": "label",
+      "type": "link"
+    }
+  ]
+}

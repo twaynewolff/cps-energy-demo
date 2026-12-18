@@ -1,0 +1,51 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "icon-tile",
+  "title": "Icon tile",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".icon-tile .icon-tile-item",
+      "repeats": true,
+      "description": "one authored row; four to a line"
+    },
+    {
+      "part": "tile",
+      "selector": ".icon-tile .icon-tile-tile",
+      "repeats": true,
+      "description": "gray tile, min 150px"
+    },
+    {
+      "part": "icon",
+      "selector": ".icon-tile .icon-tile-icon",
+      "repeats": true
+    },
+    {
+      "part": "label",
+      "selector": ".icon-tile .icon-tile-label",
+      "repeats": true,
+      "description": "authored label paragraph (link unwrapped)"
+    },
+    {
+      "part": "overlay",
+      "selector": ".icon-tile .icon-tile-overlay",
+      "repeats": true,
+      "description": "tile-covering link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "icon",
+      "type": "image"
+    },
+    {
+      "name": "label",
+      "type": "link"
+    }
+  ]
+}

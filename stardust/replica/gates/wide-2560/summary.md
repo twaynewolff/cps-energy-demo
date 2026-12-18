@@ -1,0 +1,16 @@
+# Wide report — all deployed pages (a report, not a delivery criterion), 2560px
+
+2026-12-17T21:16:09.893Z · **7 PASS / 0 FAIL / 0 error of 7**
+
+Verdict: pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance)
+
+Calibration — pixel-only verdict (criteria 1+2): **7 PASS**; full verdict (1–4): **7 PASS**. Failing by criterion: pixel 0, height 0, clip 0, content 0; content n/a (origin not probed) 0; **units not declared 7 of 7** (no repeated-unit family applies: the check did not run on them; 6 of them have repeated modules recorded); pixel criterion met only thanks to alignment (unaligned % over the threshold): 0; over the threshold at this width: **0 of 7**.
+| page | template | tier | origin | browser | pixel % aligned (unaligned) [text] | offsets | Δh px | clipped | content | units | verdict | reasons |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `/en/my-business` | en-my-business-html | - | stitch-live | chrome | 0.08 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run (3 repeated module(s) recorded for this page in stardust/eds-schema/en-my-business-html.json, 0 unit families declared in stardust/replica/units.json) |
+| `/en/construction-and-renovation` | en-construction-and-renovation-html | - | stitch-live | chrome | 0.1 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run (4 repeated module(s) recorded for this page in stardust/eds-schema/en-construction-and-renovation-html.json, 0 unit families declared in stardust/replica/units.json) |
+| `/en/work-with-us` | en-work-with-us-html | - | stitch-live | chrome | 0.11 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run (1 repeated module(s) recorded for this page in stardust/eds-schema/en-work-with-us-html.json, 0 unit families declared in stardust/replica/units.json) |
+| `/en/about-us` | en-about-us-html | - | stitch-live | chrome | 0.13 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run (8 repeated module(s) recorded for this page in stardust/eds-schema/en-about-us-html.json, 0 unit families declared in stardust/replica/units.json) |
+| `/en/customer-support` | en-my-business-html | - | stitch-live | chrome | 0.13 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run |
+| `/en` | en-html | - | stitch-live | chrome | 0.17 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run (5 repeated module(s) recorded for this page in stardust/eds-schema/en-html.json, 0 unit families declared in stardust/replica/units.json) |
+| `/en/my-home` | en-my-home-html | - | stitch-live | chrome | 0.22 | - | 0 | 0 | n/a | not declared | PASS | (reported) units: no family declared for this page — the repeated-unit check did not run (4 repeated module(s) recorded for this page in stardust/eds-schema/en-my-home-html.json, 0 unit families declared in stardust/replica/units.json) |

@@ -1,0 +1,15 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink (live side from the live snapshot stardust/replica/gates/en-my-business-html-360/live-snapshot.json, frozen 2026-12-17T17:35:36.992Z — no live navigation)
+  build: http://localhost:8791/en-my-business-html-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  region live:  div.header-bar-wrap.d-xl-none — auto-detected (no usable <header> landmark), box 0,0 360×80; selector body > div:nth-of-type(1) > div:nth-of-type(1)
+  region build: div.header-bar-wrap — auto-detected (no usable <header> landmark), box 0,0 360×80; selector body > div:nth-of-type(1)
+  advisory     REST STATE: 8 live / 8 build text(s) inside panels not shown at rest left out (live: zero-size clip 7, aria-hidden 1; build: zero-size clip 7, aria-hidden 1) — --strict-names counts them
+
+■ footer: ✓ parity — 26 paired of 26/26 texts, 0/0 icons
+  region live:  div.footer-navigation[role=contentinfo] — [role=contentinfo] landmark, the most links of 2, box 30,2347 300×1082; selector body > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5) > div:nth-of-type(1)
+  region build: div.footer-navigation[role=contentinfo] — [role=contentinfo] landmark, box 30,2347 300×1082; selector body > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

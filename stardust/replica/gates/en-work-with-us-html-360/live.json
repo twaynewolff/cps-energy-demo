@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+  "width": 360,
+  "at": "2026-12-17T17:49:27.128Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-17T17:49:27.128Z",
+    "height": 2400
+  }
+}

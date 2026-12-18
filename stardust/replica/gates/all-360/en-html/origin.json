@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cpsenergy.com/en.html",
+  "reference": {
+    "dir": "stardust/replica/gates/en-html-360",
+    "capturedAt": "2026-12-17T17:18:56.024Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/en-html-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-17T19:22:32.740Z"
+}

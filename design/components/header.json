@@ -1,0 +1,105 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "no-mma",
+      "class": "no-mma"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "mobile-bar",
+      "selector": ".header .header-bar-wrap",
+      "description": "navy bar below 1200px: logo, search, language, menu toggle"
+    },
+    {
+      "part": "masthead",
+      "selector": ".header .cps-masthead",
+      "description": "navy masthead at 1200px and up: logo, search, language, pills"
+    },
+    {
+      "part": "search",
+      "selector": ".header .header-search form",
+      "repeats": true,
+      "description": "search widget over /query-index.json"
+    },
+    {
+      "part": "menu",
+      "selector": ".header .cps-main-menu",
+      "description": "mega-menu row; off-canvas drawer below 1200px"
+    },
+    {
+      "part": "menu-item",
+      "selector": ".header .cps-topnav-menu",
+      "repeats": true,
+      "description": "top item: button + click-to-open panel"
+    },
+    {
+      "part": "panel-column",
+      "selector": ".header .cps-secondary-menu-list",
+      "repeats": true
+    },
+    {
+      "part": "account",
+      "selector": ".header .header-login-dropdown",
+      "description": "Manage My Account sign-in, hidden at rest"
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "link"
+    },
+    {
+      "name": "panels",
+      "type": "list",
+      "of": [
+        {
+          "name": "title",
+          "type": "link"
+        },
+        {
+          "name": "columns",
+          "type": "list",
+          "of": [
+            {
+              "name": "item",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tools",
+      "type": "list",
+      "of": [
+        {
+          "name": "search-label",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "type": "link"
+        },
+        {
+          "name": "contact",
+          "type": "link"
+        },
+        {
+          "name": "account",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "account",
+      "type": "text"
+    }
+  ]
+}

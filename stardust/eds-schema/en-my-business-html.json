@@ -1,0 +1,187 @@
+{
+ "source": "file:///workspace/b58953e7/stardust/.work/rollout/en-my-business-html/roundtrip-proto.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "My Business"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "More services for your business"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Services for My Business"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Learn More",
+     "href": "../content/corporate/en/my-business/services-for-my-business.html?cid=viamybusiness"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Commercial Demand Response"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Learn More",
+     "href": "../content/corporate/en/my-business/savenow/comm-dr.html?cid=viamybusiness"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Construction & Renovation"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Learn More",
+     "href": "../content/corporate/en/construction-and-renovation.html?cid=viamybusiness"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Manage My Account (MMA)"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Learn More",
+     "href": "../content/corporate/en/customer-support/manage-my-account.html?cid=viamybusiness"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Current / Report an Outage"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Learn More",
+     "href": "../content/corporate/en/customer-support/outage-center.html?cid=viamybusiness"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Helpful Links"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Understanding Your Bill",
+     "href": "../content/corporate/en/about-us/who-we-are/financial-information/fuel-charges.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Rates",
+     "href": "../content/corporate/en/about-us/who-we-are/rates.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Manage My Account (MMA)",
+     "href": "../content/corporate/en/customer-support/manage-my-account.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Request Services for My Business",
+     "href": "../content/corporate/en/my-business/services-for-my-business.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "Overall Safety",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "Sustainable Tomorrow Energy Plan (STEP)",
+     "href": "../content/corporate/en/my-business/savenow.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Commercial Demand Response",
+     "href": "../content/corporate/en/my-business/savenow/comm-dr.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Manage My Properties",
+     "href": "../content/corporate/en/my-business/manage-my-properties.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Commercial Energy Saving Strategies",
+     "href": "../content/corporate/en/my-business/savenow/low-cost-strategies.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Ways to Pay My Bill",
+     "href": "../content/corporate/en/customer-support/ways-to-pay-my-bill.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.tile-col",
+     "count": 3,
+     "unit": {
+      "headings": 2,
+      "ctas": 2,
+      "imgs": 2,
+      "textRuns": 4
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.image-tile",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.image-tile",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

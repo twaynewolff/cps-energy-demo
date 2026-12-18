@@ -1,0 +1,106 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "image-tile",
+  "title": "Image tile",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "cards",
+      "class": "cards"
+    },
+    {
+      "name": "teasers",
+      "class": "teasers"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".image-tile .image-tile-heading",
+      "description": "optional grid heading (h2), visually hidden"
+    },
+    {
+      "part": "grid",
+      "selector": ".image-tile .image-tile-grid",
+      "description": "three columns (stacked below 768px); items flow column-major, ceil(n/3) per column"
+    },
+    {
+      "part": "column",
+      "selector": ".image-tile .image-tile-col",
+      "repeats": true
+    },
+    {
+      "part": "tile",
+      "selector": ".image-tile .image-tile-tile",
+      "repeats": true,
+      "description": "navy title bar over the image; Learn More button pinned bottom-right"
+    },
+    {
+      "part": "tile-title",
+      "selector": ".image-tile .image-tile-title",
+      "repeats": true
+    },
+    {
+      "part": "tile-card",
+      "selector": ".image-tile .image-tile-card",
+      "repeats": true
+    },
+    {
+      "part": "tile-link",
+      "selector": ".image-tile .image-tile-link",
+      "repeats": true
+    },
+    {
+      "part": "list",
+      "selector": ".image-tile .image-tile-list",
+      "repeats": true,
+      "description": "link list: orange title bar, caret bullets"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "lists",
+      "type": "list",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

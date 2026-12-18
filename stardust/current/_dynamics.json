@@ -1,0 +1,2272 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-17T17:00:27.926Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.cpsenergy.com/en.html",
+   "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+   "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+   "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+   "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+   "https://www.cpsenergy.com/en/construction-and-renovation.html"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/en.html": {
+   "url": "https://www.cpsenergy.com/en.html",
+   "status": 200,
+   "host": "www.cpsenergy.com",
+   "title": "Welcome to CPS Energy",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "appLogin",
+     "action": "javascript:login();",
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 2,
+     "signature": [
+      "text:appUname",
+      "password:appPwrd"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/customer-support/outage-center.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/work-with-us/procurement-and-suppliers.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/construction-and-renovation.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/work-with-us/career-center-jobs.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/about-us.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/about-us/who-we-are/board-meetings.html?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://newsroom.cpsenergy.com/?linkvar=QuickLink",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "Granite": [
+     "Sling",
+     "Util",
+     "HTTP",
+     "I18n",
+     "TouchIndicator",
+     "OptOutUtil",
+     "Toggles",
+     "$",
+     "csrf"
+    ],
+    "CQ": [
+     "shared",
+     "Sling",
+     "I18n",
+     "WCM",
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 18,
+   "inlineFetch": false,
+   "mainText": 2581,
+   "domAddedAfterLoad": 10,
+   "hosts": {
+    "www.cpsenergy.com": 40,
+    "static.cloudflareinsights.com": 1,
+    "fonts.googleapis.com": 1,
+    "fonts.gstatic.com": 1,
+    "assets.adobedtm.com": 3,
+    "zn3kagzzd8abzrq83-cpsenergy.siteintercept.qualtrics.com": 1,
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com": 1,
+    "siteintercept.qualtrics.com": 6,
+    "dpm.demdex.net": 2,
+    "sr.qualtrics.com": 1,
+    "cpsenergy.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "target.cpsenergy.com": 1,
+    "smetrics.cpsenergy.com": 1,
+    "pdx1.sr.qualtrics.com": 1
+   },
+   "thirdPartyHosts": [
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "assets.adobedtm.com",
+    "zn3kagzzd8abzrq83-cpsenergy.siteintercept.qualtrics.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "siteintercept.qualtrics.com",
+    "dpm.demdex.net",
+    "sr.qualtrics.com",
+    "cpsenergy.demdex.net",
+    "cm.everesttech.net",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "scripts": [
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/jquery.lc-dd9b395c741ce2784096e26619e14910-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/main.lc-690ba627a9a2eeef0733ede272cf726b-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/shared.lc-41f79c8a45bb1766981ec4ca82d7e0e6-lc.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://www.cpsenergy.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-base.lc-6072d869c99fa3877bb7e2e0360d9bc7-lc.min.js",
+    "https://assets.adobedtm.com/fbc75b5f14d8/55cd181a516a/launch-1b33e6dfcea3.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://zn3kagzzd8abzrq83-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_3kaGZzd8aBzRQ83",
+    "https://zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_8IKQ1oPRPWUxdyd",
+    "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=www.cpsenergy.com",
+    "https://siteintercept.qualtrics.com/dxjsmodule/266.c0140ce25673b8e24d1d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/666.aa655833f7906799043a.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/21.52203db99e4f6b93d14d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cpsenergy.com",
+     "path": "/libs/granite/csrf/token.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.cpsenergy.com",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://www.cpsenergy.com/cdn-cgi/rum"
+    },
+    {
+     "method": "POST",
+     "host": "target.cpsenergy.com",
+     "path": "/rest/v1/delivery",
+     "query": [
+      "client",
+      "sessionId",
+      "version"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://target.cpsenergy.com/rest/v1/delivery"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+    "GET dpm.demdex.net/id",
+    "POST sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+    "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.cpsenergy.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1797526828034,\"pageloadId\":\"326b12e6-29af-48cd-85b7-d6948368f73f\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.cpsenergy.com/en.html\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":13876945,\"usedJSHeapSize\":10395417,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":240,\"firstContentfulPaint\":0,\"timing"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_3kaGZzd8aBzRQ83&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen.html&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A00%3A29.545Z"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_8IKQ1oPRPWUxdyd&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen.html&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A00%3A29.546Z"
+    },
+    {
+     "url": "https://sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+     "body": "{\"isTestSession\":false,\"brandId\":\"cpsenergy\",\"brandDc\":\"pdx1\",\"zoneId\":\"ZN_8IKQ1oPRPWUxdyd\",\"customMetadata\":[{\"id\":\"CM_2\",\"value\":\"\"},{\"id\":\"CM_3\",\"value\":\"\"}],\"metadata\":[{\"id\":\"StartingUrl\",\"value\":\"https://www.cpsenergy.com/en.html\"},{\"id\":\"Device\",\"value\":\"Desktop\"},{\"id\":\"UserAgent\",\"value\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://target.cpsenergy.com/rest/v1/delivery?client=cpsenergy&sessionId=cb2798229fa8426ca1045474670aa3df&version=2.11.7",
+     "body": "{\"requestId\":\"49b14c18231b49f383eda1b32695e0ca\",\"context\":{\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36\",\"clientHints\":{\"mobile\":false,\"platform\":\"Linux\",\"browserUAWithMajorVersion\":\"\\\"Not)A;Brand\\\";v=\\\"99\\\", \\\"Chromium\\\";v=\\\"160\\\"\"},\"timeOffsetInMinutes\":0,\"channel\":\"web\",\"screen\":{\"width\":1440,\"height\":900,\"orientation\":\"lands"
+    }
+   ],
+   "textAtLoad": 2581,
+   "mainEmptyAtLoad": false
+  },
+  "/en/my-home.html": {
+   "url": "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+   "status": 200,
+   "host": "www.cpsenergy.com",
+   "title": "My Home",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:login();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:mobileLogin();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "Granite": [
+     "Sling",
+     "Util",
+     "HTTP",
+     "I18n",
+     "TouchIndicator",
+     "OptOutUtil",
+     "Toggles",
+     "$",
+     "csrf"
+    ],
+    "CQ": [
+     "shared",
+     "Sling",
+     "I18n",
+     "WCM",
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 10,
+   "inlineFetch": false,
+   "mainText": 1963,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "www.cpsenergy.com": 27,
+    "fonts.googleapis.com": 1,
+    "static.cloudflareinsights.com": 1,
+    "fonts.gstatic.com": 1,
+    "assets.adobedtm.com": 3,
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com": 1,
+    "siteintercept.qualtrics.com": 5,
+    "dpm.demdex.net": 2,
+    "cpsenergy.demdex.net": 1,
+    "sr.qualtrics.com": 1,
+    "cm.everesttech.net": 1,
+    "smetrics.cpsenergy.com": 1,
+    "pdx1.sr.qualtrics.com": 2
+   },
+   "thirdPartyHosts": [
+    "fonts.googleapis.com",
+    "static.cloudflareinsights.com",
+    "fonts.gstatic.com",
+    "assets.adobedtm.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "siteintercept.qualtrics.com",
+    "dpm.demdex.net",
+    "cpsenergy.demdex.net",
+    "sr.qualtrics.com",
+    "cm.everesttech.net",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "scripts": [
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/shared.lc-41f79c8a45bb1766981ec4ca82d7e0e6-lc.min.js",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/jquery.lc-dd9b395c741ce2784096e26619e14910-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/main.lc-690ba627a9a2eeef0733ede272cf726b-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-datepicker.lc-4ca17cceac5843698ba3e191101bf30a-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-base.lc-6072d869c99fa3877bb7e2e0360d9bc7-lc.min.js",
+    "https://assets.adobedtm.com/fbc75b5f14d8/55cd181a516a/launch-1b33e6dfcea3.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_8IKQ1oPRPWUxdyd",
+    "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=www.cpsenergy.com",
+    "https://siteintercept.qualtrics.com/dxjsmodule/266.c0140ce25673b8e24d1d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/666.aa655833f7906799043a.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/21.52203db99e4f6b93d14d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cpsenergy.com",
+     "path": "/libs/granite/csrf/token.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.cpsenergy.com",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://www.cpsenergy.com/cdn-cgi/rum"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET dpm.demdex.net/id",
+    "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+    "POST sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+    "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.cpsenergy.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1797526839528,\"pageloadId\":\"e31cb7df-b581-41a5-a4e2-c35a9ef014ca\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.cpsenergy.com/en/my-home.html\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":11369880,\"usedJSHeapSize\":9314960,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":432,\"firstContentfulPaint\":43"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_8IKQ1oPRPWUxdyd&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen%2Fmy-home.html%3Flinkvar%3Dfooterlink&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A00%3A40.204Z"
+    },
+    {
+     "url": "https://sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+     "body": "{\"isTestSession\":false,\"brandId\":\"cpsenergy\",\"brandDc\":\"pdx1\",\"zoneId\":\"ZN_8IKQ1oPRPWUxdyd\",\"customMetadata\":[{\"id\":\"CM_2\",\"value\":\"\"},{\"id\":\"CM_3\",\"value\":\"\"}],\"metadata\":[{\"id\":\"StartingUrl\",\"value\":\"https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink\"},{\"id\":\"Device\",\"value\":\"Desktop\"},{\"id\":\"UserAgent\",\"value\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr"
+    }
+   ],
+   "textAtLoad": 1963,
+   "mainEmptyAtLoad": false
+  },
+  "/en/my-business.html": {
+   "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+   "status": 200,
+   "host": "www.cpsenergy.com",
+   "title": "My Business",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:login();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:mobileLogin();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?cid=viamybusiness",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "Granite": [
+     "Sling",
+     "Util",
+     "HTTP",
+     "I18n",
+     "TouchIndicator",
+     "OptOutUtil",
+     "Toggles",
+     "$",
+     "csrf"
+    ],
+    "CQ": [
+     "shared",
+     "Sling",
+     "I18n",
+     "WCM",
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 10,
+   "inlineFetch": false,
+   "mainText": 1504,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "www.cpsenergy.com": 32,
+    "static.cloudflareinsights.com": 1,
+    "fonts.googleapis.com": 1,
+    "fonts.gstatic.com": 1,
+    "assets.adobedtm.com": 3,
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com": 1,
+    "dpm.demdex.net": 2,
+    "siteintercept.qualtrics.com": 5,
+    "cpsenergy.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "sr.qualtrics.com": 1,
+    "smetrics.cpsenergy.com": 1,
+    "pdx1.sr.qualtrics.com": 2
+   },
+   "thirdPartyHosts": [
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "assets.adobedtm.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "dpm.demdex.net",
+    "siteintercept.qualtrics.com",
+    "cpsenergy.demdex.net",
+    "cm.everesttech.net",
+    "sr.qualtrics.com",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "scripts": [
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/shared.lc-41f79c8a45bb1766981ec4ca82d7e0e6-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-datepicker.lc-4ca17cceac5843698ba3e191101bf30a-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/jquery.lc-dd9b395c741ce2784096e26619e14910-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/main.lc-690ba627a9a2eeef0733ede272cf726b-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://www.cpsenergy.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-base.lc-6072d869c99fa3877bb7e2e0360d9bc7-lc.min.js",
+    "https://assets.adobedtm.com/fbc75b5f14d8/55cd181a516a/launch-1b33e6dfcea3.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_8IKQ1oPRPWUxdyd",
+    "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=www.cpsenergy.com",
+    "https://siteintercept.qualtrics.com/dxjsmodule/266.c0140ce25673b8e24d1d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/666.aa655833f7906799043a.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/21.52203db99e4f6b93d14d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cpsenergy.com",
+     "path": "/libs/granite/csrf/token.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.cpsenergy.com",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://www.cpsenergy.com/cdn-cgi/rum"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET dpm.demdex.net/id",
+    "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+    "POST sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+    "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.cpsenergy.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1797526851058,\"pageloadId\":\"8e4b3345-489d-40b1-879f-e12bdcbf899b\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.cpsenergy.com/en/my-business.html\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":12755620,\"usedJSHeapSize\":10136032,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":484,\"firstContentfulPain"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_8IKQ1oPRPWUxdyd&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen%2Fmy-business.html%3Flinkvar%3Dfooterlink&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A00%3A52.236Z"
+    },
+    {
+     "url": "https://sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+     "body": "{\"isTestSession\":false,\"brandId\":\"cpsenergy\",\"brandDc\":\"pdx1\",\"zoneId\":\"ZN_8IKQ1oPRPWUxdyd\",\"customMetadata\":[{\"id\":\"CM_2\",\"value\":\"\"},{\"id\":\"CM_3\",\"value\":\"\"}],\"metadata\":[{\"id\":\"StartingUrl\",\"value\":\"https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink\"},{\"id\":\"Device\",\"value\":\"Desktop\"},{\"id\":\"UserAgent\",\"value\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)"
+    }
+   ],
+   "textAtLoad": 1504,
+   "mainEmptyAtLoad": false
+  },
+  "/en/about-us.html": {
+   "url": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+   "status": 200,
+   "host": "www.cpsenergy.com",
+   "title": "About Us",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:login();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:mobileLogin();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/Financial_Fact_Sheet_FY2026_62326_ADA.pdf",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/financial-information.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/economic-development.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/honors-and-awards.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/senior-leadership.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/trustees.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/about-us/who-we-are/board-meetings.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/about-us/who-we-are/cic-community-input-committee.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://www.youtube.com/embed/431rIkAgspA?si=Jicwq-biqq9c3EUu&enablejsapi=1&rel=0",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://www.youtube.com/embed/431rIkAgspA?si=Jicwq-biqq9c3EUu&enablejsapi=1&rel=0",
+     "title": "CPS Energy - Who We Are",
+     "w": 710,
+     "h": 410
+    },
+    {
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "Granite": [
+     "Sling",
+     "Util",
+     "HTTP",
+     "I18n",
+     "TouchIndicator",
+     "OptOutUtil",
+     "Toggles",
+     "$",
+     "csrf"
+    ],
+    "CQ": [
+     "shared",
+     "Sling",
+     "I18n",
+     "WCM",
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite",
+    "YT"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 10,
+   "inlineFetch": false,
+   "mainText": 4365,
+   "domAddedAfterLoad": 2,
+   "hosts": {
+    "www.cpsenergy.com": 49,
+    "static.cloudflareinsights.com": 1,
+    "fonts.googleapis.com": 1,
+    "fonts.gstatic.com": 3,
+    "www.youtube.com": 21,
+    "static.doubleclick.net": 2,
+    "googleads.g.doubleclick.net": 4,
+    "www.google.com": 2,
+    "i.ytimg.com": 2,
+    "yt3.ggpht.com": 2,
+    "www.gstatic.com": 1,
+    "jnn-pa.googleapis.com": 2,
+    "assets.adobedtm.com": 3,
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com": 1,
+    "siteintercept.qualtrics.com": 5,
+    "dpm.demdex.net": 2,
+    "sr.qualtrics.com": 1,
+    "cm.everesttech.net": 1,
+    "cpsenergy.demdex.net": 1,
+    "smetrics.cpsenergy.com": 1,
+    "pdx1.sr.qualtrics.com": 2
+   },
+   "thirdPartyHosts": [
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "www.youtube.com",
+    "static.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "i.ytimg.com",
+    "yt3.ggpht.com",
+    "www.gstatic.com",
+    "jnn-pa.googleapis.com",
+    "assets.adobedtm.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "siteintercept.qualtrics.com",
+    "dpm.demdex.net",
+    "sr.qualtrics.com",
+    "cm.everesttech.net",
+    "cpsenergy.demdex.net",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "scripts": [
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/main.lc-690ba627a9a2eeef0733ede272cf726b-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-datepicker.lc-4ca17cceac5843698ba3e191101bf30a-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/shared.lc-41f79c8a45bb1766981ec4ca82d7e0e6-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/jquery.lc-dd9b395c741ce2784096e26619e14910-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-base.lc-6072d869c99fa3877bb7e2e0360d9bc7-lc.min.js",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.cB3tjSkx6pw.2021.O/am=AAAAAAABAOA/d=1/excm=base,root/br=1/rs=AGKMywGzzwRgampVgwkpvwrTWmNaJZc4uw/m=root,base",
+    "https://www.youtube.com/s/player/1ba5f3ca/player_embed_es6_tcl.vflset/en_US/base.js",
+    "https://static.doubleclick.net/instream/ad_status.js",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.cB3tjSkx6pw.2021.O/ck=ytembeds.base.pbu_ZktRQ70.L.W.O/am=AAAAAAABAOA/d=1/exm=base,root/excm=base,root/ed=1/br=1/rs=AGKMywGW01BlmLM1NKZ6W",
+    "https://www.google.com/js/th/nKLRcHtW_TigpJtdLQ2WeF90rKv1zjHUtN6f6v7nnck.js",
+    "https://assets.adobedtm.com/fbc75b5f14d8/55cd181a516a/launch-1b33e6dfcea3.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_8IKQ1oPRPWUxdyd",
+    "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=www.cpsenergy.com",
+    "https://www.youtube.com/iframe_api",
+    "https://www.youtube.com/s/player/1ba5f3ca/www-widgetapi.vflset/www-widgetapi.js",
+    "https://siteintercept.qualtrics.com/dxjsmodule/666.aa655833f7906799043a.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/266.c0140ce25673b8e24d1d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/21.52203db99e4f6b93d14d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cpsenergy.com",
+     "path": "/libs/granite/csrf/token.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.cpsenergy.com",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://www.cpsenergy.com/cdn-cgi/rum"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET googleads.g.doubleclick.net/pagead/id",
+    "GET www.gstatic.com/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+    "POST jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+    "POST www.youtube.com/youtubei/v1/log_event",
+    "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+    "GET dpm.demdex.net/id",
+    "POST sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+    "GET www.youtube.com/embed/establish_zw",
+    "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback"
+   ],
+   "postBodies": [
+    {
+     "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+     "body": "[\"O43z0dpjhgX20SCx4KAo\",\"$L7A5sNRRAAa96ggRnereAb-Xciy18RinAEABpXc_lx59l5k8xYB8bQODHg1LEW_ykCr95ugkFr3V6jdjdUvMWP1zee1-Hoe8z6qsAkBKgA0oICZlpQ767aV2ngAAAGPOAAAABfQBB-IAWmWn8O1vly8-8RqIvjuBnNcPRIQgz_KxzAd1ACDLaZa8udYjC6fCVPZjtUWrRxPtIB6aGW9SqrZr3KESdLKwNiyiT-6i7AmG1npIR1AJT1jbjsCRurAmyiAgrgUFWPc7V_gJMzFij0UIN-EzWntmUfQEQ-5dBw6JeN5r3WfX8twFTA2KRHF6mgz2bzmnFrlpX1CM6FwOe5e6ehxMIkyiQAbdgZFDAUD9HdQgWosF09"
+    },
+    {
+     "url": "https://www.cpsenergy.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1797526863195,\"pageloadId\":\"d9788302-c996-476e-bcfe-bd2cc4795e75\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.cpsenergy.com/en/about-us.html\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":13824981,\"usedJSHeapSize\":10937601,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":452,\"firstContentfulPaint\":"
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261216.00.00\",\"configInfo\":{\"appInstallData\":\"CM-qkNkGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCc2dEcEM_-0xwQjuTRHBCYjbgiELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBDM364FEN_Q0xwQ3rzOHBC629McEIHNzhwQmY2xBRC1wNMcEL7X0xwQr4bPHBDl3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcENOk0hwQvYqwBRCXr9IcEMnU0xwQma_SHBDW0tMcENLg0xwQyNLTHBD96tMcEMXV0xw"
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261216.00.00\",\"configInfo\":{\"appInstallData\":\"CM-qkNkGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCc2dEcEM_-0xwQjuTRHBCYjbgiELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBDM364FEN_Q0xwQ3rzOHBC629McEIHNzhwQmY2xBRC1wNMcEL7X0xwQr4bPHBDl3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcENOk0hwQvYqwBRCXr9IcEMnU0xwQma_SHBDW0tMcENLg0xwQyNLTHBD96tMcEMXV0xw"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_8IKQ1oPRPWUxdyd&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen%2Fabout-us.html%3Flinkvar%3Dfooterlink&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A01%3A04.960Z"
+    },
+    {
+     "url": "https://sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+     "body": "{\"isTestSession\":false,\"brandId\":\"cpsenergy\",\"brandDc\":\"pdx1\",\"zoneId\":\"ZN_8IKQ1oPRPWUxdyd\",\"customMetadata\":[{\"id\":\"CM_2\",\"value\":\"\"},{\"id\":\"CM_3\",\"value\":\"\"}],\"metadata\":[{\"id\":\"StartingUrl\",\"value\":\"https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink\"},{\"id\":\"Device\",\"value\":\"Desktop\"},{\"id\":\"UserAgent\",\"value\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Ch"
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261216.00.00\",\"configInfo\":{\"appInstallData\":\"CM-qkNkGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCc2dEcEM_-0xwQjuTRHBCYjbgiELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBDM364FEN_Q0xwQ3rzOHBC629McEIHNzhwQmY2xBRC1wNMcEL7X0xwQr4bPHBDl3tMcEPWV0xwQu4y4IhDQ19McEI_70xwQ8bTQHBDQ9NMcENOk0hwQvYqwBRCXr9IcEMnU0xwQma_SHBDW0tMcENLg0xwQyNLTHBD96tMcEMXV0xw"
+    },
+    {
+     "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+     "body": "[\"O43z0dpjhgX20SCx4KAo\",\"$OaY5psJRAAa96ggRnereN_Oqi2NnmiinAEABpXc_l4nyyT1eV-Q_jqN5cq9CsuVZ5zhgwHzbIdaC9-5HpYyJqUMGeelN_mIkJizpHXYVc1ICtDHoKgM0sMCUngAAAE7OAAAABfQBB-IAW7okGm2noMKZGogh5bzvvut69eL0jyTlq44giJ6lVdTyRGE_kccXhBLEdb_vPWdk-idQVmt2cSbr-N67_3_bua3ND9l8rYGg1L1_HldIwMGNFGZc2YZtApmNrhgFBR6OugDP3Ip0Y8JEFGo1-nnnZcyWPJn4AZBjiDHM4uiCs5ceo2TAE7DDZ35ZX-WccUwRTYPuiVcgoFx4ZQbJroDUSPJE_CnCB7x7mpwf-D035f"
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261216.00.00\",\"configInfo\":{\"appInstallData\":\"CNCqkNkGEMn2gBMQyvuAExC_ntMcEMGP0BwQvbauBRCc2dEcEM_-0xwQjuTRHBCYjbgiELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBDM364FEN_Q0xwQ3rzOHBC629McEIHNzhwQmY2xBRC1wNMcEIiNuCIQvtfTHBCvhs8cEOXe0xwQ9ZXTHBC7jLgiENDX0xwQj_vTHBDxtNAcEND00xwQ06TSHBC9irAFEJev0hwQydTTHBCZr9IcENbS0xwQ0uDTHBDI0tMcEP3q0xw"
+    }
+   ],
+   "textAtLoad": 4365,
+   "mainEmptyAtLoad": false
+  },
+  "/en/work-with-us.html": {
+   "url": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+   "status": 200,
+   "host": "www.cpsenergy.com",
+   "title": "Work With Us",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:login();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:mobileLogin();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "Granite": [
+     "Sling",
+     "Util",
+     "HTTP",
+     "I18n",
+     "TouchIndicator",
+     "OptOutUtil",
+     "Toggles",
+     "$",
+     "csrf"
+    ],
+    "CQ": [
+     "shared",
+     "Sling",
+     "I18n",
+     "WCM",
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 10,
+   "inlineFetch": false,
+   "mainText": 1372,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "www.cpsenergy.com": 28,
+    "static.cloudflareinsights.com": 1,
+    "fonts.googleapis.com": 1,
+    "fonts.gstatic.com": 1,
+    "assets.adobedtm.com": 3,
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com": 1,
+    "siteintercept.qualtrics.com": 5,
+    "sr.qualtrics.com": 1,
+    "dpm.demdex.net": 2,
+    "smetrics.cpsenergy.com": 1,
+    "cpsenergy.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "pdx1.sr.qualtrics.com": 2
+   },
+   "thirdPartyHosts": [
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "assets.adobedtm.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "siteintercept.qualtrics.com",
+    "sr.qualtrics.com",
+    "dpm.demdex.net",
+    "cpsenergy.demdex.net",
+    "cm.everesttech.net",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "scripts": [
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/main.lc-690ba627a9a2eeef0733ede272cf726b-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/shared.lc-41f79c8a45bb1766981ec4ca82d7e0e6-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/jquery.lc-dd9b395c741ce2784096e26619e14910-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-datepicker.lc-4ca17cceac5843698ba3e191101bf30a-lc.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://www.cpsenergy.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-base.lc-6072d869c99fa3877bb7e2e0360d9bc7-lc.min.js",
+    "https://assets.adobedtm.com/fbc75b5f14d8/55cd181a516a/launch-1b33e6dfcea3.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_8IKQ1oPRPWUxdyd",
+    "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=www.cpsenergy.com",
+    "https://siteintercept.qualtrics.com/dxjsmodule/666.aa655833f7906799043a.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/266.c0140ce25673b8e24d1d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/21.52203db99e4f6b93d14d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cpsenergy.com",
+     "path": "/libs/granite/csrf/token.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.cpsenergy.com",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://www.cpsenergy.com/cdn-cgi/rum"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+    "POST sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+    "GET dpm.demdex.net/id",
+    "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.cpsenergy.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1797526876290,\"pageloadId\":\"15aa5bde-c1cc-4251-8670-e536243ce133\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.cpsenergy.com/en/work-with-us.html\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":11967473,\"usedJSHeapSize\":10084133,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":384,\"firstContentfulPai"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_8IKQ1oPRPWUxdyd&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen%2Fwork-with-us.html%3Flinkvar%3Dfooterlink&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A01%3A16.898Z"
+    },
+    {
+     "url": "https://sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+     "body": "{\"isTestSession\":false,\"brandId\":\"cpsenergy\",\"brandDc\":\"pdx1\",\"zoneId\":\"ZN_8IKQ1oPRPWUxdyd\",\"customMetadata\":[{\"id\":\"CM_2\",\"value\":\"\"},{\"id\":\"CM_3\",\"value\":\"\"}],\"metadata\":[{\"id\":\"StartingUrl\",\"value\":\"https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink\"},{\"id\":\"Device\",\"value\":\"Desktop\"},{\"id\":\"UserAgent\",\"value\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko"
+    }
+   ],
+   "textAtLoad": 1372,
+   "mainEmptyAtLoad": false
+  },
+  "/en/construction-and-renovation.html": {
+   "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+   "status": 200,
+   "host": "www.cpsenergy.com",
+   "title": "Construction & Renovation",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:login();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    },
+    {
+     "name": "mmaLogin",
+     "action": "javascript:mobileLogin();",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/construction-and-renovation/latest-updates.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://secure.cpsenergy.com/crportal/#/sso",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/distributed-generation.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/construction-and-renovation/ansl-request.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/pole-attachment-services.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/construction-and-renovation/joint-trench-program.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/meter-socket.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "https://www.cpsenergy.com/en/construction-and-renovation/customer-construction-cost.html",
+     "marker": "gt-link-overlay",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://cpsenergy.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cpsenergy.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://secure.cpsenergy.com/crportal/#/sso",
+    "https://secure.cpsenergy.com/crportal/#/sso",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "Granite": [
+     "Sling",
+     "Util",
+     "HTTP",
+     "I18n",
+     "TouchIndicator",
+     "OptOutUtil",
+     "Toggles",
+     "$",
+     "csrf"
+    ],
+    "CQ": [
+     "shared",
+     "Sling",
+     "I18n",
+     "WCM",
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 10,
+   "inlineFetch": false,
+   "mainText": 2742,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "www.cpsenergy.com": 66,
+    "static.cloudflareinsights.com": 1,
+    "fonts.googleapis.com": 1,
+    "fonts.gstatic.com": 1,
+    "assets.adobedtm.com": 3,
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com": 1,
+    "siteintercept.qualtrics.com": 5,
+    "dpm.demdex.net": 2,
+    "sr.qualtrics.com": 1,
+    "cpsenergy.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "smetrics.cpsenergy.com": 1,
+    "pdx1.sr.qualtrics.com": 2
+   },
+   "thirdPartyHosts": [
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "assets.adobedtm.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "siteintercept.qualtrics.com",
+    "dpm.demdex.net",
+    "sr.qualtrics.com",
+    "cpsenergy.demdex.net",
+    "cm.everesttech.net",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "scripts": [
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/jquery.lc-dd9b395c741ce2784096e26619e14910-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/main.lc-690ba627a9a2eeef0733ede272cf726b-lc.min.js",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/foundation/clientlibs/shared.lc-41f79c8a45bb1766981ec4ca82d7e0e6-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-datepicker.lc-4ca17cceac5843698ba3e191101bf30a-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://www.cpsenergy.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.cpsenergy.com/etc.clientlibs/cpsenergy/clientlibs/clientlib-base.lc-6072d869c99fa3877bb7e2e0360d9bc7-lc.min.js",
+    "https://assets.adobedtm.com/fbc75b5f14d8/55cd181a516a/launch-1b33e6dfcea3.min.js",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-enhancer@%5E2/src/index.js",
+    "https://zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_8IKQ1oPRPWUxdyd",
+    "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=www.cpsenergy.com",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-enhancer@%5E2/src/plugins/a11y.js",
+    "https://siteintercept.qualtrics.com/dxjsmodule/666.aa655833f7906799043a.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/266.c0140ce25673b8e24d1d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://siteintercept.qualtrics.com/dxjsmodule/21.52203db99e4f6b93d14d.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&Q_BRANDID=cpsenergy",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-enhancer@%5E2/src/plugins/form.js",
+    "https://www.cpsenergy.com/.rum/@adobe/helix-rum-enhancer@%5E2/src/plugins/cwv.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cpsenergy.com",
+     "path": "/libs/granite/csrf/token.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.cpsenergy.com",
+     "path": "/cdn-cgi/rum",
+     "query": [],
+     "status": 204,
+     "contentType": "text/plain",
+     "example": "https://www.cpsenergy.com/cdn-cgi/rum"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+    "GET dpm.demdex.net/id",
+    "POST sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+    "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.cpsenergy.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1797526887696,\"pageloadId\":\"91c7c237-373a-4176-9b51-902bf8aedf7b\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.cpsenergy.com/en/construction-and-renovation.html\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":13574213,\"usedJSHeapSize\":10746033,\"jsHeapSizeLimit\":4395630592},\"firstPaint\":280,\"fir"
+    },
+    {
+     "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_8IKQ1oPRPWUxdyd&Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web",
+     "body": "Q_LOC=https%3A%2F%2Fwww.cpsenergy.com%2Fen%2Fconstruction-and-renovation.html&xmdRetryCount=0&hasAnalyticsConsent=null&Timestamp=2026-12-17T17%3A01%3A28.395Z"
+    },
+    {
+     "url": "https://sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/create",
+     "body": "{\"isTestSession\":false,\"brandId\":\"cpsenergy\",\"brandDc\":\"pdx1\",\"zoneId\":\"ZN_8IKQ1oPRPWUxdyd\",\"customMetadata\":[{\"id\":\"CM_2\",\"value\":\"\"},{\"id\":\"CM_3\",\"value\":\"\"}],\"metadata\":[{\"id\":\"StartingUrl\",\"value\":\"https://www.cpsenergy.com/en/construction-and-renovation.html\"},{\"id\":\"Device\",\"value\":\"Desktop\"},{\"id\":\"UserAgent\",\"value\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Ch"
+    }
+   ],
+   "textAtLoad": 2742,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-cms-app-settings-object-adobedatalayer",
+   "class": "A",
+   "feature": "CMS / app settings object adobeDataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-granite",
+   "class": "A",
+   "feature": "CMS / app settings object Granite",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-cq",
+   "class": "A",
+   "feature": "CMS / app settings object CQ",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "a-first-party-api-post-rest-v1-delivery",
+   "class": "A",
+   "feature": "first-party API POST /rest/v1/delivery",
+   "api": {
+    "method": "POST",
+    "path": "/rest/v1/delivery"
+   },
+   "hint": "api",
+   "evidence": [
+    "POST /rest/v1/delivery?client,sessionId,version → 200"
+   ],
+   "pages": [
+    "/en.html"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 7
+   }
+  },
+  {
+   "id": "a-unknown-third-party-host-www-gstatic-com",
+   "class": "A",
+   "feature": "unknown third-party host www.gstatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.gstatic.com"
+   ],
+   "pages": [
+    "/en/about-us.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-jnn-pa-googleapis-com",
+   "class": "A",
+   "feature": "unknown third-party host jnn-pa.googleapis.com",
+   "hint": "inspect",
+   "evidence": [
+    "jnn-pa.googleapis.com"
+   ],
+   "pages": [
+    "/en/about-us.html"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-libs-granite-csrf-token-json",
+   "class": "D",
+   "feature": "first-party data file GET /libs/granite/csrf/token.json",
+   "api": {
+    "method": "GET",
+    "path": "/libs/granite/csrf/token.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /libs/granite/csrf/token.json → 200"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ],
+   "reach": {
+    "pages": 7,
+    "of": 7
+   }
+  },
+  {
+   "id": "f-form-mmalogin-third-party-2-fields",
+   "class": "F",
+   "feature": "form \"mmaLogin\" → third-party  (2 fields)",
+   "signature": [
+    "text:username",
+    "password:password"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:username,password:password"
+   ],
+   "pages": [
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "f-form-applogin-third-party-2-fields",
+   "class": "F",
+   "feature": "form \"appLogin\" → third-party  (2 fields)",
+   "signature": [
+    "text:appUname",
+    "password:appPwrd"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:appUname,password:appPwrd"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-gt-link-overlay-target-outside-dom-at-captur",
+   "class": "M",
+   "feature": "modal trigger gt-link-overlay → target outside DOM at capture",
+   "hint": "modal",
+   "evidence": [
+    "https://www.cpsenergy.com/en/customer-support/outage-center.html?linkvar=QuickLink",
+    "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=QuickLink",
+    "https://www.cpsenergy.com/en/work-with-us/procurement-and-suppliers.html?linkvar=QuickLink",
+    "https://www.cpsenergy.com/en/construction-and-renovation.html?linkvar=QuickLink",
+    "https://www.cpsenergy.com/content/dam/corporate/en/Documents/Financial_Fact_Sheet_FY2026_62326_ADA.pdf",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/financial-information.html",
+    "https://www.cpsenergy.com/content/corporate/en/work-with-us/procurement-and-suppliers/economic-development.html",
+    "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/honors-and-awards.html",
+    "https://www.cpsenergy.com/en/construction-and-renovation/latest-updates.html",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/step-by-step-process.html",
+    "https://secure.cpsenergy.com/crportal/#/sso",
+    "https://www.cpsenergy.com/content/corporate/en/construction-and-renovation/online-tools.html"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/about-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "s-site-search-form-content-corporate-en-search-html",
+   "class": "S",
+   "feature": "site search form → /content/corporate/en/search.html",
+   "hint": "search",
+   "evidence": [
+    "text:q"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ],
+   "reach": {
+    "pages": 7,
+    "of": 7
+   }
+  },
+  {
+   "id": "t-unknown-third-party-host-static-cloudflareinsights-com",
+   "class": "T",
+   "feature": "unknown third-party host static.cloudflareinsights.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.cloudflareinsights.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "role": "tag manager: Adobe Launch",
+   "hint": "tags",
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "t-feedback-survey-voc-badge",
+   "class": "T",
+   "feature": "feedback: survey / VoC badge",
+   "role": "feedback: survey / VoC badge",
+   "hint": "tags",
+   "evidence": [
+    "zn3kagzzd8abzrq83-cpsenergy.siteintercept.qualtrics.com",
+    "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+    "siteintercept.qualtrics.com",
+    "sr.qualtrics.com",
+    "pdx1.sr.qualtrics.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "role": "analytics: Adobe Analytics / Experience Cloud ID",
+   "hint": "tags",
+   "evidence": [
+    "dpm.demdex.net",
+    "cpsenergy.demdex.net"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "cm.everesttech.net",
+    "static.doubleclick.net",
+    "googleads.g.doubleclick.net"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id-first-party-",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID (first-party subdomain — needs a CNAME on the new host)",
+   "hint": "tags",
+   "evidence": [
+    "smetrics.cpsenergy.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-google-com",
+   "class": "T",
+   "feature": "unknown third-party host www.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.google.com"
+   ],
+   "pages": [
+    "/en/about-us.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-yt3-ggpht-com",
+   "class": "T",
+   "feature": "unknown third-party host yt3.ggpht.com",
+   "hint": "inspect",
+   "evidence": [
+    "yt3.ggpht.com"
+   ],
+   "pages": [
+    "/en/about-us.html"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "0×0"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  },
+  {
+   "id": "v-video-youtube",
+   "class": "V",
+   "feature": "video: YouTube",
+   "role": "video: YouTube",
+   "hint": "media",
+   "evidence": [
+    "www.youtube.com",
+    "i.ytimg.com",
+    "https://www.youtube.com/embed/431rIkAgspA?si=Jicwq-biqq9c3EUu&enablejsapi=1&rel=0"
+   ],
+   "pages": [
+    "/en/about-us.html"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?cid=viamybusiness",
+    "https://www.cpsenergy.com/content/corporate/en/customer-support/manage-my-account.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+    "https://secure.cpsenergy.com/crportal/#/sso"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/my-home.html",
+    "/en/my-business.html",
+    "/en/about-us.html",
+    "/en/work-with-us.html",
+    "/en/construction-and-renovation.html"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 7,
+  "of": 7,
+  "endpoints": {
+   "GET www.cpsenergy.com/libs/granite/csrf/token.json": 7,
+   "GET googleads.g.doubleclick.net/pagead/id": 1,
+   "GET www.gstatic.com/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg": 1,
+   "POST jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT": 1,
+   "POST www.cpsenergy.com/cdn-cgi/rum": 7,
+   "POST www.youtube.com/youtubei/v1/log_event": 1,
+   "POST siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php": 7,
+   "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/validate": 7,
+   "PUT pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback": 7,
+   "GET www.youtube.com/embed/establish_zw": 1,
+   "POST target.cpsenergy.com/rest/v1/delivery": 1
+  },
+  "searchFormPages": 7,
+  "formPages": 1,
+  "triggerPages": {}
+ }
+}

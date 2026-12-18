@@ -1,0 +1,857 @@
+{
+  "slug": "en-my-business-html",
+  "type": "tile-hub",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "title-bar",
+    "image-tile"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "row"
+  ],
+  "canonShas": {
+    "header": "7e6880bae1b4",
+    "footer": null,
+    "css": "bd2ef186b870"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "My Business | CPS Energy",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "My Business | CPS Energy",
+    "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink"
+  },
+  "migratedAt": "2026-12-17T18:07:00Z",
+  "designSha": "e55d658a0e81",
+  "migrationJsonSha": "5320e348a920",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f3272aa7bdf8",
+  "sourceProposedSha": "ac8f0efc3a51",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [
+    {
+      "kind": "structural-wrap",
+      "source": "div[role=main]#maincontent",
+      "target": "<main> wrapping div#maincontent … through the last row before .footer-wrapper",
+      "reason": "migrate strict 2 (no <main>); the gated prototype is unchanged, the source copy is <slug>-main.html"
+    }
+  ],
+  "assetsBundled": 22,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/content/corporate/en/customer-support/contact-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=new-mainmobile",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/customer-assist-programs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill/reconnect-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/outage-center.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/contact-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savings-programs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savings-programs/rate_estimator_residential.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savings-programs/energy-cost-calculator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savings-programs/energy-saving--tips.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/redirect-request-services-home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/services-for-my-home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/moving.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/safety-around-my-home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/onetime-payment.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/customer-assist-programs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/customer-assist-programs/Ineedhelpwithpayments.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/customer-assist-programs/Ineedhelpwithfreeweatherization.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/customer-assist-programs/Ineedextratimetomakepayments.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/customer-assist-programs/Ineedhelpduetospecialcircumstances.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow/home-efficiency-rebates.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow/home-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow/solar.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/my-business-energy-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/rate_estimator_commercial.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business/request-meter-can.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business/school-pipe-testing.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business/commercial-power-quality-faqs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/manage-my-properties.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/manage-my-properties/property-manage-faqs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/small-midsize-business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/small-midsize-business/resources.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/onetime-payment.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/comm-rebate-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/commercial-dr.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/rooftop-solar-comm.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/large-load-customer-growth.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/new-home-construction-underground-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/multi-family-buildings.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/new-home-construction-overhead-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/new-commercial-construction.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/home-renovation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/commercial-renovation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/subdivision-development.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/step-by-step-process/removal-of-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/construction-renovation-portal-link.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/csi-web-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/track-existing-request.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/pay-an-invoice.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/construction-drawings-search.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/standards-and-specifications.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/electric-standards.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/electric-service-standards-small.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/gas-standards.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/online-tools/service-applications.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/safety-on-the-job.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/safety-on-the-job/natural-gas-excess-flow-valve-cust-notification.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/distributed-generation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/ansl-request.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/pole-attachment-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/joint-trench-program.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/meter-socket.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/customer-construction-cost.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation/UndergroundStrategy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/procurement-and-suppliers.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/procurement-and-suppliers/bid-opportunities.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/procurement-and-suppliers/new-supplier-registration.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/procurement-and-suppliers/economic-development.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/procurement-and-suppliers/materials-mgt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/procurement-and-suppliers/contract-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/career-center-jobs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/cps-energy-benefits-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/cps-energy-benefits-overview/employee-benefits.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us/cps-energy-benefits-overview/retiree-benefits.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/manage-my-account.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/my-energy-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/critical-load.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center/energy-alerts.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center/during-a-power-outage.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center/outage-causes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center/outage-tips.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/my-home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/redirect-request-services-business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/contact-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/contact-us/waittimes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/contact-us/virtual_hold.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill/customer-srv-centers.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill/reconnect-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill/understanding-my-bill-redirect.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill/automatic-payments.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/temporary-hardships.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/emergency-assistance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/vision-2030.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/horizon-2050.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/knowledge-is-power.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energizing-progress-together.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/2023-rate-request.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/environment.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/blog.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/terms-and-conditions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/programs-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/programs-services/electric-vehicles.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/programs-services/sustainable-tomorrow-energy-plan.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/evolve-erp.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/not-for-profit.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/board-meetings.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/cic-community-input-committee.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/public-input.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/community-investment.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/financial-information.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/trustees.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/senior-leadership.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/honors-and-awards.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/rates.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community/upcoming-events.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community/reap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community/energy-angels.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community/lakes-and-parks.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community/teachers-students.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/new-infrastructure.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/scammers.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/811-call-before-you-dig.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/carbon-monoxide-poisoning.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/copper-theft.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/emergency-prepare-safety-tips.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/gas-pilot-lighting.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/generator-safety.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/winter-safety.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/mylar-balloon-safety.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/natural-gas-safety-faq.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/theftservice.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/look-up-and-live.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/underground-transformer-box-safety.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness/wildfire-safety.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=new-mainmobile",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/customer-assist-programs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill/reconnect-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/en/customer-support/outage-center.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/contact-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business.html?cid=viamybusiness",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/comm-dr.html?cid=viamybusiness",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation.html?cid=viamybusiness",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/manage-my-account.html?cid=viamybusiness",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center.html?cid=viamybusiness",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/financial-information/fuel-charges.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are/rates.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/manage-my-account.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/energy-safety-and-preparedness.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/comm-dr.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/manage-my-properties.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/low-cost-strategies.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill.html?linkvar=viamybusiness-sidenavigation&cid=viamybusiness-sidenavigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/my-home-billing-acct.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/programs-services/smart-grid.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/outage-center.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/services-for-my-home.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow/my-thermostat-rewards.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow/solar.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-home/savenow/efficiency-programs.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/construction-and-renovation.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/services-for-my-business.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/my-business/savenow/comm-dr.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/who-we-are.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/community/agency-partner-portal.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/work-with-us.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/about-us/blog.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/customer-support/contact-us.html?linkvar=footerlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us/waittimes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/footers/privacy-policies.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/footers/accessibility-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/corporate/en/footers/employee-access.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/my-business.html",
+  "outputPathDefault": null,
+  "sidecar": "en/my-business._meta.json",
+  "driverVersion": "1"
+}

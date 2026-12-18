@@ -1,0 +1,46 @@
+{
+  "org": "aemcoder",
+  "site": "b58953e7",
+  "blocks": [
+    "cps-card-teaser",
+    "home-hero",
+    "icon-card",
+    "icon-tile",
+    "image-tile",
+    "link-list",
+    "promo-columns",
+    "row-tile",
+    "title-bar",
+    "two-column",
+    "video-embed"
+  ],
+  "variants": 13,
+  "templates": [
+    "En about us",
+    "En construction and renovation",
+    "En",
+    "En my business",
+    "En my home",
+    "En work with us"
+  ],
+  "pages": [
+    "/en/about-us",
+    "/en/construction-and-renovation",
+    "/en",
+    "/en/my-business",
+    "/en/my-home",
+    "/en/work-with-us",
+    "/en/customer-support"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/b58953e7/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/b58953e7/library/templates.json"
+    }
+  ],
+  "at": "2026-12-17T21:18:16.886Z"
+}

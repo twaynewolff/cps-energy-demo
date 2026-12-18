@@ -1,0 +1,513 @@
+{
+ "source": "file:///workspace/b58953e7/stardust/.work/rollout/en-about-us-html/roundtrip-proto.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "video-embed",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "About us"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Established in 1860, CPS Energy is the nation’s largest public power, natural gas, and electric company, providing safe, reliable, affordable, and cleaner energy to more than 996,000 electric and 399,000 natural gas customers in San Antonio and portions of seven adjoining counties."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Our customers’ combined energy bills rank among the lowest of the nation’s 20 largest cities – while generating $10.6 billion in revenue for the City of San Antonio since 1942. As a trusted and strong community partner, we continuously focus on job creation, economic development, and educational investment."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "We are powered by our skilled workforce, whose commitment to the community is demonstrated through our employees’ volunteerism in giving back to our city and programs aimed at bringing value to our customers."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": []
+  },
+  {
+   "section": "mission",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Our Mission"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "To safely power our community with reliable, affordable, and cleaner energy."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "titled-core",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Core Values"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "two-column",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "What Not-For-Profit Means"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We deliver value far beyond the energy we provide. As a community-owned utility, we take a long-term view - investing in reliability, affordability, customer engagement, and community growth. Our work is designed to meet the needs of our customers today while strengthening the communities and energy system that will power our future."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Learn more",
+     "href": "/content/corporate/en/about-us/not-for-profit.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "icon-tile",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Financial fact sheet"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Company financials"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Economic development"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Honors & awards"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.stepbox",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "icon-tile",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Senior Leadership"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Board of Trustees"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Board meetings & materials"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Community Input Committee (CIC)"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.stepbox",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "row-tile",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Our outage map provides real-time updates, enabling customers to track power outages and restoration progress."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Outage center"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "More Info"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "We offer multiple payment options, including online, by phone, by text, and more."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Ways to pay"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "More Info"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "We offer several payment and assistance programs to support your payment needs."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Customer assistance"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "More Info"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "We offer a range of savings programs to help you reduce your energy usage and lower your bills."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Savings programs"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "More Info"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.lt0-c",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 4,
+      "textRuns": 6
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.row-tile",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.row-tile",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cps-card-teaser",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Upcoming events"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Join us at one of our many family-friendly community events. Learn about our programs and initiatives, engage with us, and discover ways to save energy and money."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Join us at an event",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/community/upcoming-events.html"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Giving back"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "We are actively involved throughout our community in a variety of ways."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "How we give back",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/community.html"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Community investment"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "We live, work, play and give back to the community in which we live."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Learn more",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/community-investment.html"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Environment"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Our goal is to create a cleaner, healthier environment through responsible energy practices"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Learn more",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/environment.html"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.teaser-col",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cps-card-teaser",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Vision 2030"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Our plan to connect today’s priorities with our long-term commitment of advancing our mission and strengthening our vision for the future."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Explore our vision",
+     "href": "/content/corporate/en/about-us/vision-2030.html"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Energizing Progress Together"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "We’re planning ahead to support San Antonio’s energy needs now and in the future."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Learn more",
+     "href": "/content/corporate/en/about-us/energizing-progress-together.html"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Knowledge is Power"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Take a deeper dive into how we generate power, invest in our community, support customers, advance cleaner energy and plan for the future."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Learn more",
+     "href": "/content/corporate/en/about-us/knowledge-is-power.html"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Horizon 2050"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Looking toward the future, our Horizon 2050 Strategic Framework demonstrates our commitment to building a stronger, more sustainable community for generations to come."
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "See our future plans",
+     "href": "https://www.cpsenergy.com/en/about-us/horizon-2050.html"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.teaser-col",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "titled-links",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Helpful links"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Who we are",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are.html"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Safety",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness.html"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Rates",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/who-we-are/rates.html"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "How to read your residential bill",
+     "href": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/How-To-Read-Your-Res-Bill-010924.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "How to read your commercial bill",
+     "href": "https://www.cpsenergy.com/content/corporate/en/external-sites/bill-help-commercial-english.html"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Large load",
+     "href": "https://www.cpsenergy.com/en/construction-and-renovation/large-load-customer-growth.html"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Demand response",
+     "href": "https://www.cpsenergy.com/content/corporate/en/my-business/savenow/comm-dr.html"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "How energy is delivered",
+     "href": "https://www.cpsenergy.com/content/corporate/en/about-us/programs-services/energy-delivery.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 8,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

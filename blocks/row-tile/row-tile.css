@@ -1,0 +1,143 @@
+/* row-tile — live .duxp-teaser-row-tile in an lt0 column control (1/2 + 1/2).
+   Mobile-first: stacked < 768 (ellipsis copy at <= 450), two columns >= 768. */
+.row-tile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.row-tile .row-tile-col {
+  width: 100%;
+  max-width: 555px;
+  min-width: 0;
+}
+
+.row-tile .row-tile-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 16px;
+  overflow: hidden;
+  font-family: var(--font-family);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background-color: #fff;
+  border: 1px solid #e8ebf0;
+  border-radius: 12px;
+}
+
+.row-tile .row-tile-target {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.row-tile .row-tile-target:hover {
+  color: var(--colors-black-pearl);
+}
+
+.row-tile .row-tile-icon {
+  align-self: flex-start;
+  width: fit-content;
+  height: fit-content;
+}
+
+.row-tile .row-tile-icon p {
+  margin: 0;
+}
+
+.row-tile .row-tile-icon picture {
+  display: block;
+  padding: 10px;
+  border-radius: 9999px;
+}
+
+.row-tile .row-tile-icon img {
+  display: block;
+}
+
+.row-tile .row-tile-text {
+  flex: 1;
+  min-width: 0;
+
+  /* the live empty badges row (6px top margin) under the copy */
+  padding-bottom: 6px;
+}
+
+.row-tile .row-tile-text p {
+  margin: 0;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 28px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--colors-charcoal-400);
+}
+
+.row-tile .row-tile-more p {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 28px;
+  white-space: nowrap;
+  text-decoration: underline;
+  color: var(--colors-sapphire);
+}
+
+/* decorative arrow (live arrow-right.svg 21 x 20, stretched to the 28px line) */
+.row-tile .row-tile-more p::after {
+  content: "";
+  flex: none;
+  width: 21px;
+  background: url("arrow-right.svg") center / 100% 100% no-repeat;
+}
+
+@media (width >= 451px) {
+  .row-tile .row-tile-tile {
+    overflow: visible;
+    white-space: normal;
+    text-overflow: clip;
+  }
+
+  .row-tile .row-tile-target {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (width >= 768px) {
+  .row-tile {
+    flex-wrap: nowrap;
+  }
+
+  .row-tile .row-tile-col {
+    width: 50%;
+    max-width: 346px;
+  }
+}
+
+@media (width >= 992px) {
+  .row-tile {
+    gap: 32px;
+  }
+
+  .row-tile .row-tile-col {
+    max-width: 451px;
+  }
+}
+
+@media (width >= 1200px) {
+  .row-tile .row-tile-col {
+    max-width: 555px;
+  }
+}

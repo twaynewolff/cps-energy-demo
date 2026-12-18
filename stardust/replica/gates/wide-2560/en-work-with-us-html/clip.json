@@ -1,0 +1,100 @@
+{
+ "url": "https://main--b58953e7--aemcoder.aem.live/en/work-with-us",
+ "at": "2026-12-17T21:12:14.683Z",
+ "width": 2560,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 900,
+ "pageW": 2560,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 21,
+  "controls": 20,
+  "total": 0
+ },
+ "findings": [],
+ "textBoxes": [
+  {
+   "x": 1468,
+   "y": 31,
+   "w": 57,
+   "h": 17
+  },
+  {
+   "x": 1574,
+   "y": 31,
+   "w": 79,
+   "h": 17
+  },
+  {
+   "x": 1719,
+   "y": 31,
+   "w": 144,
+   "h": 17
+  },
+  {
+   "x": 787,
+   "y": 110,
+   "w": 72,
+   "h": 17
+  },
+  {
+   "x": 923,
+   "y": 110,
+   "w": 95,
+   "h": 17
+  },
+  {
+   "x": 1080,
+   "y": 110,
+   "w": 194,
+   "h": 17
+  },
+  {
+   "x": 1337,
+   "y": 110,
+   "w": 101,
+   "h": 17
+  },
+  {
+   "x": 1501,
+   "y": 110,
+   "w": 134,
+   "h": 17
+  },
+  {
+   "x": 1698,
+   "y": 110,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1174,
+   "y": 786,
+   "w": 212,
+   "h": 27
+  },
+  {
+   "x": 704,
+   "y": 831,
+   "w": 1103,
+   "h": 15
+  },
+  {
+   "x": 704,
+   "y": 850,
+   "w": 820,
+   "h": 15
+  }
+ ],
+ "groups": [],
+ "tier": "chrome"
+}

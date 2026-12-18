@@ -1,0 +1,375 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-17T21:33:32.501Z"
+  },
+  "pages": [
+    {
+      "path": "/en/about-us",
+      "slug": "en-about-us-html",
+      "file": "content/en/about-us.html",
+      "blocks": [
+        {
+          "name": "video-embed",
+          "variants": [
+            "rule-below"
+          ]
+        },
+        {
+          "name": "two-column",
+          "variants": [
+            "wide-right"
+          ]
+        },
+        {
+          "name": "icon-tile",
+          "variants": []
+        },
+        {
+          "name": "row-tile",
+          "variants": []
+        },
+        {
+          "name": "cps-card-teaser",
+          "variants": []
+        },
+        {
+          "name": "cps-card-teaser",
+          "variants": []
+        },
+        {
+          "name": "icon-tile",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/construction-and-renovation",
+      "slug": "en-construction-and-renovation-html",
+      "file": "content/en/construction-and-renovation.html",
+      "blocks": [
+        {
+          "name": "icon-card",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/customer-support",
+      "slug": "en-customer-support-html",
+      "file": "content/en/customer-support.html",
+      "blocks": [
+        {
+          "name": "image-tile",
+          "variants": [
+            "cards",
+            "teasers"
+          ]
+        },
+        {
+          "name": "image-tile",
+          "variants": [
+            "cards"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/my-business",
+      "slug": "en-my-business-html",
+      "file": "content/en/my-business.html",
+      "blocks": [
+        {
+          "name": "title-bar",
+          "variants": []
+        },
+        {
+          "name": "image-tile",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/my-home",
+      "slug": "en-my-home-html",
+      "file": "content/en/my-home.html",
+      "blocks": [
+        {
+          "name": "link-list",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/work-with-us",
+      "slug": "en-work-with-us-html",
+      "file": "content/en/work-with-us.html",
+      "blocks": [
+        {
+          "name": "promo-columns",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en",
+      "slug": "en-html",
+      "file": "content/en.html",
+      "blocks": [
+        {
+          "name": "home-hero",
+          "variants": []
+        },
+        {
+          "name": "cps-card-teaser",
+          "variants": []
+        },
+        {
+          "name": "icon-tile",
+          "variants": []
+        },
+        {
+          "name": "icon-tile",
+          "variants": []
+        },
+        {
+          "name": "cps-card-teaser",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/drafts/foundation-shell",
+      "slug": null,
+      "file": "content/drafts/foundation-shell.html",
+      "kind": "draft",
+      "blocks": []
+    },
+    {
+      "path": "/footer",
+      "slug": null,
+      "file": "content/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/nav",
+      "slug": null,
+      "file": "content/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "cps-card-teaser": {
+      "pages": [
+        "/en/about-us",
+        "/en"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "home-hero": {
+      "pages": [
+        "/en"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "icon-card": {
+      "pages": [
+        "/en/construction-and-renovation"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "icon-tile": {
+      "pages": [
+        "/en/about-us",
+        "/en"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "image-tile": {
+      "pages": [
+        "/en/customer-support",
+        "/en/my-business"
+      ],
+      "variants": {
+        "cards": 2,
+        "teasers": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "link-list": {
+      "pages": [
+        "/en/my-home"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "promo-columns": {
+      "pages": [
+        "/en/work-with-us"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "row-tile": {
+      "pages": [
+        "/en/about-us"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "title-bar": {
+      "pages": [
+        "/en/my-business"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "two-column": {
+      "pages": [
+        "/en/about-us"
+      ],
+      "variants": {
+        "wide-right": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "video-embed": {
+      "pages": [
+        "/en/about-us"
+      ],
+      "variants": {
+        "rule-below": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      },
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      }
+    ],
+    "workflows": []
+  }
+}

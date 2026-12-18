@@ -1,0 +1,199 @@
+/* cps-card-teaser — live .cps-card.img-on-top teasers in a .flex-teasers row
+   (canon § 7–9). .quarters = cols-4, .thirds = cols-3.
+   Mobile-first: stacked < 768, live Bootstrap steps 768 / 992 / 1200. */
+.cps-card-teaser {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.cps-card-teaser .cps-card-teaser-item {
+  width: 100%;
+  max-width: 262px;
+  height: 100%;
+  min-width: 0;
+  margin-bottom: 10px;
+}
+
+.cps-card-teaser.thirds .cps-card-teaser-item {
+  max-width: 360px;
+}
+
+.cps-card-teaser .cps-card-teaser-teaser {
+  height: 100%;
+}
+
+/* navy banner above a card (live h4.heading-banner) */
+.cps-card-teaser .cps-card-teaser-banner :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  padding: 10px 30px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #fff;
+  background-color: var(--colors-brand-blue-500);
+}
+
+.cps-card-teaser .cps-card-teaser-banner :is(b, strong) {
+  font-weight: 700;
+}
+
+.cps-card-teaser .cps-card-teaser-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  min-width: 0;
+  margin-bottom: 15px;
+  overflow-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid #d3d3d3;
+  border-radius: 0.25rem;
+}
+
+.cps-card-teaser .cps-card-teaser-img {
+  flex: 1 1 auto;
+  width: 100%;
+  border-top-left-radius: calc(0.25rem - 1px);
+  border-top-right-radius: calc(0.25rem - 1px);
+}
+
+.cps-card-teaser .cps-card-teaser-img p {
+  margin: 0;
+}
+
+.cps-card-teaser .cps-card-teaser-img picture {
+  display: contents;
+}
+
+.cps-card-teaser .cps-card-teaser-img img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+}
+
+.cps-card-teaser .cps-card-teaser-body {
+  display: flex;
+  flex: 1 1 100%;
+  flex-direction: column;
+  width: 100%;
+  min-height: 1px;
+  padding: 24px;
+}
+
+.cps-card-teaser .cps-card-teaser-pretitle p {
+  margin: 0 0 15px;
+  font-size: 16px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.cps-card-teaser .cps-card-teaser-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--colors-sapphire);
+  overflow-wrap: anywhere;
+}
+
+.cps-card-teaser .cps-card-teaser-text {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--colors-brand-blue-500);
+  overflow-wrap: anywhere;
+}
+
+.cps-card-teaser .cps-card-teaser-text p {
+  margin: 0 0 10px;
+}
+
+.cps-card-teaser .cps-card-teaser-buttons {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.cps-card-teaser .cps-card-teaser-buttons p {
+  display: contents;
+}
+
+.cps-card-teaser .cps-card-teaser-buttons a:any-link {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  background-color: var(--colors-brand-blue-500);
+  border: 1px solid #1f408e;
+  border-radius: 4px;
+}
+
+/* the whole card is clickable through its CTA (live a.teaser-link) */
+.cps-card-teaser .cps-card-teaser-buttons a:any-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.cps-card-teaser .cps-card-teaser-buttons a:hover,
+.cps-card-teaser .cps-card-teaser-buttons a:focus {
+  color: #fff;
+  background: linear-gradient(180deg, #173464 0, #1f408e 100%);
+}
+
+@media (width >= 768px) {
+  .cps-card-teaser.thirds {
+    flex-wrap: nowrap;
+  }
+
+  .cps-card-teaser.quarters .cps-card-teaser-item {
+    width: 25%;
+    max-width: 300px;
+  }
+
+  .cps-card-teaser.thirds .cps-card-teaser-item {
+    width: 33%;
+    max-width: 226px;
+  }
+}
+
+@media (width >= 992px) {
+  .cps-card-teaser,
+  .cps-card-teaser.thirds {
+    flex-wrap: nowrap;
+    gap: 32px;
+  }
+
+  .cps-card-teaser.quarters .cps-card-teaser-item {
+    max-width: 210px;
+  }
+
+  .cps-card-teaser.thirds .cps-card-teaser-item {
+    max-width: 290px;
+  }
+}
+
+@media (width >= 1200px) {
+  .cps-card-teaser .cps-card-teaser-item {
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  .cps-card-teaser.quarters .cps-card-teaser-item {
+    max-width: 262px;
+  }
+
+  .cps-card-teaser.thirds .cps-card-teaser-item {
+    max-width: 360px;
+  }
+}

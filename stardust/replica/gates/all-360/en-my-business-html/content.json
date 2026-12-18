@@ -1,0 +1,3486 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-17T21:10:09.519Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/en-my-business-html-360/live-snapshot.json",
+   "capturedAt": "2026-12-17T17:35:36.992Z",
+   "contentHash": "sha256:2e98333d40dd62d440861c902623dd317e2183a986e4b341eeea79e06613146e"
+  }
+ },
+ "origin": {
+  "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+  "at": "2026-12-17T17:35:36.992Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3708,
+  "root": null,
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.d-flex.mobile-header > li.mobile-logo > a#cq-gen43",
+    "x": 30,
+    "y": 19,
+    "w": 125,
+    "h": 39,
+    "n": 9,
+    "text": "cps energy home",
+    "href": "/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "li.mobile-logo > a#cq-gen43 > img",
+    "x": 46,
+    "y": 24,
+    "w": 93,
+    "h": 32,
+    "n": 10,
+    "text": "cps energy home",
+    "file": "CPS-Logo-dark-bg"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.d-flex.mobile-header > li.header-options-search.header-options-search_mobile > button.btn-link.cps-search",
+    "x": 159,
+    "y": 10,
+    "w": 24,
+    "h": 60,
+    "n": 12,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.d-flex.mobile-header > li#langlink > a",
+    "x": 199,
+    "y": 8,
+    "w": 77,
+    "h": 63,
+    "n": 20,
+    "text": "español",
+    "href": "toggleLanguage('/content/corporate/en/my-business', '/content/corporate/es')"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.d-flex.mobile-header > li.cps-mobile-navigation-icon > button.btn-link.p-0",
+    "x": 306,
+    "y": 28,
+    "w": 24,
+    "h": 24,
+    "n": 22,
+    "text": "menu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title > div > h1.heading-banner.bg-dark-blue",
+    "x": 30,
+    "y": 82,
+    "w": 300,
+    "h": 105,
+    "n": 570,
+    "level": 1,
+    "text": "my business"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.adaptiveimage.image > div.cq-dd-image > img",
+    "x": 30,
+    "y": 205,
+    "w": 300,
+    "h": 134,
+    "n": 582,
+    "text": "commercial rebates image",
+    "file": "1673449946886"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title > div > h3.heading-banner.bg-dark-blue",
+    "x": 30,
+    "y": 377,
+    "w": 300,
+    "h": 90,
+    "n": 593,
+    "level": 3,
+    "text": "services for my business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.t2-banner > div.t1-block-link > a.btn.btn-solid",
+    "x": 204,
+    "y": 600,
+    "w": 96,
+    "h": 32,
+    "n": 597,
+    "text": "learn more",
+    "href": "/content/corporate/en/my-business/services-for-my-business.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.heroimage.image > div.t2-banner > img.cq-dd-image",
+    "x": 30,
+    "y": 467,
+    "w": 300,
+    "h": 206,
+    "n": 598,
+    "text": "request services for my business",
+    "file": "1689805049503"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title > div > h3.heading-banner.bg-dark-blue",
+    "x": 30,
+    "y": 689,
+    "w": 300,
+    "h": 90,
+    "n": 603,
+    "level": 3,
+    "text": "commercial demand response"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.t2-banner > div.t1-block-link > a.btn.btn-solid",
+    "x": 204,
+    "y": 906,
+    "w": 96,
+    "h": 32,
+    "n": 607,
+    "text": "learn more",
+    "href": "/content/corporate/en/my-business/savenow/comm-dr.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.heroimage.image > div.t2-banner > img.cq-dd-image",
+    "x": 30,
+    "y": 779,
+    "w": 300,
+    "h": 199,
+    "n": 608,
+    "text": "demand reponse",
+    "file": "1689805076088"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title > div > h3.heading-banner.bg-dark-blue",
+    "x": 30,
+    "y": 1011,
+    "w": 300,
+    "h": 90,
+    "n": 614,
+    "level": 3,
+    "text": "construction & renovation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.t2-banner > div.t1-block-link > a.btn.btn-solid",
+    "x": 204,
+    "y": 1235,
+    "w": 96,
+    "h": 32,
+    "n": 618,
+    "text": "learn more",
+    "href": "/content/corporate/en/construction-and-renovation.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.heroimage.image > div.t2-banner > img.cq-dd-image",
+    "x": 30,
+    "y": 1101,
+    "w": 300,
+    "h": 206,
+    "n": 619,
+    "text": "customer engineering",
+    "file": "1689805057963"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title > div > h3.heading-banner.bg-dark-blue",
+    "x": 30,
+    "y": 1324,
+    "w": 300,
+    "h": 90,
+    "n": 624,
+    "level": 3,
+    "text": "manage my account (mma)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.t2-banner > div.t1-block-link > a.btn.btn-solid",
+    "x": 204,
+    "y": 1548,
+    "w": 96,
+    "h": 32,
+    "n": 628,
+    "text": "learn more",
+    "href": "/content/corporate/en/customer-support/manage-my-account.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.heroimage.image > div.t2-banner > img.cq-dd-image",
+    "x": 30,
+    "y": 1414,
+    "w": 300,
+    "h": 206,
+    "n": 629,
+    "text": "manage my account (mma)",
+    "file": "1689805083631"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title > div > h3.heading-banner.bg-dark-blue",
+    "x": 30,
+    "y": 1653,
+    "w": 300,
+    "h": 90,
+    "n": 635,
+    "level": 3,
+    "text": "current / report an outage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.t2-banner > div.t1-block-link > a.btn.btn-solid",
+    "x": 204,
+    "y": 1876,
+    "w": 96,
+    "h": 32,
+    "n": 639,
+    "text": "learn more",
+    "href": "/content/corporate/en/customer-support/outage-center.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.heroimage.image > div.t2-banner > img.cq-dd-image",
+    "x": 30,
+    "y": 1743,
+    "w": 300,
+    "h": 205,
+    "n": 640,
+    "text": "current outages / report an outage",
+    "file": "1689805103717"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.listdynamic.list > div.childNav > p.h3",
+    "x": 30,
+    "y": 1968,
+    "w": 300,
+    "h": 40,
+    "n": 643,
+    "text": "Helpful Links"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2019,
+    "w": 146,
+    "h": 16,
+    "n": 647,
+    "text": "understanding your bill",
+    "href": "/content/corporate/en/about-us/who-we-are/financial-information/fuel-charges.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2043,
+    "w": 37,
+    "h": 16,
+    "n": 650,
+    "text": "rates",
+    "href": "/content/corporate/en/about-us/who-we-are/rates.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2067,
+    "w": 173,
+    "h": 16,
+    "n": 653,
+    "text": "manage my account (mma)",
+    "href": "/content/corporate/en/customer-support/manage-my-account.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2091,
+    "w": 213,
+    "h": 16,
+    "n": 656,
+    "text": "request services for my business",
+    "href": "/content/corporate/en/my-business/services-for-my-business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2115,
+    "w": 88,
+    "h": 16,
+    "n": 659,
+    "text": "overall safety",
+    "href": "/content/corporate/en/about-us/energy-safety-and-preparedness.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2139,
+    "w": 268,
+    "h": 16,
+    "n": 662,
+    "text": "sustainable tomorrow energy plan (step)",
+    "href": "/content/corporate/en/my-business/savenow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2163,
+    "w": 198,
+    "h": 16,
+    "n": 665,
+    "text": "commercial demand response",
+    "href": "/content/corporate/en/my-business/savenow/comm-dr.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2187,
+    "w": 141,
+    "h": 16,
+    "n": 668,
+    "text": "manage my properties",
+    "href": "/content/corporate/en/my-business/manage-my-properties.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2211,
+    "w": 237,
+    "h": 16,
+    "n": 671,
+    "text": "commercial energy saving strategies",
+    "href": "/content/corporate/en/my-business/savenow/low-cost-strategies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.list-unstyled > li > a",
+    "x": 52,
+    "y": 2235,
+    "w": 123,
+    "h": 16,
+    "n": 674,
+    "text": "ways to pay my bill",
+    "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-navigation-options > div.footer-navigation-options-header > a",
+    "x": 30,
+    "y": 2349,
+    "w": 129,
+    "h": 16,
+    "n": 682,
+    "text": "manage my account",
+    "href": "/content/corporate/en/customer-support/manage-my-account.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2385,
+    "w": 126,
+    "h": 19,
+    "n": 687,
+    "text": "sign up for mma",
+    "href": "/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2425,
+    "w": 118,
+    "h": 43,
+    "n": 692,
+    "text": "my home billing acct",
+    "href": "/content/corporate/en/customer-support/my-home-billing-acct.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2489,
+    "w": 78,
+    "h": 19,
+    "n": 697,
+    "text": "smart grid",
+    "href": "/content/corporate/en/about-us/programs-services/smart-grid.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2529,
+    "w": 104,
+    "h": 19,
+    "n": 702,
+    "text": "outage center",
+    "href": "/content/corporate/en/customer-support/outage-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-navigation-options > div.footer-navigation-options-header > a",
+    "x": 196,
+    "y": 2349,
+    "w": 60,
+    "h": 16,
+    "n": 705,
+    "text": "my home",
+    "href": "/content/corporate/en/my-home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2385,
+    "w": 126,
+    "h": 67,
+    "n": 710,
+    "text": "sustainable tomorrow energy plan (step)",
+    "href": "/content/corporate/en/my-home/savenow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2473,
+    "w": 111,
+    "h": 43,
+    "n": 715,
+    "text": "doing business with us",
+    "href": "/content/corporate/en/my-home/services-for-my-home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2537,
+    "w": 119,
+    "h": 43,
+    "n": 720,
+    "text": "wifi thermostat rewards",
+    "href": "/content/corporate/en/my-home/savenow/my-thermostat-rewards.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2601,
+    "w": 38,
+    "h": 19,
+    "n": 725,
+    "text": "solar",
+    "href": "/content/corporate/en/my-home/savenow/solar.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2641,
+    "w": 70,
+    "h": 43,
+    "n": 730,
+    "text": "efficiency programs",
+    "href": "/content/corporate/en/my-home/savenow/efficiency-programs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-navigation-options > div.footer-navigation-options-header > a",
+    "x": 30,
+    "y": 2721,
+    "w": 80,
+    "h": 16,
+    "n": 733,
+    "text": "my business",
+    "href": "/content/corporate/en/my-business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2757,
+    "w": 107,
+    "h": 43,
+    "n": 738,
+    "text": "construction & renovation",
+    "href": "/content/corporate/en/construction-and-renovation.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2821,
+    "w": 126,
+    "h": 67,
+    "n": 743,
+    "text": "sustainable tomorrow energy plan (step)",
+    "href": "/content/corporate/en/my-business/savenow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2909,
+    "w": 125,
+    "h": 43,
+    "n": 748,
+    "text": "request services for my business",
+    "href": "/content/corporate/en/my-business/services-for-my-business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 30,
+    "y": 2973,
+    "w": 87,
+    "h": 67,
+    "n": 753,
+    "text": "commercial demand response",
+    "href": "/content/corporate/en/my-business/savenow/comm-dr.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-navigation-options > div.footer-navigation-options-header > a",
+    "x": 196,
+    "y": 2721,
+    "w": 115,
+    "h": 16,
+    "n": 756,
+    "text": "about cps energy",
+    "href": "/content/corporate/en/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2757,
+    "w": 82,
+    "h": 19,
+    "n": 761,
+    "text": "our history",
+    "href": "/content/corporate/en/about-us/who-we-are.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2797,
+    "w": 83,
+    "h": 19,
+    "n": 766,
+    "text": "community",
+    "href": "/content/corporate/en/about-us/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2837,
+    "w": 112,
+    "h": 43,
+    "n": 771,
+    "text": "agency partner portal",
+    "href": "/content/corporate/en/about-us/community/agency-partner-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2901,
+    "w": 97,
+    "h": 19,
+    "n": 776,
+    "text": "work with us",
+    "href": "/content/corporate/en/work-with-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > a",
+    "x": 196,
+    "y": 2941,
+    "w": 77,
+    "h": 19,
+    "n": 781,
+    "text": "newsroom",
+    "href": "/content/corporate/en/about-us/blog.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-navigation-options > div.footer-navigation-options-header > a",
+    "x": 30,
+    "y": 3077,
+    "w": 69,
+    "h": 16,
+    "n": 784,
+    "text": "contact us",
+    "href": "/content/corporate/en/customer-support/contact-us.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > p",
+    "x": 30,
+    "y": 3111,
+    "w": 134,
+    "h": 96,
+    "n": 789,
+    "text": "Electric or Gas Emergency? Call 210-353-HELP (4357)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-content > div.footer-tiles-text > p",
+    "x": 30,
+    "y": 3217,
+    "w": 134,
+    "h": 144,
+    "n": 791,
+    "text": "Billing or Service Questions? Residential 210-353-2222 Business 210-353-3333"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-tiles-text > p > a",
+    "x": 30,
+    "y": 3373,
+    "w": 79,
+    "h": 43,
+    "n": 795,
+    "text": "schedule a callback",
+    "href": "/content/corporate/en/customer-support/contact-us/waittimes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "a > span > img",
+    "x": 30,
+    "y": 3488,
+    "w": 93,
+    "h": 32,
+    "n": 804,
+    "text": "cps energy logo",
+    "file": "CPS-Logo-light-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-options > div.footer-links > span",
+    "x": 44,
+    "y": 3540,
+    "w": 113,
+    "h": 16,
+    "n": 807,
+    "text": "2026, CPS Energy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-options > div.footer-links > span",
+    "x": 160,
+    "y": 3540,
+    "w": 120,
+    "h": 16,
+    "n": 809,
+    "text": "All Rights Reserved"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-options > div.footer-links > span",
+    "x": 30,
+    "y": 3540,
+    "w": 298,
+    "h": 40,
+    "n": 810,
+    "text": "| |"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-links > span > a",
+    "x": 30,
+    "y": 3540,
+    "w": 298,
+    "h": 40,
+    "n": 811,
+    "text": "privacy policy",
+    "href": "/content/corporate/en/footers/privacy-policies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-links > span > a",
+    "x": 78,
+    "y": 3564,
+    "w": 78,
+    "h": 16,
+    "n": 812,
+    "text": "accessibility",
+    "href": "/content/corporate/en/footers/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.footer-links > span > a",
+    "x": 167,
+    "y": 3564,
+    "w": 110,
+    "h": 16,
+    "n": 813,
+    "text": "employee access",
+    "href": "/content/corporate/en/footers/employee-access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.list-inline > li.list-inline-item > a",
+    "x": 35,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "n": 817,
+    "text": "facebook",
+    "href": "/CPSEnergy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "a > span > img",
+    "x": 35,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "n": 819,
+    "text": "facebook",
+    "file": "Social-icon-fb"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.list-inline > li.list-inline-item > a",
+    "x": 97,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "n": 821,
+    "text": "twitter",
+    "href": "/cpsenergy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "a > span > img",
+    "x": 97,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "n": 823,
+    "text": "twitter",
+    "file": "Socialicon-X"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.list-inline > li.list-inline-item > a",
+    "x": 159,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "n": 825,
+    "text": "youtube",
+    "href": "/user/CPSEnergyvideo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "a > span > img",
+    "x": 159,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "n": 827,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.list-inline > li.list-inline-item > a",
+    "x": 221,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "n": 829,
+    "text": "instagram",
+    "href": "/cpsenergy/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "a > span > img",
+    "x": 221,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "n": 831,
+    "text": "instagram",
+    "file": "Insta"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.list-inline > li.list-inline-item > a",
+    "x": 283,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "n": 833,
+    "text": "linkedin",
+    "href": "/company/cps-energy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "a > span > img",
+    "x": 283,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "n": 835,
+    "text": "linkedin",
+    "file": "linkdin"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 333,
+    "textNodes": 240,
+    "controls": 214,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--b58953e7--aemcoder.aem.live/en/my-business",
+  "at": "2026-12-17T21:10:09.459Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3708,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mobile-header > li.mobile-logo > a",
+    "x": 30,
+    "y": 20,
+    "w": 125,
+    "h": 37,
+    "text": "cps energy home",
+    "href": "/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 46,
+    "y": 24,
+    "w": 93,
+    "h": 32,
+    "text": "cps energy home",
+    "file": "media_139bef336925e225bdad194ff2c5f8c01d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mobile-header > li.search-mobile > button.btn-icon",
+    "x": 156,
+    "y": 10,
+    "w": 24,
+    "h": 60,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mobile-header > li.mobile-lang > a",
+    "x": 196,
+    "y": 9,
+    "w": 81,
+    "h": 61,
+    "text": "español",
+    "href": "/es/my-business.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mobile-header > li.mobile-menu > button.btn-icon.btn-icon-menu",
+    "x": 306,
+    "y": 28,
+    "w": 24,
+    "h": 24,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mobile-header > li.mobile-menu > button.btn-icon.btn-icon-menu",
+    "x": 306,
+    "y": 28,
+    "w": 24,
+    "h": 24,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-bar.block > div.title-bar-heading > h1#my-business",
+    "x": 60,
+    "y": 112,
+    "w": 240,
+    "h": 45,
+    "level": 1,
+    "text": "my business"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-bar-media > picture > img",
+    "x": 30,
+    "y": 205,
+    "w": 300,
+    "h": 135,
+    "text": "commercial rebates image",
+    "file": "media_1817f3c12b3b8795b88bc807094af8c556"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-item.image-tile-tile > div.image-tile-title > h3#services-for-my-business",
+    "x": 60,
+    "y": 392,
+    "w": 240,
+    "h": 60,
+    "level": 3,
+    "text": "services for my business"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-card > picture > img",
+    "x": 30,
+    "y": 467,
+    "w": 300,
+    "h": 206,
+    "text": "request services for my business",
+    "file": "media_1b9f835ae0adc0d07792435d671953f49a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-link > p > a",
+    "x": 204,
+    "y": 601,
+    "w": 96,
+    "h": 32,
+    "text": "learn more",
+    "href": "/content/corporate/en/my-business/services-for-my-business.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-item.image-tile-tile > div.image-tile-title > h3#commercial-demand-response",
+    "x": 60,
+    "y": 705,
+    "w": 240,
+    "h": 60,
+    "level": 3,
+    "text": "commercial demand response"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-card > picture > img",
+    "x": 30,
+    "y": 780,
+    "w": 300,
+    "h": 199,
+    "text": "demand reponse",
+    "file": "media_1e619c20d067286354a902c69199a783e8"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-link > p > a",
+    "x": 204,
+    "y": 907,
+    "w": 96,
+    "h": 32,
+    "text": "learn more",
+    "href": "/content/corporate/en/my-business/savenow/comm-dr.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-item.image-tile-tile > div.image-tile-title > h3#construction--renovation",
+    "x": 60,
+    "y": 1027,
+    "w": 240,
+    "h": 60,
+    "level": 3,
+    "text": "construction & renovation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-card > picture > img",
+    "x": 30,
+    "y": 1102,
+    "w": 300,
+    "h": 206,
+    "text": "customer engineering",
+    "file": "media_19587de1f2531b2a2a317182c2747e37ba"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-link > p > a",
+    "x": 204,
+    "y": 1235,
+    "w": 96,
+    "h": 32,
+    "text": "learn more",
+    "href": "/content/corporate/en/construction-and-renovation.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-item.image-tile-tile > div.image-tile-title > h3#manage-my-account-mma",
+    "x": 60,
+    "y": 1340,
+    "w": 240,
+    "h": 60,
+    "level": 3,
+    "text": "manage my account (mma)"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-card > picture > img",
+    "x": 30,
+    "y": 1415,
+    "w": 300,
+    "h": 206,
+    "text": "manage my account (mma)",
+    "file": "media_1b0a05687d33f6599a7218301e51af8469"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-link > p > a",
+    "x": 204,
+    "y": 1548,
+    "w": 96,
+    "h": 32,
+    "text": "learn more",
+    "href": "/content/corporate/en/customer-support/manage-my-account.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-item.image-tile-tile > div.image-tile-title > h3#current--report-an-outage",
+    "x": 60,
+    "y": 1668,
+    "w": 240,
+    "h": 60,
+    "level": 3,
+    "text": "current / report an outage"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-card > picture > img",
+    "x": 30,
+    "y": 1743,
+    "w": 300,
+    "h": 205,
+    "text": "current outages / report an outage",
+    "file": "media_1e3a4d1c42453769e05e4acc15bd3a868e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-link > p > a",
+    "x": 204,
+    "y": 1876,
+    "w": 96,
+    "h": 32,
+    "text": "learn more",
+    "href": "/content/corporate/en/customer-support/outage-center.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.image-tile-item.image-tile-list > div.image-tile-list-title > p",
+    "x": 30,
+    "y": 1968,
+    "w": 300,
+    "h": 40,
+    "text": "Helpful Links"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2019,
+    "w": 146,
+    "h": 16,
+    "text": "understanding your bill",
+    "href": "/content/corporate/en/about-us/who-we-are/financial-information/fuel-charges.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2043,
+    "w": 37,
+    "h": 16,
+    "text": "rates",
+    "href": "/content/corporate/en/about-us/who-we-are/rates.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2067,
+    "w": 173,
+    "h": 16,
+    "text": "manage my account (mma)",
+    "href": "/content/corporate/en/customer-support/manage-my-account.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2091,
+    "w": 213,
+    "h": 16,
+    "text": "request services for my business",
+    "href": "/content/corporate/en/my-business/services-for-my-business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2115,
+    "w": 88,
+    "h": 16,
+    "text": "overall safety",
+    "href": "/content/corporate/en/about-us/energy-safety-and-preparedness.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2139,
+    "w": 268,
+    "h": 16,
+    "text": "sustainable tomorrow energy plan (step)",
+    "href": "/content/corporate/en/my-business/savenow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2163,
+    "w": 198,
+    "h": 16,
+    "text": "commercial demand response",
+    "href": "/content/corporate/en/my-business/savenow/comm-dr.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2187,
+    "w": 141,
+    "h": 16,
+    "text": "manage my properties",
+    "href": "/content/corporate/en/my-business/manage-my-properties.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2211,
+    "w": 237,
+    "h": 16,
+    "text": "commercial energy saving strategies",
+    "href": "/content/corporate/en/my-business/savenow/low-cost-strategies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2235,
+    "w": 123,
+    "h": 16,
+    "text": "ways to pay my bill",
+    "href": "/content/corporate/en/customer-support/ways-to-pay-my-bill.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-navigation-options > li.footer-navigation-options-header > a",
+    "x": 30,
+    "y": 2349,
+    "w": 126,
+    "h": 16,
+    "text": "manage my account",
+    "href": "/content/corporate/en/customer-support/manage-my-account.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2386,
+    "w": 126,
+    "h": 17,
+    "text": "sign up for mma",
+    "href": "/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2426,
+    "w": 115,
+    "h": 41,
+    "text": "my home billing acct",
+    "href": "/content/corporate/en/customer-support/my-home-billing-acct.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2490,
+    "w": 77,
+    "h": 17,
+    "text": "smart grid",
+    "href": "/content/corporate/en/about-us/programs-services/smart-grid.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2530,
+    "w": 104,
+    "h": 17,
+    "text": "outage center",
+    "href": "/content/corporate/en/customer-support/outage-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-navigation-options > li.footer-navigation-options-header > a",
+    "x": 196,
+    "y": 2349,
+    "w": 60,
+    "h": 16,
+    "text": "my home",
+    "href": "/en/my-home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2386,
+    "w": 125,
+    "h": 65,
+    "text": "sustainable tomorrow energy plan (step)",
+    "href": "/content/corporate/en/my-home/savenow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2474,
+    "w": 111,
+    "h": 41,
+    "text": "doing business with us",
+    "href": "/content/corporate/en/my-home/services-for-my-home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2538,
+    "w": 116,
+    "h": 41,
+    "text": "wifi thermostat rewards",
+    "href": "/content/corporate/en/my-home/savenow/my-thermostat-rewards.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2602,
+    "w": 37,
+    "h": 17,
+    "text": "solar",
+    "href": "/content/corporate/en/my-home/savenow/solar.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2642,
+    "w": 69,
+    "h": 41,
+    "text": "efficiency programs",
+    "href": "/content/corporate/en/my-home/savenow/efficiency-programs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-navigation-options > li.footer-navigation-options-header > a",
+    "x": 30,
+    "y": 2721,
+    "w": 79,
+    "h": 16,
+    "text": "my business",
+    "href": "/en/my-business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2758,
+    "w": 104,
+    "h": 41,
+    "text": "construction & renovation",
+    "href": "/en/construction-and-renovation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2822,
+    "w": 125,
+    "h": 65,
+    "text": "sustainable tomorrow energy plan (step)",
+    "href": "/content/corporate/en/my-business/savenow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2910,
+    "w": 125,
+    "h": 41,
+    "text": "request services for my business",
+    "href": "/content/corporate/en/my-business/services-for-my-business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 30,
+    "y": 2974,
+    "w": 85,
+    "h": 65,
+    "text": "commercial demand response",
+    "href": "/content/corporate/en/my-business/savenow/comm-dr.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-navigation-options > li.footer-navigation-options-header > a",
+    "x": 196,
+    "y": 2721,
+    "w": 117,
+    "h": 16,
+    "text": "about cps energy",
+    "href": "/en/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2758,
+    "w": 80,
+    "h": 17,
+    "text": "our history",
+    "href": "/content/corporate/en/about-us/who-we-are.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2798,
+    "w": 80,
+    "h": 17,
+    "text": "community",
+    "href": "/content/corporate/en/about-us/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2838,
+    "w": 110,
+    "h": 41,
+    "text": "agency partner portal",
+    "href": "/content/corporate/en/about-us/community/agency-partner-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2902,
+    "w": 97,
+    "h": 17,
+    "text": "work with us",
+    "href": "/en/work-with-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > a",
+    "x": 196,
+    "y": 2942,
+    "w": 76,
+    "h": 17,
+    "text": "newsroom",
+    "href": "/content/corporate/en/about-us/blog.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-navigation-options > li.footer-navigation-options-header > a",
+    "x": 30,
+    "y": 3077,
+    "w": 69,
+    "h": 16,
+    "text": "contact us",
+    "href": "/content/corporate/en/customer-support/contact-us.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > p",
+    "x": 30,
+    "y": 3111,
+    "w": 134,
+    "h": 96,
+    "text": "Electric or Gas Emergency? Call 210-353-HELP (4357)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-content > div.footer-tile-text > p",
+    "x": 30,
+    "y": 3217,
+    "w": 134,
+    "h": 144,
+    "text": "Billing or Service Questions? Residential 210-353-2222 Business 210-353-3333"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-tile-text > p > a",
+    "x": 30,
+    "y": 3374,
+    "w": 80,
+    "h": 41,
+    "text": "schedule a callback",
+    "href": "/content/corporate/en/customer-support/contact-us/waittimes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > picture > img",
+    "x": 30,
+    "y": 3488,
+    "w": 93,
+    "h": 32,
+    "text": "cps energy logo",
+    "file": "media_1ebe97c97ccca3425170c34ea11b69ba44"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-options-container > div.footer-options > div.footer-links",
+    "x": 30,
+    "y": 3536,
+    "w": 300,
+    "h": 48,
+    "text": "© 2026, CPS Energy. All Rights Reserved | |"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-options > div.footer-links > a",
+    "x": 30,
+    "y": 3540,
+    "w": 299,
+    "h": 40,
+    "text": "privacy policy",
+    "href": "/content/corporate/en/footers/privacy-policies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-options > div.footer-links > a",
+    "x": 78,
+    "y": 3564,
+    "w": 78,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/content/corporate/en/footers/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-options > div.footer-links > a",
+    "x": 167,
+    "y": 3564,
+    "w": 110,
+    "h": 16,
+    "text": "employee access",
+    "href": "/content/corporate/en/footers/employee-access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "text": "facebook",
+    "href": "/CPSEnergy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 35,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "text": "facebook",
+    "file": "media_151e4ea85efdaac93508744150f7ca4bb7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 97,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "text": "twitter",
+    "href": "/cpsenergy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 97,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "text": "twitter",
+    "file": "media_1714d579624ec27de6d1531d477548ff9a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 159,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "text": "youtube",
+    "href": "/user/CPSEnergyvideo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 159,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "text": "youtube",
+    "file": "media_124722076fb6b450c5a62311e19a204336"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 221,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "text": "instagram",
+    "href": "/cpsenergy/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 221,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "text": "instagram",
+    "file": "media_1feffc4d2a4c447d274261524fbd91e7e1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 283,
+    "y": 3640,
+    "w": 24,
+    "h": 14,
+    "text": "linkedin",
+    "href": "/company/cps-energy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 283,
+    "y": 3636,
+    "w": 24,
+    "h": 24,
+    "text": "linkedin",
+    "file": "media_1b1354f2508c8d906da7f2b0f6d9988be9"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 16,
+    "textNodes": 74,
+    "controls": 62,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 2,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING LINK",
+    "MISSING LINK",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "my business",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "services for my business",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "commercial demand response",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "construction & renovation",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "manage my account (mma)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "current / report an outage",
+   "variable": false,
+   "origin": {
+    "link": 11,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 11,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"cps energy home\" → /en.html in band \"(top)\" (origin y 19) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "cps energy home",
+   "href": "/en.html"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"español\" → toggleLanguage('/content/corporate/en/my-business', '/content/corporate/es') in band \"(top)\" (origin y 8) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "español",
+   "href": "toggleLanguage('/content/corporate/en/my-business', '/content/corporate/es')"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"search\" in band \"(top)\" (origin y 10) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "search"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"menu\" in band \"(top)\" (origin y 28) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "menu"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 2,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 2,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 4,
+  "structural": 2,
+  "missing": 2,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 215,
+    "y": 18,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 199,
+    "y": 42,
+    "w": 9,
+    "h": 19
+   },
+   {
+    "x": 60,
+    "y": 114,
+    "w": 204,
+    "h": 41
+   },
+   {
+    "x": 60,
+    "y": 393,
+    "w": 165,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 423,
+    "w": 97,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 608,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 705,
+    "w": 225,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 735,
+    "w": 108,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 914,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 1027,
+    "w": 157,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 1057,
+    "w": 121,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 1243,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 1340,
+    "w": 217,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 1370,
+    "w": 72,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 1556,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 1669,
+    "w": 205,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 1699,
+    "w": 79,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 1884,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 1974,
+    "w": 137,
+    "h": 27
+   },
+   {
+    "x": 52,
+    "y": 2019,
+    "w": 146,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2043,
+    "w": 37,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2067,
+    "w": 173,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2091,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2115,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2139,
+    "w": 268,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2163,
+    "w": 198,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2187,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2211,
+    "w": 237,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2235,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 2349,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 2385,
+    "w": 126,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2425,
+    "w": 118,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2449,
+    "w": 33,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2489,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2529,
+    "w": 104,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2349,
+    "w": 60,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 2385,
+    "w": 85,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2409,
+    "w": 126,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2433,
+    "w": 86,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2473,
+    "w": 111,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2497,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2537,
+    "w": 119,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2561,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2601,
+    "w": 38,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2641,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2665,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2721,
+    "w": 80,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 2757,
+    "w": 107,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2781,
+    "w": 81,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2821,
+    "w": 85,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2845,
+    "w": 126,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2869,
+    "w": 86,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2909,
+    "w": 125,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2933,
+    "w": 116,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2973,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 2997,
+    "w": 59,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3021,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2721,
+    "w": 115,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 2757,
+    "w": 82,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2797,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2837,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2861,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2901,
+    "w": 97,
+    "h": 19
+   },
+   {
+    "x": 196,
+    "y": 2941,
+    "w": 77,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3077,
+    "w": 69,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 3113,
+    "w": 105,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3137,
+    "w": 88,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3161,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3185,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3219,
+    "w": 122,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3243,
+    "w": 81,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3267,
+    "w": 118,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3291,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3315,
+    "w": 104,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3339,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3373,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3397,
+    "w": 60,
+    "h": 19
+   },
+   {
+    "x": 30,
+    "y": 3540,
+    "w": 11,
+    "h": 16
+   },
+   {
+    "x": 44,
+    "y": 3540,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 160,
+    "y": 3540,
+    "w": 120,
+    "h": 16
+   },
+   {
+    "x": 282,
+    "y": 3540,
+    "w": 45,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 3564,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 3564,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 78,
+    "y": 3564,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 156,
+    "y": 3564,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 167,
+    "y": 3564,
+    "w": 110,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 212,
+    "y": 19,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 43,
+    "w": 9,
+    "h": 17
+   },
+   {
+    "x": 60,
+    "y": 114,
+    "w": 204,
+    "h": 41
+   },
+   {
+    "x": 60,
+    "y": 393,
+    "w": 165,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 423,
+    "w": 97,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 609,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 706,
+    "w": 225,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 736,
+    "w": 108,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 915,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 1028,
+    "w": 157,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 1058,
+    "w": 121,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 1243,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 1341,
+    "w": 217,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 1371,
+    "w": 72,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 1556,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 1669,
+    "w": 205,
+    "h": 27
+   },
+   {
+    "x": 60,
+    "y": 1699,
+    "w": 79,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 1884,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 1974,
+    "w": 137,
+    "h": 27
+   },
+   {
+    "x": 52,
+    "y": 2019,
+    "w": 146,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2043,
+    "w": 37,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2067,
+    "w": 173,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2091,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2115,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2139,
+    "w": 268,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2163,
+    "w": 198,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2187,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2211,
+    "w": 237,
+    "h": 16
+   },
+   {
+    "x": 52,
+    "y": 2235,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 2349,
+    "w": 126,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 2386,
+    "w": 126,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2426,
+    "w": 115,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2450,
+    "w": 31,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2490,
+    "w": 77,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2530,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2349,
+    "w": 60,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 2386,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2410,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2434,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2474,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2498,
+    "w": 52,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2538,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2562,
+    "w": 63,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2602,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2642,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2666,
+    "w": 69,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2721,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 2758,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2782,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2822,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2846,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2870,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2910,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2934,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2974,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2998,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3022,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2721,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 2758,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2798,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2838,
+    "w": 110,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2862,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2902,
+    "w": 97,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 2942,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3077,
+    "w": 69,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 3114,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3138,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3162,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3186,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3220,
+    "w": 118,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3244,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3268,
+    "w": 115,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3292,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3316,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3340,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3374,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3398,
+    "w": 57,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3540,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 284,
+    "y": 3540,
+    "w": 45,
+    "h": 16
+   },
+   {
+    "x": 30,
+    "y": 3564,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 3564,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 78,
+    "y": 3564,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 156,
+    "y": 3564,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 167,
+    "y": 3564,
+    "w": 110,
+    "h": 16
+   }
+  ]
+ }
+}

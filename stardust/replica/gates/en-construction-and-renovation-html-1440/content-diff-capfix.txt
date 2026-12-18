@@ -1,0 +1,19 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Content diff @ 1440px (profile "generic", roots: .content-wrap, header, footer)
+source side: the live snapshot stardust/replica/gates/en-construction-and-renovation-html-1440/live-snapshot.json (frozen 2026-12-17T17:35:43.730Z) — no live navigation
+root ".content-wrap"
+  source: 232 text nodes — 2 headings, 0 eyebrows, 191 CTAs, 39 body; 17 img
+  build: 232 text nodes — 2 headings, 0 eyebrows, 191 CTAs, 39 body; 17 img
+  editable texts (outermost h*/p/ul/ol): source 24 / build 26
+  attributes (placeholder/aria-label/title): source 51 / build 51; icons: source 17 / build 17
+root "header"
+  source: 21 text nodes — 2 headings, 0 eyebrows, 13 CTAs, 6 body; 1 img
+  build: 21 text nodes — 2 headings, 0 eyebrows, 13 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 8 / build 8
+  attributes (placeholder/aria-label/title): source 4 / build 4; icons: source 2 / build 2
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 1 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 1
+  🟠 FONT FORK [header]: 1 matched line(s) render a DIFFERENT face: body "Log In": source Helvetica vs build Helvetica (-10%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.

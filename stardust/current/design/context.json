@@ -1,0 +1,24 @@
+{
+  "$schema": "https://stardust/schema/context/1",
+  "schemaVersion": 1,
+  "pageTypes": [
+    {
+      "name": "about"
+    },
+    {
+      "name": "card-hub"
+    },
+    {
+      "name": "landing"
+    },
+    {
+      "name": "link-hub"
+    },
+    {
+      "name": "promo-hub"
+    },
+    {
+      "name": "tile-hub"
+    }
+  ]
+}

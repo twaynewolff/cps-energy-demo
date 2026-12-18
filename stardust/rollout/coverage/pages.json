@@ -1,0 +1,332 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-17T18:07:52.458Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T21:29:28.795Z",
+  "pages": [
+    {
+      "slug": "en-about-us-html",
+      "path": "/en/about-us",
+      "title": "About Us | CPS Energy",
+      "templateId": "en-about-us-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/about-us.html",
+        "metaJson": "stardust/migrated/en/about-us._meta.json",
+        "sourceHash": "sha256:c93d4ca74425c2f5f3bd829b241069889cd64f6c70b99851ace82651f3b0b635",
+        "sourceUrl": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink"
+      },
+      "blocks": [
+        "two-column",
+        "video-embed",
+        "icon-tile",
+        "row-tile",
+        "cps-card-teaser"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.page/en/about-us",
+        "deployedAt": "2026-12-17T19:01:21.379Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.14,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    },
+    {
+      "slug": "en-construction-and-renovation-html",
+      "path": "/en/construction-and-renovation",
+      "title": "Construction &amp; Renovation | CPS Energy",
+      "templateId": "en-construction-and-renovation-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/construction-and-renovation.html",
+        "metaJson": "stardust/migrated/en/construction-and-renovation._meta.json",
+        "sourceHash": "sha256:a962e899f861b782e9f225177ed069cf83be2dc343d2e888f06d9344140aa21e",
+        "sourceUrl": "https://www.cpsenergy.com/en/construction-and-renovation.html"
+      },
+      "blocks": [
+        "icon-card"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.page/en/construction-and-renovation",
+        "deployedAt": "2026-12-17T18:42:06.675Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.22,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 4,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 4 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    },
+    {
+      "slug": "en-customer-support-html",
+      "path": "/en/customer-support",
+      "title": "Customer Support",
+      "templateId": "en-my-business-html",
+      "representative": "en-my-business-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:04b6b3e2ebda60f3d5253db26a356b91546ffca60c62cac8e67c8140fc0ac063",
+        "currentStatePath": "stardust/current/pages/en-customer-support-html.json",
+        "sourceUrl": "https://www.cpsenergy.com/en/customer-support.html"
+      },
+      "blocks": [
+        "title-bar",
+        "image-tile"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.live/en/customer-support",
+        "deployedAt": "2026-12-17T19:13:14.845Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.67,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    },
+    {
+      "slug": "en-html",
+      "path": "/en",
+      "title": "Home | CPS Energy",
+      "templateId": "en-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en.html",
+        "metaJson": "stardust/migrated/en._meta.json",
+        "sourceHash": "sha256:71419b611ea300cb8c8e3f613d42d2c369697d14505b637e0308b461d26c3d8f",
+        "sourceUrl": "https://www.cpsenergy.com/en.html"
+      },
+      "blocks": [
+        "home-hero",
+        "cps-card-teaser",
+        "icon-tile"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.page/en",
+        "deployedAt": "2026-12-17T19:18:28.985Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.19,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    },
+    {
+      "slug": "en-my-business-html",
+      "path": "/en/my-business",
+      "title": "My Business | CPS Energy",
+      "templateId": "en-my-business-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/my-business.html",
+        "metaJson": "stardust/migrated/en/my-business._meta.json",
+        "sourceHash": "sha256:2fc8d42ad5c2e8fa783c9aa1782d28813cb0de5118db44f63892c6aec971ee49",
+        "sourceUrl": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink"
+      },
+      "blocks": [
+        "title-bar",
+        "image-tile"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.page/en/my-business",
+        "deployedAt": "2026-12-17T18:44:08.849Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.67,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    },
+    {
+      "slug": "en-my-home-html",
+      "path": "/en/my-home",
+      "title": "My Home | CPS Energy",
+      "templateId": "en-my-home-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/my-home.html",
+        "metaJson": "stardust/migrated/en/my-home._meta.json",
+        "sourceHash": "sha256:a518c2b2732a48fa3d9aa102d3b99dbba90f8583450b916c67e0510198248531",
+        "sourceUrl": "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink"
+      },
+      "blocks": [
+        "link-list"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.page/en/my-home",
+        "deployedAt": "2026-12-17T18:56:03.315Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.22,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    },
+    {
+      "slug": "en-work-with-us-html",
+      "path": "/en/work-with-us",
+      "title": "Work With Us",
+      "templateId": "en-work-with-us-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/work-with-us.html",
+        "metaJson": "stardust/migrated/en/work-with-us._meta.json",
+        "sourceHash": "sha256:39ebf8a406e5957d08e6c4a9dcf9abb00d53377a0726cc501b4624ef08964973",
+        "sourceUrl": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink"
+      },
+      "blocks": [
+        "promo-columns"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--b58953e7--aemcoder.aem.page/en/work-with-us",
+        "deployedAt": "2026-12-17T18:54:11.657Z",
+        "verifiedAt": "2026-12-17T21:29:28.795Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.1,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T21:16:14.215Z"
+        }
+      }
+    }
+  ]
+}

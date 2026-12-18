@@ -1,0 +1,239 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-17T18:08:00.651Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T19:18:29.040Z",
+  "blocks": [
+    {
+      "id": "cps-card-teaser",
+      "label": "cps-card-teaser",
+      "kind": "module",
+      "signature": "module:cps-card-teaser",
+      "source": null,
+      "usedByTemplates": [
+        "en-about-us-html",
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-about-us-html",
+        "en-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "cps-card-teaser",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "home-hero",
+      "label": "home-hero",
+      "kind": "module",
+      "signature": "module:home-hero",
+      "source": null,
+      "usedByTemplates": [
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "home-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "icon-card",
+      "label": "icon-card",
+      "kind": "module",
+      "signature": "module:icon-card",
+      "source": null,
+      "usedByTemplates": [
+        "en-construction-and-renovation-html"
+      ],
+      "usedByPages": [
+        "en-construction-and-renovation-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "icon-card",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "icon-tile",
+      "label": "icon-tile",
+      "kind": "module",
+      "signature": "module:icon-tile",
+      "source": null,
+      "usedByTemplates": [
+        "en-about-us-html",
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-about-us-html",
+        "en-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "icon-tile",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "image-tile",
+      "label": "image-tile",
+      "kind": "module",
+      "signature": "module:image-tile",
+      "source": null,
+      "usedByTemplates": [
+        "en-my-business-html"
+      ],
+      "usedByPages": [
+        "en-customer-support-html",
+        "en-my-business-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "image-tile",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "link-list",
+      "label": "link-list",
+      "kind": "module",
+      "signature": "module:link-list",
+      "source": null,
+      "usedByTemplates": [
+        "en-my-home-html"
+      ],
+      "usedByPages": [
+        "en-my-home-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "link-list",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "promo-columns",
+      "label": "promo-columns",
+      "kind": "module",
+      "signature": "module:promo-columns",
+      "source": null,
+      "usedByTemplates": [
+        "en-work-with-us-html"
+      ],
+      "usedByPages": [
+        "en-work-with-us-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "promo-columns",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "row-tile",
+      "label": "row-tile",
+      "kind": "module",
+      "signature": "module:row-tile",
+      "source": null,
+      "usedByTemplates": [
+        "en-about-us-html"
+      ],
+      "usedByPages": [
+        "en-about-us-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "row-tile",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "title-bar",
+      "label": "title-bar",
+      "kind": "module",
+      "signature": "module:title-bar",
+      "source": null,
+      "usedByTemplates": [
+        "en-my-business-html"
+      ],
+      "usedByPages": [
+        "en-customer-support-html",
+        "en-my-business-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "title-bar",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "two-column",
+      "label": "two-column",
+      "kind": "module",
+      "signature": "module:two-column",
+      "source": null,
+      "usedByTemplates": [
+        "en-about-us-html"
+      ],
+      "usedByPages": [
+        "en-about-us-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "two-column",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "video-embed",
+      "label": "video-embed",
+      "kind": "module",
+      "signature": "module:video-embed",
+      "source": null,
+      "usedByTemplates": [
+        "en-about-us-html"
+      ],
+      "usedByPages": [
+        "en-about-us-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "video-embed",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

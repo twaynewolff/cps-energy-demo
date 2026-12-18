@@ -1,0 +1,96 @@
+/* promo-columns — live .row.wwu-page: cq-colctrl-lt0 image pair, .heading-text h3, cmp-text */
+.promo-columns {
+  display: flow-root;
+}
+
+/* live div.cq-colctrl-lt0: flex, gap 32, columns 50% capped at 555 */
+.promo-columns .promo-columns-cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.promo-columns .promo-columns-col {
+  width: 100%;
+}
+
+.promo-columns .promo-columns-col p {
+  margin: 0;
+}
+
+.promo-columns .promo-columns-col a {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.promo-columns .promo-columns-col :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* live .heading-text h3: centred, dark blue, #eee hairlines either side */
+.promo-columns .promo-columns-heading {
+  overflow: hidden;
+}
+
+.promo-columns .promo-columns-heading :is(h1, h2, h3, h4) {
+  padding: 5px 0;
+  font-size: 24px;
+  color: var(--colors-brand-blue-800);
+  text-align: center;
+}
+
+.promo-columns .promo-columns-heading :is(h1, h2, h3, h4)::before,
+.promo-columns .promo-columns-heading :is(h1, h2, h3, h4)::after {
+  content: "";
+  position: relative;
+  display: inline-block;
+  width: 50%;
+  height: 1px;
+  vertical-align: middle;
+  background-color: #eee;
+}
+
+.promo-columns .promo-columns-heading :is(h1, h2, h3, h4)::before {
+  right: 20px;
+  margin-left: -50%;
+}
+
+.promo-columns .promo-columns-heading :is(h1, h2, h3, h4)::after {
+  left: 20px;
+  margin-right: -50%;
+}
+
+/* live .cmp-text p: 13px Helvetica, navy */
+.promo-columns .promo-columns-text p {
+  font-size: 13px;
+  color: var(--colors-brand-blue-500);
+}
+
+@media (width >= 768px) {
+  .promo-columns .promo-columns-cols {
+    flex-wrap: nowrap;
+  }
+
+  .promo-columns .promo-columns-col {
+    width: 50%;
+    max-width: 346px;
+  }
+}
+
+@media (width >= 992px) {
+  .promo-columns .promo-columns-cols {
+    gap: 32px;
+  }
+
+  .promo-columns .promo-columns-col {
+    max-width: 451px;
+  }
+}
+
+@media (width >= 1200px) {
+  .promo-columns .promo-columns-col {
+    max-width: 555px;
+  }
+}

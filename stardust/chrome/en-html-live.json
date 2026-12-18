@@ -1,0 +1,142 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--b58953e7--aemcoder.aem.live/en",
+ "at": "2026-12-17T23:09:56.157Z",
+ "shots": "stardust/.work/chrome/en-html-live",
+ "widths": {
+  "360": {
+   "root": null,
+   "controls": [],
+   "scroll": [],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 51,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header>div>div:nth-of-type(2)>div>div",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>a",
+     "href": "https://main--b58953e7--aemcoder.aem.live/en",
+     "expanded": null,
+     "rect": [
+      126,
+      16,
+      148,
+      48
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "input",
+     "kind": "search",
+     "sel": "#mainSearchBar",
+     "expanded": null,
+     "rect": [
+      742,
+      17,
+      344,
+      46
+     ],
+     "actions": {},
+     "search": {
+      "probe": "search",
+      "typeahead": {
+       "links": 0,
+       "options": 0
+      },
+      "submit": "https://www.cpsenergy.com/content/corporate/en/{q}.html?q={q}"
+     }
+    },
+    {
+     "name": "Español",
+     "key": "español",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "href": "https://www.cpsenergy.com/es.html",
+     "expanded": null,
+     "rect": [
+      1118,
+      30,
+      57,
+      19
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Contact Us",
+     "key": "contact us",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>p>a",
+     "href": "https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us.html",
+     "expanded": null,
+     "rect": [
+      1207,
+      19,
+      113,
+      41
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 16,
+     "height": 48,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -984,
+     "height": 48,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -684,
+     "height": 48,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 16,
+     "height": 48,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 49,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "search"
+}

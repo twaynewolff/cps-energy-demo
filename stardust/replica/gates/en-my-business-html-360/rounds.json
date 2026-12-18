@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-17T17:36:40.841Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-17T17:39:46.331Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-17T17:42:28.312Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "capfix",
+          "at": "2026-12-17T17:59:48.492Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-17T18-44-53-436Z",
+          "at": "2026-12-17T18:45:38.175Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-17T18-46-49-359Z",
+          "at": "2026-12-17T18:47:08.587Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T19-12-10-975Z",
+          "at": "2026-12-17T19:12:55.713Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T19-41-09-870Z",
+          "at": "2026-12-17T19:42:32.852Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T21-09-13-389Z",
+          "at": "2026-12-17T21:10:26.913Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel/height pass on published origin; MISSING 2 = mobile-bar header links served inside <header> on EDS (chrome) vs outside the landmark live — documented content override",
+          "at": "2026-12-17T21:10:35.454Z",
+          "counted": 5
+        }
+      ]
+    }
+  }
+}

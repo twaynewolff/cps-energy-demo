@@ -1,0 +1,17 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cpsenergy.com/en.html
+  shell     1200px  max-width body.body-page-home.body-ready > div.mm-page.mm-page-transform > div.content-wrap.container  (tier 0, holds 100% of the text)
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 1200px body.body-page-home.body-ready > div.mm-page.mm-page-transform > div.header-wrap > div.header-container
+  modules  4 sections: capped 1013 ×1, 768 ×1, 353 ×1 · full-bleed ×1
+  contentMaxWidth 1200px (shell) · shellMaxWidth 1200px · root body.body-page-home.body-ready > div.mm-page.mm-page-transform > div.content-wrap.container
+build  http://localhost:8791/en-html-proposed.html
+  shell     1200px  max-width body.page-home > div.content-wrap  (tier 1, holds 95% of the text)
+  modules  3 sections: capped 1200 ×1, 768 ×1 · full-bleed ×1
+  contentMaxWidth 1200px (shell) · shellMaxWidth 1200px · root body.page-home
+rows
+  ✓ wrapper cap: live 1200px = build 1200px (±20)
+  ⚠ sections: live 4 vs build 3 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/4: live 1013px (#navigationMenu) → build full-bleed (body.page-home > a.visually-hidden.skip-link)
+  ⚠ module 2/4: live 768px → build 1200px, Δ432px (body.page-home > div.header-wrap > div.header-container)
+  ⚠ module 3/4: live 353px → build 768px, Δ415px (#maincontent > div.col.home-hero__media)
+cap-probe: PASS at 2560 — 0 of 5 rows failed (evidence stardust/replica/gates/en-html-2560/cap-iter.json)

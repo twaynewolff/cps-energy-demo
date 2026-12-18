@@ -1,0 +1,66 @@
+/* ==========================================================================
+   en-work-with-us-html (promo-hub archetype) — page-specific.
+   Shared chrome lives in canon.css. Live: two cmp-image promos in a
+   cq-colctrl-lt0 2-column parsys, a .title/.heading-text h3, a cmp-text.
+   ========================================================================== */
+
+.row-rule { height: 2px; }
+.wwu-page { display: flow-root; }
+
+/* Promo columns: live div.cq-colctrl-lt0 (flex, gap 32, cols 50% max 555) */
+.wwu-cols { display: flex; gap: 32px; }
+.wwu-col { width: 50%; max-width: 555px; }
+.wwu-col a { display: block; margin-bottom: 20px; }
+.wwu-col img { display: block; width: 100%; height: auto; }
+@media (min-width: 992px) and (max-width: 1199.98px) { .wwu-col { max-width: 451px; } }
+@media (min-width: 768px) and (max-width: 991.98px) { .wwu-cols { gap: 16px; } .wwu-col { max-width: 346px; } }
+@media (max-width: 767.98px) { .wwu-cols { flex-wrap: wrap; gap: 16px; } .wwu-col { width: 100%; max-width: none; } }
+
+/* Title: live .heading-text h3 with #eee hairlines either side */
+.heading-text { margin: 0; overflow: hidden; }
+.heading-text h3 { padding: 5px 0; }
+.txt-dark-blue { color: var(--colors-brand-blue-800); }
+.text-center { text-align: center; }
+.heading-text h3::before, .heading-text h3::after {
+  content: ""; position: relative; display: inline-block; width: 50%; height: 1px;
+  vertical-align: middle; background-color: #eee;
+}
+.heading-text h3::before { right: 20px; margin-left: -50%; }
+.heading-text h3::after { left: 20px; margin-right: -50%; }
+
+/* Body text: live .cmp-text p (13px Helvetica, navy) */
+.wwu-text p { font-size: 13px; color: var(--colors-brand-blue-500); }
+
+/* Non-home header: Manage My Account login dropdown (desktop, hidden at rest as
+   live .header-options-login-dropdown.visually-hidden) and the mobile-only
+   MMA item in the off-canvas nav (live li.d-xl-none). */
+.header-mma-mobile { display: none; }
+@media (max-width: 1199.98px) { .cps-main-menu > .header-mma-mobile { display: block; } }
+.header-mma-mobile .cps-menu-heading-text {
+  margin: 21px 0 20px; font-family: var(--font-body); font-size: 20px; font-weight: 700; color: var(--colors-sapphire, #002c73);
+}
+.header-login-dropdown .login-btn, .header-mma-mobile .login-btn {
+  display: inline-block; width: 100%; margin: 10px 0; padding: 6px 12px;
+  font-family: inherit; font-size: 14px; font-weight: 400; line-height: 1.428571429; white-space: nowrap;
+  color: #fff; text-align: center; text-decoration: none; cursor: pointer;
+  background: #e57310; border: 0;
+}
+.header-login-dropdown .icon-go-white, .header-mma-mobile .icon-go-white {
+  display: inline-block; width: 24px; height: 24px; vertical-align: middle;
+  background: url("assets/content/dam/global/icons/icon-go-white.svg") no-repeat;
+}
+.header-login-dropdown .form-control, .header-mma-mobile .form-control {
+  display: block; width: 100%; height: 34px; padding: 6px 12px;
+  font-size: 14px; font-weight: 400; line-height: 1.428571429; color: #555;
+  background-color: #fff; background-clip: padding-box;
+  border: 1px solid #ccc; border-radius: 4px; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+  -webkit-appearance: none; appearance: none;
+  transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+.header-login-dropdown .form-control:focus, .header-mma-mobile .form-control:focus {
+  border-color: #66afe9; outline: 0; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 8px rgba(102, 175, 233, .6);
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-login-dropdown .form-control, .header-mma-mobile .form-control { transition: none; }
+}
+

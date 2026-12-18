@@ -1,0 +1,206 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/en-construction-and-renovation-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/en-construction-and-renovation-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4103,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 15925,
+  "pct": 1.08,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/en-construction-and-renovation-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4103,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.28,
+    "differingPixels": 4205,
+    "compared": {
+      "width": 360,
+      "height": 4105,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2445,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2614,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2745,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 3,
+    "insertedRows": 1,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.9,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4104,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-360/en-construction-and-renovation-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/en-construction-and-renovation-html-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/en-construction-and-renovation-html-proposed.html",
+      "source": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f8db89973f508ac3",
+      "reference": "9b2b89fd4eb3f957",
+      "archetype": "d0d68145b63e3d56",
+      "captures": "243e700debbb8811",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "1f9a0b55eb0e0dd6",
+      "page content": "3e2340a2e2d61dc7"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 16,
+          "textNodes": 86,
+          "controls": 67,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-17T18:03:49.856Z"
+  }
+}

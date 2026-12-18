@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/en-construction-and-renovation-html",
+    "capturedAt": "2026-12-17T21:11:51.726Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/en-construction-and-renovation-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-17T21:12:18.908Z"
+}

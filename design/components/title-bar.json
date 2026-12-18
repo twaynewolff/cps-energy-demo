@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "title-bar",
+  "title": "Title bar",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".title-bar .title-bar-heading",
+      "description": "navy bar (30px padding) holding the authored h1, 36/45 white"
+    },
+    {
+      "part": "rule",
+      "selector": ".title-bar .title-bar-rule",
+      "description": "18px dodger-blue strip, decorative"
+    },
+    {
+      "part": "media",
+      "selector": ".title-bar .title-bar-media",
+      "description": "optional banner image at natural size, capped to the column, 20px below"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "banner",
+      "type": "image"
+    }
+  ]
+}

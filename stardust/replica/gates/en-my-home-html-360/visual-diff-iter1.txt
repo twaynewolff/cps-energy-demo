@@ -1,0 +1,316 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-my-home-html-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/en-my-home-html-360/live-snapshot.json (frozen 2026-12-17T17:47:45.436Z) — no live navigation; proto-full.png = stardust/replica/gates/en-my-home-html-360/baseline.png
+
+build red flags (advisory): 
+  • FLUSH-LEFT TEXT: <p> "Contact Us" sits at left -542px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2929,
+  "textLen": 5509,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cpse-resources-for-your-home-banner.jpeg",
+    "natural": "1100x245",
+    "rendered": "300x67",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "20px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "left": -979
+   },
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "col-md-12",
+    "width": 427,
+    "left": -1001
+   },
+   {
+    "sel": "d-xl-none",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "childNav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "footer-navigation-content",
+    "width": 300,
+    "left": 30
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2929,
+  "textLen": 1782,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cpse-resources-for-your-home-banner.jpeg",
+    "natural": "1100x245",
+    "rendered": "300x67",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "20px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "header-mma-mobile",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "header-pill",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "child-nav",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "footer-navigation-content",
+    "width": 300,
+    "left": 30
+   }
+  ]
+ }
+}

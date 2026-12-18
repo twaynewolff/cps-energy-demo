@@ -1,0 +1,64 @@
+/* ==========================================================================
+   en-my-home-html (link-hub archetype) — page-specific.
+   Shared chrome + modules (.cols-3) live in canon.css.
+   ========================================================================== */
+
+.row-rule { height: 2px; }
+.mh-page { display: block; }
+
+/* Banner: live .cmp-image span.btn-left (display:table) around the img;
+   the table line leaves a gap below. */
+.mh-hero { display: table; margin: 0 0 20px; }
+.mh-hero img { display: block; width: 100%; max-width: 1100px; height: auto; }
+
+/* Link lists: live listdynamic .childNav — orange bar heading (p.h3),
+   unstyled list with a rotated orange caret bullet. */
+.mh-lists .child-nav { margin-bottom: 30px; }
+.mh-lists .child-nav .h3 {
+  padding: 5px 10px; color: #fff;
+  background-color: var(--colors-orange-500, #e57310);
+}
+.mh-lists .list-unstyled { padding-left: 0; list-style: none; }
+.mh-lists .list-unstyled li {
+  margin: 0 0 6px 22px; font-size: 14px; line-height: 18px; word-break: break-word;
+}
+.mh-lists .caret {
+  display: inline-block; width: 0; height: 0; vertical-align: middle;
+  margin: 0 10px 0 -22px;
+  border-top: 4px solid; border-right: 4px solid transparent; border-left: 4px solid transparent;
+  color: var(--colors-orange-500, #e57310);
+  transform: rotate(-90deg);
+}
+
+/* Non-home header: Manage My Account login dropdown (desktop, hidden at rest as
+   live .header-options-login-dropdown.visually-hidden) and the mobile-only
+   MMA item in the off-canvas nav (live li.d-xl-none). */
+.header-mma-mobile { display: none; }
+@media (max-width: 1199.98px) { .cps-main-menu > .header-mma-mobile { display: block; } }
+.header-mma-mobile .cps-menu-heading-text {
+  margin: 21px 0 20px; font-family: var(--font-body); font-size: 20px; font-weight: 700; color: var(--colors-sapphire, #002c73);
+}
+.header-login-dropdown .login-btn, .header-mma-mobile .login-btn {
+  display: inline-block; width: 100%; margin: 10px 0; padding: 6px 12px;
+  font-family: inherit; font-size: 14px; font-weight: 400; line-height: 1.428571429; white-space: nowrap;
+  color: #fff; text-align: center; text-decoration: none; cursor: pointer;
+  background: #e57310; border: 0;
+}
+.header-login-dropdown .icon-go-white, .header-mma-mobile .icon-go-white {
+  display: inline-block; width: 24px; height: 24px; vertical-align: middle;
+  background: url("assets/content/dam/global/icons/icon-go-white.svg") no-repeat;
+}
+.header-login-dropdown .form-control, .header-mma-mobile .form-control {
+  display: block; width: 100%; height: 34px; padding: 6px 12px;
+  font-size: 14px; font-weight: 400; line-height: 1.428571429; color: #555;
+  background-color: #fff; background-clip: padding-box;
+  border: 1px solid #ccc; border-radius: 4px; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+  -webkit-appearance: none; appearance: none;
+  transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+.header-login-dropdown .form-control:focus, .header-mma-mobile .form-control:focus {
+  border-color: #66afe9; outline: 0; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 8px rgba(102, 175, 233, .6);
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-login-dropdown .form-control, .header-mma-mobile .form-control { transition: none; }
+}

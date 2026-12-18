@@ -1,0 +1,220 @@
+{
+ "source": "file:///workspace/b58953e7/stardust/migrated/en/construction-and-renovation.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Latest Updates"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Find the latest communications and information for construction and renovation projects and customers."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Latest Updates >",
+     "href": "../en/construction-and-renovation/latest-updates.html"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Step-by-Step Processes"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "See the step-by-step process for your Construction or Renovation project."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Step-by-Step Process >",
+     "href": "../content/corporate/en/construction-and-renovation/step-by-step-process.html"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Construction & Renovation Web Portal"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Initiate and track projects on the Construction & Renovation Web Portal, Track Existing Requests, or Pay an Invoice."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Construction & Renovation Web Portal >",
+     "href": "https://secure.cpsenergy.com/crportal/#/sso"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Online Tools and Information"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Initiate and track projects on the Construction & Renovation Web Portal, Track Existing Requests, or Pay an Invoice."
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Online Tools and Information >",
+     "href": "../content/corporate/en/construction-and-renovation/online-tools.html"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Distributed Generation"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Install a small-scale generation system on your home or business."
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Distributed Generation >",
+     "href": "../content/corporate/en/construction-and-renovation/distributed-generation.html"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "All Night Security Lights (ANSL) Request"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "CPS Energy has transitioned to LEDs as the new lighting standard for All Night Security Lights (ANSL). To request a new ANSL, complete our online form."
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "All Night Security Lights Request >",
+     "href": "../en/construction-and-renovation/ansl-request.html"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Pole Attachments"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "With a streamlined pole attachment process, we’re dedicated to partnering with companies to assist with speed-to-market processes for future technologies."
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Pole Attachment Services >",
+     "href": "../content/corporate/en/construction-and-renovation/pole-attachment-services.html"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Joint Trench Program"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "CPS Energy works with our joint trench partners to share our underground trench space."
+    },
+    {
+     "role": "cta",
+     "order": 23,
+     "text": "Joint Trench Program >",
+     "href": "../en/construction-and-renovation/joint-trench-program.html"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Alternative Residential Meter Sockets"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "CPS Energy is responding to global supply chain issues with temporary exceptions to our Standard Residential Meter Socket Specifications."
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "Alternative Residential Meter Sockets >",
+     "href": "../content/corporate/en/construction-and-renovation/meter-socket.html"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Customer Construction Costs (AKA Contribution in Aid of Construction (CIAC) )"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Contributions from customers offset the cost of building electric and gas infrastructure to serve them."
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Customer Construction Costs >",
+     "href": "../en/construction-and-renovation/customer-construction-cost.html"
+    }
+   ],
+   "imgCount": 11,
+   "editableTexts": 20,
+   "repeats": [
+    {
+     "unitSelector": "DIV.cols-3",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 3,
+      "imgs": 3,
+      "textRuns": 9
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}
