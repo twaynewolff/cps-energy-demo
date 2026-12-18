@@ -1,0 +1,177 @@
+{
+  "generatedAt": "2026-12-17T23:10:36.548Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.cpsenergy.com",
+    "liveHost": "main--b58953e7--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 7,
+    "prototyped": 7,
+    "deployed": 7,
+    "optimised": 7
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 7
+  },
+  "pages": [
+    {
+      "slug": "en-html",
+      "path": "/en",
+      "stage": "optimised",
+      "templateId": "en-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-about-us-html",
+      "path": "/en/about-us",
+      "stage": "optimised",
+      "templateId": "en-about-us-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-construction-and-renovation-html",
+      "path": "/en/construction-and-renovation",
+      "stage": "optimised",
+      "templateId": "en-construction-and-renovation-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-customer-support-html",
+      "path": "/en/customer-support",
+      "stage": "optimised",
+      "templateId": "en-my-business-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-my-business-html",
+      "path": "/en/my-business",
+      "stage": "optimised",
+      "templateId": "en-my-business-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-my-home-html",
+      "path": "/en/my-home",
+      "stage": "optimised",
+      "templateId": "en-my-home-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-work-with-us-html",
+      "path": "/en/work-with-us",
+      "stage": "optimised",
+      "templateId": "en-work-with-us-html",
+      "isTemplate": true,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "en-about-us-html",
+      "archetype": "en-about-us-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-construction-and-renovation-html",
+      "archetype": "en-construction-and-renovation-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-html",
+      "archetype": "en-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-my-business-html",
+      "archetype": "en-my-business-html",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "en-my-home-html",
+      "archetype": "en-my-home-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-work-with-us-html",
+      "archetype": "en-work-with-us-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 11,
+    "converted": 11
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      95,
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 7
+    },
+    "byAutofix": {}
+  }
+}

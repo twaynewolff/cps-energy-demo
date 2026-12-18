@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-cps-card-teaser",
+  "title": "Candidate cps card teaser",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

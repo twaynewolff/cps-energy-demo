@@ -1,0 +1,19 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "probedAt": "2026-12-17",
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper around div.<name>.block[data-block-name]; the section gains .<name>-container; loadHeader/loadFooter make the <header>/<footer> element itself the wrapper (.header-wrapper / .footer-wrapper)",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonSideEffect": "decorateButtons sets a.title = textContent on every p a[href] it visits",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "fragmentDecoration": "loadFragment runs decorateMain on the fragment (sections, blocks, buttons, widget auto-blocks)",
+  "emptySectionCollapse": true,
+  "autoBlocks": ["fragment links (/fragments/)", "widget links (/widgets/)"],
+  "templateClass": "decorateTemplateAndTheme adds the `template` metadata value as a body class (home page: template home)",
+  "csp": "script-src 'nonce-aem' 'strict-dynamic'; require-trusted-types-for 'script' (default policy passes innerHTML)",
+  "shell": "main is the white .content-wrap column (max 750/970/1200 at 768/992/1200, padding 30 → 24); main > .section and its wrappers carry no margin/padding — blocks own their rhythm",
+  "navHeight": { "base": "82px", "1200": "161px" },
+  "breakpoints": [768, 992, 1200]
+}

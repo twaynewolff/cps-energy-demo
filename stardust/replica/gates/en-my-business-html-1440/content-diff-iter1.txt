@@ -1,0 +1,62 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Content diff @ 1440px (profile "generic", roots: .content-wrap, header, footer)
+source side: the live snapshot stardust/replica/gates/en-my-business-html-1440/live-snapshot.json (frozen 2026-12-17T17:35:32.955Z) — no live navigation
+root ".content-wrap"
+  source: 225 text nodes — 9 headings, 0 eyebrows, 196 CTAs, 20 body; 12 img
+  build: 207 text nodes — 7 headings, 0 eyebrows, 187 CTAs, 13 body; 12 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 15
+  attributes (placeholder/aria-label/title): source 56 / build 54; icons: source 7 / build 5
+root "header"
+  source: 21 text nodes — 2 headings, 0 eyebrows, 13 CTAs, 6 body; 1 img
+  build: 5 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 8 / build 2
+  attributes (placeholder/aria-label/title): source 4 / build 2; icons: source 2 / build 0
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 44 (31 structural 🔴)
+Tiers: looks-same 🔴 31 · nothing-lost 🟡 3 · accepted 🟢 0 (owner 0, auto 0) · advisory 10
+  🔴 ROLE SWAP [.content-wrap]: "Manage My Account" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING HEADING [.content-wrap]: source heading "Manage My Account" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.content-wrap]: source cta "Enroll My Account" → https://secure.cpsenergy.com/mma/existingCust.jsp has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Forgot Password?" → https://secure.cpsenergy.com/mma/resetPassword.jsp has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Log out of Manage My Account" → javascript: void(0); has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Return To MMA" → https://secure.cpsenergy.com/mma/wssHome.jsp has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING HEADING [.content-wrap]: source heading "Need Help?" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.content-wrap]: source cta "Ways to Pay" → https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=new-mainmobile has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Customer Assistance Programs" → https://www.cpsenergy.com/en/customer-support/customer-assist-programs.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Reconnect My Services" → https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill/reconnect-service.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Understand My Bill" → https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Manage My Account" → /content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.content-wrap]: source cta "Outage Center" → /content/corporate/en/customer-support/outage-center.html?linkvar=footerlink has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING PLACEHOLDER [.content-wrap]: source <input> placeholder="Username" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING PLACEHOLDER [.content-wrap]: source <input> placeholder="Password" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING ICON [.content-wrap]: source css icon bg:icon-go-white.svg (0×0) at "log in" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.content-wrap]: source css icon bg:icon-go-white.svg (0×0) at "return to mma" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING CTA [header]: source cta "Enroll My Account" → https://secure.cpsenergy.com/mma/existingCust.jsp has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Forgot Password?" → https://secure.cpsenergy.com/mma/resetPassword.jsp has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Log out of Manage My Account" → javascript: void(0); has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Return To MMA" → https://secure.cpsenergy.com/mma/wssHome.jsp has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING HEADING [header]: source heading "Need Help?" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [header]: source cta "Ways to Pay" → https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill.html?linkvar=new-mainmobile has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Customer Assistance Programs" → https://www.cpsenergy.com/en/customer-support/customer-assist-programs.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Reconnect My Services" → https://www.cpsenergy.com/en/customer-support/ways-to-pay-my-bill/reconnect-service.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Understand My Bill" → https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Outage Center" → https://www.cpsenergy.com/en/customer-support/outage-center.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING PLACEHOLDER [header]: source <input> placeholder="Username" has no build <input> with that placeholder (build <input> placeholders: "Search"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING PLACEHOLDER [header]: source <input> placeholder="Password" has no build <input> with that placeholder (build <input> placeholders: "Search"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING ICON [header]: source css icon bg:icon-go-white.svg (24×24) at "log in" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source css icon bg:icon-go-white.svg (0×0) at "return to mma" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [.content-wrap]: source body "Valid username and password required"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content-wrap]: source body "Username"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content-wrap]: source body "Password"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content-wrap]: source body "Log In"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content-wrap]: source body "|"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content-wrap]: source body "You are Currently Logged Into Manage My Account."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING SR-ONLY TEXT [header]: source heading "Manage My Account" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING BODY [header]: source body "Valid username and password required"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING SR-ONLY TEXT [header]: source body "Username" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [header]: source body "Password" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING BODY [header]: source body "Log In"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [header]: source body "You are Currently Logged Into Manage My Account."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EDITABLE COUNT [header]: build has 2 outermost editable element(s) vs 8 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

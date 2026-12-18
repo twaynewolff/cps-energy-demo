@@ -1,0 +1,370 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "shell"
+      ],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "shellPixel": "0.17%",
+          "cropHeader": "100.00% (0.00% diff) PASS",
+          "cropFooter": "99.82% (0.18% diff) PASS",
+          "chromeParity": "pass (header 1/1 + icon, footer 26/26, 0 deltas; header region = div.header-bar-wrap)"
+        },
+        "1440": {
+          "shellPixel": "0.37%",
+          "cropHeader": "99.91% (0.09% diff) PASS",
+          "cropFooter": "99.54% (0.46% diff) PASS",
+          "chromeParity": "pass (header 3/3, footer 26/26, 0 deltas)"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.46%/0.18% (1440/360), bar 2%",
+        "chrome": "0 deltas at 1440 and 360",
+        "origin": "https://main--b58953e7--aemcoder.aem.page/drafts/foundation-shell vs live baseline stardust/replica/gates/en-my-business-html-<w>/baseline.png (chrome bands stacked; main excluded)",
+        "evidence": "stardust/replica/gates/foundation-1440/, foundation-360/"
+      },
+      "startedAt": "2026-12-17T18:16:00Z",
+      "endedAt": "2026-12-17T18:33:20Z",
+      "verdict": "foundation: chrome docs 2/2 live (/nav, /footer), blocks 2 (header, footer), gate 1440 0.37% / 360 0.17% (shell), crop header 0.09%/0.00% footer 0.46%/0.18%, chrome parity 0 deltas, requests 3 (DA PUT+preview+live per doc) + 7 media",
+      "files": [
+        "styles/styles.css",
+        "styles/tokens.css",
+        "styles/fonts.css",
+        "fonts/roboto-latin-normal.woff2",
+        "fonts/roboto-latin-italic.woff2",
+        "icons/*.svg (8)",
+        "blocks/header/header.js",
+        "blocks/header/header.css",
+        "blocks/footer/footer.js",
+        "blocks/footer/footer.css",
+        "head.html",
+        "404.html",
+        "package.json",
+        ".stylelintignore",
+        ".eslintignore",
+        "design/tokens/*",
+        "design/components/header.*",
+        "design/components/footer.*",
+        "stardust/runtime-contract.json",
+        "content/nav.html",
+        "content/footer.html",
+        "content/drafts/foundation-shell.html"
+      ]
+    },
+    "archetype-en-my-business-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "en-my-business-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T18:35:27Z",
+      "blocks": 2,
+      "endedAt": "2026-12-17T18:49:15Z",
+      "verdict": "en-my-business-html: pages 1/1 live, blocks 2 (title-bar, image-tile), gate 1440 0.14% / 360 0.61%, requests 1",
+      "gates": {
+        "360": {
+          "pixel": "0.61% aligned (1.67% unaligned, 4 steps 4px)",
+          "dh": 0,
+          "clipped": 0,
+          "crop": "header 0.00% footer 0.18%",
+          "chrome": "0 deltas"
+        },
+        "1440": {
+          "pixel": "0.14%",
+          "dh": 0,
+          "clipped": 0,
+          "crop": "header 0.09% footer 0.45%",
+          "chrome": "0 deltas"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.45%/0.18%",
+        "chrome": "0 deltas at 1440 and 360",
+        "override": "360 content waived: mobile-bar links served inside <header> vs live outside landmark (chrome classification); queued as foundation request"
+      }
+    },
+    "archetype-en-about-us-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "en-about-us-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T18:35:27Z",
+      "blocks": 5,
+      "endedAt": "2026-12-17T19:02:13Z",
+      "verdict": "en-about-us-html: pages 1/1 live, blocks 5 (two-column, video-embed, icon-tile, row-tile, cps-card-teaser), gate 1440 0.22% / 360 0.55%, requests 3",
+      "gates": {
+        "360": {
+          "pixel": "0.55% aligned (1.14% unaligned, 5 steps 5px)",
+          "dh": 1,
+          "clipped": 0,
+          "chrome": "1 region-box delta (header +2px; crop 100%)"
+        },
+        "1440": {
+          "pixel": "0.22%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "0 deltas"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.45%/0.18%",
+        "chrome": "0 deltas 1440; 360 region-box only",
+        "override": "360 content waived: mobile-bar header links (known)"
+      }
+    },
+    "archetype-en-construction-and-renovation-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "en-construction-and-renovation-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T18:35:27Z",
+      "blocks": 1,
+      "endedAt": "2026-12-17T18:48:30Z",
+      "verdict": "en-construction-and-renovation-html: pages 1/1 live, blocks 1 (icon-card), gate 1440 0.17% / 360 1.22%, requests 1",
+      "gates": {
+        "360": {
+          "pixel": "1.22% (aligned 0.44%)",
+          "dh": 1,
+          "clipped": 0,
+          "crop": "header 0.00% footer 0.30%"
+        },
+        "1440": {
+          "pixel": "0.17%",
+          "dh": 0,
+          "clipped": 0,
+          "crop": "header 0.09% footer 0.45%",
+          "chrome": "0 deltas"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.45%/0.30%",
+        "chrome": "0 deltas at 1440",
+        "override": "content waived: overlay aria-labels with literal <br> lose spaces in pipeline (2 links); 360 header logo+Español links queued as foundation request"
+      }
+    },
+    "archetype-en-my-home-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "en-my-home-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T18:48:37Z",
+      "blocks": 1,
+      "endedAt": "2026-12-17T19:01:56Z",
+      "verdict": "en-my-home-html: pages 1/1 live, blocks 1 (link-list), gate 1440 0.39% / 360 0.22%, requests 0",
+      "gates": {
+        "360": {
+          "pixel": "0.22%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "1 region-box delta (header 80 vs 82px; crop 100%)"
+        },
+        "1440": {
+          "pixel": "0.39%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "0 deltas"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.48%/0.37%",
+        "chrome": "0 deltas 1440; 360 region-box only",
+        "override": "360 content waived: mobile-bar header links (known)",
+        "residuals": "visually hidden h1 from banner alt (source has none)"
+      }
+    },
+    "archetype-en-work-with-us-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "en-work-with-us-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T18:49:20Z",
+      "blocks": 1,
+      "endedAt": "2026-12-17T18:56:21Z",
+      "verdict": "en-work-with-us-html: pages 1/1 live, blocks 1 (promo-columns), gate 1440 0.19% / 360 0.10%, requests 0",
+      "gates": {
+        "360": {
+          "pixel": "0.10%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "1 region-box delta (live header div 80px vs header 82px incl rule; crop 100%)"
+        },
+        "1440": {
+          "pixel": "0.19%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "0 deltas"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.45%/0.15%",
+        "chrome": "0 deltas 1440; 360 region-box only",
+        "override": "360 content waived: mobile-bar header links (known)"
+      }
+    },
+    "cluster-en-my-business-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "en-my-business-html"
+      ],
+      "pages": 2,
+      "startedAt": "2026-12-17T18:56:30Z",
+      "blocks": 2,
+      "endedAt": "2026-12-17T19:14:18Z",
+      "verdict": "en-my-business-html cluster: pages 2/2 live, blocks 2, gate 1440 0.24% / 360 0.17%, requests 0",
+      "gates": {
+        "360": {
+          "sibling": "0.17% aligned",
+          "archetype": "0.61%",
+          "dh": -1,
+          "clipped": 0
+        },
+        "1440": {
+          "sibling": "0.24%",
+          "archetype": "0.14% (re-gated after image-tile variants)",
+          "dh": 0,
+          "clipped": 0
+        },
+        "crop": "archetype crops stand (frozen chrome)",
+        "chrome": "foundation unchanged",
+        "override": "360 content waived: mobile-bar header links (known)",
+        "residuals": "image-tile CSS-only variants cards/teasers for sibling; h1 authored from styled paragraph (source has none in main)"
+      }
+    },
+    "archetype-en-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "en-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-17T19:02:13Z",
+      "blocks": 1,
+      "endedAt": "2026-12-17T19:19:07Z",
+      "verdict": "en-html: pages 1/1 live, blocks 1 (home-hero), gate 1440 0.30% / 360 0.19%, requests 1",
+      "gates": {
+        "360": {
+          "pixel": "0.19%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "1 region-box +2px (known)"
+        },
+        "1440": {
+          "pixel": "0.30%",
+          "dh": 0,
+          "clipped": 0,
+          "chrome": "0 deltas"
+        },
+        "crop": "header 0.09%/0.00%, footer 0.42%/0.15%",
+        "chrome": "0 deltas 1440; 360 region-box only",
+        "override": "360 content waived: mobile-bar header links (known)"
+      }
+    },
+    "cluster-en-my-home-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "en-my-home-html"
+      ],
+      "pages": 1,
+      "blocks": 0,
+      "startedAt": "2026-12-17T19:02:27Z",
+      "endedAt": "2026-12-17T19:02:27Z",
+      "verdict": "en-my-home-html cluster: pages 1/1 live (archetype only, 0 siblings), blocks 0 new, gate = archetype unit row, requests 0"
+    },
+    "cluster-en-about-us-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "en-about-us-html"
+      ],
+      "pages": 1,
+      "blocks": 0,
+      "startedAt": "2026-12-17T19:02:27Z",
+      "endedAt": "2026-12-17T19:02:27Z",
+      "verdict": "en-about-us-html cluster: pages 1/1 live (archetype only, 0 siblings), blocks 0 new, gate = archetype unit row, requests 0"
+    },
+    "cluster-en-work-with-us-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "en-work-with-us-html"
+      ],
+      "pages": 1,
+      "blocks": 0,
+      "startedAt": "2026-12-17T19:02:27Z",
+      "endedAt": "2026-12-17T19:02:27Z",
+      "verdict": "en-work-with-us-html cluster: pages 1/1 live (archetype only, 0 siblings), blocks 0 new, gate = archetype unit row, requests 0"
+    },
+    "cluster-en-construction-and-renovation-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "en-construction-and-renovation-html"
+      ],
+      "pages": 1,
+      "blocks": 0,
+      "startedAt": "2026-12-17T19:02:27Z",
+      "endedAt": "2026-12-17T19:02:27Z",
+      "verdict": "en-construction-and-renovation-html cluster: pages 1/1 live (archetype only, 0 siblings), blocks 0 new, gate = archetype unit row, requests 0"
+    },
+    "cluster-en-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "en-html"
+      ],
+      "pages": 1,
+      "blocks": 0,
+      "startedAt": "2026-12-17T19:19:07Z",
+      "endedAt": "2026-12-17T19:19:07Z",
+      "verdict": "en-html cluster: pages 1/1 live (archetype only, 0 siblings), blocks 0 new, gate = archetype unit row, requests 0"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "all"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-17T19:23:11Z",
+      "verdict": "C-final: foundation queue applied once (section styles adopted; header/video lines no change), refrozen 24 files; re-gate en-html 0.30/0.19, en-about-us-html 0.22/0.55 on preview; live tables 7/7 delivered at 1440 and 360, wide 2560 7/7; update-coverage --gate 7/7 matched; foundation-freeze check unchanged (24 files)",
+      "endedAt": "2026-12-17T21:16:26Z"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "all"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-17T19:23:11Z",
+      "verdict": "live host (aem.live): 6 PASS + 1 documented override (construction) → 7/7 delivered; en-html 0.30% Δh 0, en-about-us-html 0.22% Δh 0 after live styles.css refreshed 21:07Z",
+      "endedAt": "2026-12-17T21:10:44Z"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "all"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-17T19:42:51Z",
+      "verdict": "live host (aem.live): 7/7 delivered, pixel 0.10–0.61% aligned, Δh ≤1; content override = known mobile-bar header links (MISSING 2) on every page; accept-residual recorded per page",
+      "endedAt": "2026-12-17T21:10:44Z"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "all"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-17T21:11:00Z",
+      "endedAt": "2026-12-17T21:16:26Z",
+      "verdict": "wide 2560px: 0 of 7 over threshold, Δh 0 (7 PASS, pixel 0.08–0.3%)"
+    }
+  }
+}

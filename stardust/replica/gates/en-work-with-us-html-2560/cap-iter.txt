@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink
+  modules  2 sections: capped 1200 ×1 · full-bleed ×1
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root body.body-ready
+build  http://localhost:8791/en-work-with-us-html-proposed.html
+  modules  3 sections: capped 1200 ×2 · full-bleed ×1
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root body.page-work-with-us
+rows
+  ✓ content cap: live 1200px = build 1200px (±20, shared module cap)
+  ⚠ sections: live 2 vs build 3 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/2: full-bleed on both
+  ✓ module 2/2: 1200px = 1200px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/en-work-with-us-html-2560/cap-iter.json)

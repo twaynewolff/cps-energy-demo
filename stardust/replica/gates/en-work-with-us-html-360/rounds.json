@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-17T17:50:20.601Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "capfix",
+          "at": "2026-12-17T18:01:23.625Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-17T18-53-12-991Z",
+          "at": "2026-12-17T18:53:53.854Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-17T19-41-09-870Z",
+          "at": "2026-12-17T19:42:32.853Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T21-09-13-389Z",
+          "at": "2026-12-17T21:10:26.914Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel/height pass on published origin; MISSING 2 = mobile-bar header links served inside <header> on EDS (chrome) vs outside the landmark live — documented content override",
+          "at": "2026-12-17T21:10:35.530Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

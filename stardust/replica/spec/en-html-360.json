@@ -1,0 +1,346 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-17T17:03:28.543Z",
+  "url": "https://www.cpsenergy.com/en.html",
+  "width": 360,
+  "main": ".content-wrap",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.cpsenergy.com/en.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 6857,
+  "scrollWidth": 360,
+  "root": ".content-wrap",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Helvetica, Arial, sans-serif",
+    "n": 37
+   },
+   {
+    "stack": "Roboto",
+    "n": 33
+   }
+  ],
+  "loadedFaces": [
+   "Roboto 400 normal",
+   "Roboto 500 normal",
+   "Roboto 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 600 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 21,
+    "roles": {
+     "link": 19,
+     "p": 2
+    },
+    "sample": "Sign Up For MMA"
+   },
+   {
+    "key": "18/22.5 700 Helvetica",
+    "fontSize": 18,
+    "lineHeight": 22.5,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "p": 8,
+     "h4": 1
+    },
+    "sample": "Outage Center"
+   },
+   {
+    "key": "16/22.86 700 Helvetica",
+    "fontSize": 16,
+    "lineHeight": 22.86,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Explore assistance programs"
+   },
+   {
+    "key": "14/17.5 700 Helvetica",
+    "fontSize": 14,
+    "lineHeight": 17.5,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "h5": 7
+    },
+    "sample": "Payment and assistance programs"
+   },
+   {
+    "key": "14/24 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "span": 4,
+     "link": 3
+    },
+    "sample": "©"
+   },
+   {
+    "key": "13/18.57 400 Helvetica",
+    "fontSize": 13,
+    "lineHeight": 18.57,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "p": 7
+    },
+    "sample": "There are various payment options available for your CPS Energy bill, and we of…"
+   },
+   {
+    "key": "14/20 600 Roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "600",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Manage My Account"
+   },
+   {
+    "key": "18/22.5 500 Helvetica",
+    "fontSize": 18,
+    "lineHeight": 22.5,
+    "fontWeight": "500",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "How can we help with your bill?"
+   },
+   {
+    "key": "14/20 400 Helvetica",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "field": 2
+    },
+    "sample": "Username"
+   },
+   {
+    "key": "12/17.14 400 Helvetica",
+    "fontSize": 12,
+    "lineHeight": 17.14,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Enroll My Account"
+   },
+   {
+    "key": "24/30 500 Helvetica",
+    "fontSize": 24,
+    "lineHeight": 30,
+    "fontWeight": "500",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Manage My Account"
+   },
+   {
+    "key": "18.67/26.67 700 Helvetica",
+    "fontSize": 18.67,
+    "lineHeight": 26.67,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Log In"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 44, 115)",
+    "n": 28
+   },
+   {
+    "color": "rgb(23, 52, 100)",
+    "n": 15
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 15
+   },
+   {
+    "color": "rgb(41, 40, 38)",
+    "n": 7
+   },
+   {
+    "color": "rgb(84, 83, 81)",
+    "n": 5
+   },
+   {
+    "color": "rgb(85, 85, 85)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 30,
+   "right": 32,
+   "content": 298,
+   "leftCommon": {
+    "x": 70,
+    "n": 21
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":80,"h":6777,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.row.cps-main-menu-row","firstText":""},
+  {"i":1,"region":"main","y":80,"h":2,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.row","firstText":""},
+  {"i":2,"region":"main","y":82,"h":419,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div#maincontent.row","firstText":"Manage My Account"},
+  {"i":3,"region":"main","y":501,"h":4931,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.row","firstText":"How can we help with your bill?"},
+  {"i":4,"region":"main","y":5431,"h":1426,"background":"rgb(255, 255, 255)","paddingTop":64,"paddingBottom":48,"selectorHint":"div.footer-wrapper","firstText":"Manage My Account"}
+ ],
+ "nodes": [
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"STEP Survey","x":45,"y":82,"w":270,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1024,408],"src":"https://www.cpsenergy.com/en/_jcr_content/content_top_left/image.coreimg.jpeg/1793995751997/hero-stepsurvey-1024x408-en.jpeg","href":"https://cpsenergy.sjc1.qualtrics.com/jfe/form/SV_ePyt0RcSrdOxyRg?Source=Website"},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Manage My Account","x":61,"y":264,"w":238,"h":30,"fontFamily":"Helvetica","fontSize":24,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Username","x":106,"y":309,"w":168,"h":34,"fontFamily":"Helvetica","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 85, 85)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Password","x":106,"y":361,"w":168,"h":34,"fontFamily":"Helvetica","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 85, 85)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Log In","x":106,"y":406,"w":168,"h":39,"fontFamily":"Helvetica","fontSize":18.67,"lineHeight":26.67,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"span","role":"button","text":"","x":206,"y":414,"w":24,"h":24,"bg":true,"fit":"auto, auto","src":"https://www.cpsenergy.com/content/dam/global/icons/icon-go-white.svg"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Enroll My Account","x":61,"y":456,"w":96,"h":14,"fontFamily":"Helvetica","fontSize":12,"lineHeight":17.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://secure.cpsenergy.com/mma/existingCust.jsp"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Forgot Password?","x":180,"y":456,"w":97,"h":14,"fontFamily":"Helvetica","fontSize":12,"lineHeight":17.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://secure.cpsenergy.com/mma/resetPassword.jsp"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"How can we help with your bill?","x":45,"y":518,"w":270,"h":65,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Pay Options & Assistance","x":46,"y":584,"w":268,"h":148,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[414,228],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/financial_program/assistance-image.png"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Payment and assistance programs","x":70,"y":755,"w":220,"h":35,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"There are various payment options available for your CPS Energy bill, and we of…","x":70,"y":800,"w":220,"h":93,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore assistance programs","x":70,"y":903,"w":220,"h":60,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"https://www.cpsenergy.com/en/my-home/customer-assist-programs.html?ptlinks"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"How can you help other residents?","x":45,"y":1046,"w":270,"h":65,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"REAP","x":46,"y":1112,"w":268,"h":148,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[414,228],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/financial_program/CPSE-tile_REAP.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Help other residents by donating to REAP","x":70,"y":1284,"w":220,"h":35,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"REAP helps families in need pay their utility bills throughout the year and edu…","x":70,"y":1329,"w":220,"h":93,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Donate to REAP","x":70,"y":1431,"w":149,"h":37,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cpsenergy.com/en/about-us/community/reap.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"How can you help other residents?","x":45,"y":1534,"w":270,"h":65,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Energy Angels","x":46,"y":1600,"w":268,"h":148,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[414,228],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/financial_program/CPSE-tile_Energy-Angels.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Give to residents in need","x":70,"y":1772,"w":220,"h":18,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"With our Energy Angels Gift of Energy program, you can brighten someone’s day b…","x":70,"y":1799,"w":220,"h":93,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Make a gift payment","x":70,"y":1902,"w":179,"h":37,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cpsenergy.com/content/corporate/en/about-us/community/energy-angels.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Outage Center","x":157,"y":2071,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Outage.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Outage Center","x":61,"y":2121,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Ways to Pay","x":157,"y":2239,"w":40,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,38],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Ways%20to%20Pay.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Ways to Pay","x":61,"y":2287,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Supplier Information","x":157,"y":2407,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Supplier%20Information.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Supplier Information","x":61,"y":2457,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Construction & Renovation","x":157,"y":2575,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Construction%20and%20Renovation.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Construction & Renovation","x":61,"y":2625,"w":232,"h":65,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Careers (Jobs)","x":157,"y":2741,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Careers.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Careers (Jobs)","x":61,"y":2791,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"About Us","x":157,"y":2909,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-About%20Us.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"About Us","x":61,"y":2959,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Board Meetings","x":157,"y":3077,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Board%20Meetings.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Board Meetings","x":61,"y":3127,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Newsroom","x":157,"y":3245,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Icon40x40-Newsroom.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Newsroom","x":61,"y":3295,"w":232,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(23, 52, 100)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Learn More:","x":45,"y":3398,"w":270,"h":43,"fontFamily":"Helvetica","fontSize":18,"lineHeight":22.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Natural Gas Safety","x":46,"y":3459,"w":260,"h":218,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1080,906],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/Call_811_ENG.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Call 811 Before You Dig","x":70,"y":3701,"w":212,"h":18,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Whether you're a homeowner, or a contractor, calling 811 or making a request on…","x":70,"y":3728,"w":212,"h":74,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":4},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Safety when digging starts with you","x":70,"y":3813,"w":212,"h":60,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"https://www.cpsenergy.com/content/corporate/en/about-us/energy-safety-and-preparedness/811-call-before-you-dig.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Natural Gas Safety","x":46,"y":3939,"w":260,"h":223,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[700,600],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/pic-tiles/Pic-Tile-Gas%20Safety.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Natural Gas Safety","x":70,"y":4186,"w":212,"h":18,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Natural gas safety starts with awareness. Learn helpful information about natur…","x":70,"y":4214,"w":212,"h":93,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn about natural gas safety","x":70,"y":4317,"w":212,"h":60,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"/content/corporate/en/about-us/energy-safety-and-preparedness/natural-gas-safety-faq.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Vision 2030 pic tile","x":46,"y":4443,"w":260,"h":223,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[700,600],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/pic-tiles/2026/Vision-2030-Pic-Tile-700x600.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"CPS Energy’s Vision 2030","x":70,"y":4690,"w":212,"h":18,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Vision 2030 connects today’s priorities with our long-term Horizon 2050 commitm…","x":70,"y":4718,"w":212,"h":93,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore our vision","x":70,"y":4820,"w":166,"h":37,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/content/corporate/en/about-us/vision-2030.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Color-Coded Energy Conservation","x":46,"y":4924,"w":260,"h":223,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[700,600],"src":"https://www.cpsenergy.com/content/dam/corporate/en/Images/pic-tiles/Pic-Tile-Green-Day-700x600.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Today is a green day","x":70,"y":5171,"w":212,"h":18,"fontFamily":"Helvetica","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Energy conservation levels help customers use simple tips to conserve energy an…","x":70,"y":5199,"w":212,"h":93,"fontFamily":"Helvetica","fontSize":13,"lineHeight":18.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(23, 52, 100)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Find tips to conserve and save","x":70,"y":5301,"w":212,"h":60,"fontFamily":"Helvetica","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"https://www.cpsenergy.com/en/customer-support/outage-center/conservation-levels.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Manage My Account","x":30,"y":5498,"w":129,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(84, 83, 81)","lines":1,"href":"/content/corporate/en/customer-support/manage-my-account.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Sign Up For MMA","x":30,"y":5534,"w":126,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/external-sites/cps/sign-up-for-manage-my-account.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"My Home Billing Acct","x":30,"y":5574,"w":118,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/customer-support/my-home-billing-acct.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Smart Grid","x":30,"y":5638,"w":78,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/about-us/programs-services/smart-grid.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Outage Center","x":30,"y":5678,"w":104,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/customer-support/outage-center.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"My Home","x":196,"y":5498,"w":60,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(84, 83, 81)","lines":1,"href":"/content/corporate/en/my-home.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Sustainable Tomorrow Energy Plan (STEP)","x":196,"y":5534,"w":126,"h":67,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":3,"href":"/content/corporate/en/my-home/savenow.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Doing Business with Us","x":196,"y":5622,"w":111,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/my-home/services-for-my-home.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"WiFi Thermostat Rewards","x":196,"y":5686,"w":119,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/my-home/savenow/my-thermostat-rewards.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Solar","x":196,"y":5750,"w":38,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/my-home/savenow/solar.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Efficiency Programs","x":196,"y":5790,"w":70,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/my-home/savenow/efficiency-programs.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"My Business","x":30,"y":5870,"w":80,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(84, 83, 81)","lines":1,"href":"/content/corporate/en/my-business.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Construction & Renovation","x":30,"y":5906,"w":107,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/construction-and-renovation.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Sustainable Tomorrow Energy Plan (STEP)","x":30,"y":5970,"w":126,"h":67,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":3,"href":"/content/corporate/en/my-business/savenow.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Request Services for My Business","x":30,"y":6058,"w":125,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/my-business/services-for-my-business.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Commercial Demand Response","x":30,"y":6122,"w":87,"h":67,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":3,"href":"/content/corporate/en/my-business/savenow/comm-dr.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"About CPS Energy","x":196,"y":5870,"w":115,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(84, 83, 81)","lines":1,"href":"/content/corporate/en/about-us.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Our History","x":196,"y":5906,"w":82,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/about-us/who-we-are.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Community","x":196,"y":5946,"w":83,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/about-us/community.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Agency Partner Portal","x":196,"y":5986,"w":112,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"/content/corporate/en/about-us/community/agency-partner-portal.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Work With Us","x":196,"y":6050,"w":97,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/work-with-us.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Newsroom","x":196,"y":6090,"w":77,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":1,"href":"/content/corporate/en/about-us/blog.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Contact Us","x":30,"y":6226,"w":69,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(84, 83, 81)","lines":1,"href":"/content/corporate/en/customer-support/contact-us.html?linkvar=footerlink"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Electric or Gas Emergency? Call 210-353-HELP (4357)","x":30,"y":6260,"w":134,"h":96,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Billing or Service Questions? Residential 210-353-2222 Business 210-353-3333","x":30,"y":6366,"w":134,"h":144,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":6},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Schedule a callback","x":30,"y":6522,"w":79,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 115)","lines":2,"href":"https://www.cpsenergy.com/content/corporate/en/customer-support/contact-us/waittimes.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"CPS Energy Logo","x":30,"y":6637,"w":93,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[94,32],"src":"https://www.cpsenergy.com/content/dam/global/icons/CPS-Logo-light-bg.svg"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"©","x":30,"y":6689,"w":11,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"2026, CPS Energy.","x":44,"y":6689,"w":113,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"All Rights Reserved","x":160,"y":6689,"w":120,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Privacy Policy | Accessibility | Employee Access","x":30,"y":6689,"w":298,"h":40,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":2},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":30,"y":6689,"w":298,"h":40,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":2,"href":"/content/corporate/en/footers/privacy-policies.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Accessibility","x":78,"y":6713,"w":78,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":1,"href":"/content/corporate/en/footers/accessibility-statement.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Employee Access","x":167,"y":6713,"w":110,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 40, 38)","lines":1,"href":"/content/corporate/en/footers/employee-access.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Facebook","x":35,"y":6785,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://www.cpsenergy.com/content/dam/global/icons/Social-icon-fb.svg","href":"http://www.facebook.com/CPSEnergy"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Twitter","x":97,"y":6785,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://www.cpsenergy.com/content/dam/global/icons/Socialicon-X.svg","href":"http://twitter.com/cpsenergy"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"YouTube","x":159,"y":6785,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,18],"src":"https://www.cpsenergy.com/content/dam/global/icons/youtube.svg","href":"http://www.youtube.com/user/CPSEnergyvideo"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Instagram","x":221,"y":6785,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://www.cpsenergy.com/content/dam/global/icons/Insta.svg","href":"https://www.instagram.com/cpsenergy/"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"LinkedIn","x":283,"y":6785,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://www.cpsenergy.com/content/dam/global/icons/linkdin.svg","href":"https://www.linkedin.com/company/cps-energy"}
+ ]
+}

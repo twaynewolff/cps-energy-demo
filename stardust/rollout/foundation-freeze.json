@@ -1,0 +1,39 @@
+{
+  "frozenAt": "2026-12-17T21:39:28.119Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "icons/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "83492ce871cec09ab7adfd4eac7505ec76d3df59bbb47ed210f4a220d94ac517",
+    "blocks/footer/footer.js": "fa9ce4189b378243fdedc0b0418f53906cacf7020244e8ff93d4e2bb40cac15b",
+    "blocks/header/header.css": "de4e1185775a3df51f70815b3d8042d1d5396bf2bd6d9eb194744a1f60d01b80",
+    "blocks/header/header.js": "ccc1283858d7aaa8f153856d336d82d8a113377724f11fdd7a1facca04a00c09",
+    "fonts/roboto-latin-italic.woff2": "14f23757c6b41b4b6c0b967ca3fa74ff47a868728158373461c4e6e4b6368f19",
+    "fonts/roboto-latin-normal.woff2": "1404ca348bd75ef836f4dd8b6f2cc719458642d1237c368296b2fc652dca47dc",
+    "head.html": "0baaff0f55e47242b3a393346340033a9ee4d9f407c3c15444808afb7ea4a65b",
+    "icons/expand-less.svg": "9c5962e7a1fe08bf496a48405a863098cdbef02e15bce20c2f677b26e23678ce",
+    "icons/expand-more.svg": "e124c557735dadd247363b9570eca590b7c8ac1d8f872f126b5dcad47f63045b",
+    "icons/hamburger.svg": "2ae5892335da31ce5ff2030687d604724038b9207335a1e0c4ee542a61863d6d",
+    "icons/icon-go-white.svg": "d7591c19a44ea54feaf2d6a791df5b6b7937a1baa017d7e63c67b9a58b2adc00",
+    "icons/mobile-nav.svg": "7593b3a6bd66a8bffb73131882bb0f650b42240ae734cf2ca3d29fca2fe4c350",
+    "icons/search-lg.svg": "bc13acd9ba792b48d2f8a55be38901c77f8b49e42c0a7fedfbeabfd13cd9b940",
+    "icons/search-md.svg": "294e8495e84ddb5aca5604f1b97e149e14e60de77aae40d5946623153e348b92",
+    "icons/search.svg": "27333e706fc46dce76b7edc64d0bb76f088f26bb84bf6328ba64c4ff19729510",
+    "icons/x-close.svg": "b54f8340cbcb60afae303ab59ad2310a74271d1832599a51d7492163e57c86a9",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "ac21f825288cfc82c52a6acd9c57bbb76a2017ee1b06319d493244f32751249a",
+    "scripts/consented.js": "8a0ec7239cfab36c9bbfd8e7cde178c6c9061f68da8539879411ee9fa09b18ab",
+    "scripts/scripts.js": "4f8cec7cde8ec98bc036e183af76642efadbdb6cfb8c302b89fc93230974321a",
+    "styles/fonts.css": "14177eb4f80471ce67f24947f189f879fe5cced77cf5f586ef66da8347e41fd9",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "21b2a10853b0df77a48b5ba4d174c4350d072f428cc35082b827c31357b13f73",
+    "styles/tokens.css": "b9ef68a32cf6f200d70c078c70d20269f7156c349e8a9da4f7cb5fed9c46e6aa"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+  "width": 360,
+  "at": "2026-12-17T17:37:30.691Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-17T17:37:30.691Z",
+    "height": 4104
+  }
+}

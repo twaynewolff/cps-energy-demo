@@ -1,0 +1,32 @@
+/* title-bar — live .heading-banner.title-h1 + .heading-rule.bg-dodger-blue + adaptiveimage */
+.title-bar .title-bar-heading {
+  padding: 30px;
+  background-color: var(--colors-brand-blue-500);
+  color: #fff;
+}
+
+.title-bar .title-bar-heading :is(h1, h2, h3, p) {
+  margin: 0;
+  color: inherit;
+  font-weight: 500;
+}
+
+.title-bar .title-bar-heading :is(h1, h2) {
+  font-size: 36px;
+  line-height: 45px;
+}
+
+.title-bar .title-bar-rule {
+  height: 18px;
+  background-color: #025e9d;
+}
+
+.title-bar .title-bar-media {
+  margin-bottom: 20px;
+}
+
+.title-bar .title-bar-media img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}

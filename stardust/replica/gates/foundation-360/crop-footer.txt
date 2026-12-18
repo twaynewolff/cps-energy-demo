@@ -1,0 +1,2 @@
+crop y2282/y201+1426: 930 px = 0.18% diff → match 99.82% — PASS
+  texture: 39.9% thick → mixed

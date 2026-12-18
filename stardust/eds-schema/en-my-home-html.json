@@ -1,0 +1,287 @@
+{
+ "source": "file:///workspace/b58953e7/stardust/.work/rollout/en-my-home-html/roundtrip-proto.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Helpful Outage Links"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Outage Center",
+     "href": "../content/corporate/en/customer-support/outage-center.html"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Sign Up for CPS Energy Alerts",
+     "href": "../content/corporate/en/customer-support/outage-center/energy-alerts.html"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Outage Tips",
+     "href": "../content/corporate/en/customer-support/outage-center/outage-tips.html"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Helpful Brochures"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Outage Map - How to Use the Map Brochure",
+     "href": "../content/dam/corporate/en/Documents/OutageMapNew_flyer-web.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Community Assist Summary Flyer (English/Spanish)",
+     "href": "../content/dam/corporate/en/Documents/COVID-19/English-Spanish-CommunityAssistSummryFlyer.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Energy Safety Brochure (English)",
+     "href": "../content/dam/corporate/en/Documents/CE-Protect-What-Matters-Brochada11525.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Energy Safety Brochure (Spanish)",
+     "href": "../content/dam/corporate/en/Documents/NoCrpsSPNGasSafetyPWM_Broch3%208%2019.pdf"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Helpful Videos"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "How to Use the Outage Map",
+     "href": "../content/corporate/en/external-sites/youtube-howtouseoutagepmap.html"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Power Restoration",
+     "href": "../content/corporate/en/external-sites/youtube-power-restoration.html"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "How to Check Your Breakers",
+     "href": "../content/corporate/en/external-sites/youtube-check-your-breaker.html"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Residential Rough-In Inspection",
+     "href": "../content/corporate/en/external-sites/residential-rough-in-inspection.html"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Residential Gas Meter and House Pipe Demonstration",
+     "href": "../content/corporate/en/external-sites/residential-gas-meter-and-house-pipe-demonstration.html"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Residential Meter Set Inspection",
+     "href": "../content/corporate/en/external-sites/residential-meter-set-inspection.html"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Safety Information"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "Overall Safety",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness.html"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Natural Gas Safety",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness/natural-gas-safety-faq.html"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Carbon Monoxide Poisoning",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness/carbon-monoxide-poisoning.html"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Generator Safety",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness/generator-safety.html"
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Gas Pilot Lighting",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness/gas-pilot-lighting.html"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "Tree Trimming Safety",
+     "href": "../content/corporate/en/about-us/energy-safety-and-preparedness/look-up-and-live.html"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Assistance & Your Bill"
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Ways to Pay My Bill",
+     "href": "../content/corporate/en/customer-support/ways-to-pay-my-bill.html"
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "Payment and Assistance Programs",
+     "href": "../content/corporate/en/my-home/customer-assist-programs.html"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "Understanding Your Bill",
+     "href": "../content/corporate/en/about-us/who-we-are/financial-information/fuel-charges.html"
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "Manage My Account (MMA)",
+     "href": "../content/corporate/en/customer-support/manage-my-account.html"
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "Energy Cost Calculator",
+     "href": "../content/corporate/en/my-home/savings-programs/energy-cost-calculator.html"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Find CPS Energy"
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "Service Center Locations",
+     "href": "../content/corporate/en/customer-support/ways-to-pay-my-bill/customer-srv-centers.html"
+    },
+    {
+     "role": "cta",
+     "order": 31,
+     "text": "Appointments & Wait Times",
+     "href": "../content/corporate/en/customer-support/contact-us/waittimes.html"
+    },
+    {
+     "role": "cta",
+     "order": 32,
+     "text": "Contact Us",
+     "href": "../content/corporate/en/customer-support/contact-us.html"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Other Helpful Links"
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "Request Services for My Home",
+     "href": "../content/corporate/en/customer-support/my-home.html"
+    },
+    {
+     "role": "cta",
+     "order": 35,
+     "text": "My Energy Portal",
+     "href": "../content/corporate/en/customer-support/my-energy-portal.html"
+    },
+    {
+     "role": "cta",
+     "order": 36,
+     "text": "Reconnection of Service (Self-Serve)",
+     "href": "../content/corporate/en/customer-support/ways-to-pay-my-bill/reconnect-service.html"
+    },
+    {
+     "role": "cta",
+     "order": 37,
+     "text": "Moving",
+     "href": "../content/corporate/en/my-home/moving.html"
+    },
+    {
+     "role": "cta",
+     "order": 38,
+     "text": "WiFi Thermostat Rewards",
+     "href": "../content/corporate/en/my-home/savenow/my-thermostat-rewards.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 14,
+   "repeats": [
+    {
+     "unitSelector": "DIV.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 13,
+      "imgs": 0,
+      "textRuns": 16
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.child-nav",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 3,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.child-nav",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 6,
+      "imgs": 0,
+      "textRuns": 7
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.child-nav",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 3,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

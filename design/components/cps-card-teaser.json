@@ -1,0 +1,86 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cps-card-teaser",
+  "title": "CPS card teaser",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "quarters",
+      "class": "quarters"
+    },
+    {
+      "name": "thirds",
+      "class": "thirds"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".cps-card-teaser .cps-card-teaser-item",
+      "repeats": true
+    },
+    {
+      "part": "banner",
+      "selector": ".cps-card-teaser .cps-card-teaser-banner",
+      "repeats": true,
+      "description": "optional navy heading bar above the card"
+    },
+    {
+      "part": "card",
+      "selector": ".cps-card-teaser .cps-card-teaser-card",
+      "repeats": true
+    },
+    {
+      "part": "image",
+      "selector": ".cps-card-teaser .cps-card-teaser-img",
+      "repeats": true
+    },
+    {
+      "part": "title",
+      "selector": ".cps-card-teaser .cps-card-teaser-title",
+      "repeats": true,
+      "description": "heading after the picture"
+    },
+    {
+      "part": "pretitle",
+      "selector": ".cps-card-teaser .cps-card-teaser-pretitle",
+      "repeats": true,
+      "description": "bold-only paragraph"
+    },
+    {
+      "part": "text",
+      "selector": ".cps-card-teaser .cps-card-teaser-text",
+      "repeats": true
+    },
+    {
+      "part": "buttons",
+      "selector": ".cps-card-teaser .cps-card-teaser-buttons",
+      "repeats": true,
+      "description": "CTA pinned to the card bottom"
+    }
+  ],
+  "properties": [
+    {
+      "name": "banner",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

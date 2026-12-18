@@ -1,0 +1,461 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-17T16:57:18.446Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/en-about-us-html.json",
+      "stardust/current/pages/en-construction-and-renovation-html.json",
+      "stardust/current/pages/en-customer-support-html.json",
+      "stardust/current/pages/en-html.json",
+      "stardust/current/pages/en-my-business-html.json",
+      "stardust/current/pages/en-my-home-html.json",
+      "stardust/current/pages/en-work-with-us-html.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "1.0.0",
+    "notes": [
+      "palette capped at 8; dropped: #015d41 (green link underline), #1f408e (button border), #d3d3d3 (card border), #0077c4 (link blue, construction cards), #455d83 (nav contact button), #025e9d (dodger-blue banner), #647797, #b7c0cf, #393939",
+      "Mallory fonts declared in @font-face return 404 on the origin — not rendered; Roboto (Google Fonts) and the Helvetica system stack render"
+    ]
+  },
+  "site": {
+    "name": "CPS Energy",
+    "tagline": "Welcome to CPS Energy",
+    "originUrl": "https://www.cpsenergy.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.cpsenergy.com",
+      "role": "primary",
+      "pages": 7
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "#cq-gen43 > img",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 93,
+    "intrinsicHeight": 32,
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "favicon": null,
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 696,
+      "sourceSelectors": [
+        "header > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "header > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "div:nth-of-type(1) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > form > input:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en.html"
+      ],
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#002c73",
+      "occurrences": 2966,
+      "sourceSelectors": [
+        "#my-home",
+        "#my-home",
+        "#my-home"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/customer-support.html",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#173464",
+      "occurrences": 295,
+      "sourceSelectors": [
+        "#navigationMenu > li:nth-of-type(7) > button",
+        "header > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+        "#navigationMenu > li:nth-of-type(7) > button"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html",
+        "https://www.cpsenergy.com/en.html"
+      ],
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "secondary",
+      "value": "#e57310",
+      "occurrences": 148,
+      "sourceSelectors": [
+        "div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > span",
+        "div > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(4) > div > ul > li:nth-of-type(1) > span",
+        "#mmalgbtn"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/customer-support.html"
+      ],
+      "usedAs": [
+        "border",
+        "background"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#e8ebf0",
+      "occurrences": 28,
+      "sourceSelectors": [
+        "#maincontent > div > div:nth-of-type(19) > div:nth-of-type(1) > div:nth-of-type(1) > div > div",
+        "body",
+        "body"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink"
+      ],
+      "usedAs": [
+        "border",
+        "background"
+      ]
+    },
+    {
+      "role": "accent-1",
+      "value": "#545351",
+      "occurrences": 155,
+      "sourceSelectors": [
+        "div:nth-of-type(1) > div > div > div > a > div > div:nth-of-type(2) > p",
+        "div:nth-of-type(3) > div:nth-of-type(7) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "div:nth-of-type(3) > div:nth-of-type(5) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html",
+        "https://www.cpsenergy.com/en/customer-support.html",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "accent-2",
+      "value": "#0d1d37",
+      "occurrences": 137,
+      "sourceSelectors": [
+        "#navigationMenu > li:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1 > b",
+        "#navigationMenu > li:nth-of-type(1) > div > div:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en.html"
+      ],
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "accent-3",
+      "value": "#292826",
+      "occurrences": 120,
+      "sourceSelectors": [
+        "#maincontent > div > div:nth-of-type(7) > div > div > p",
+        "div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(7) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+        "div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html",
+        "https://www.cpsenergy.com/en/customer-support.html",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Helvetica",
+      "stack": "Helvetica, Arial, sans-serif",
+      "weights": [
+        500,
+        700
+      ],
+      "sizes": [
+        "48px",
+        "30px",
+        "24px",
+        "20px",
+        "14px"
+      ],
+      "lineHeights": [
+        1.2
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5"
+      ]
+    },
+    "bodyFamily": {
+      "name": "Roboto",
+      "stack": "Roboto, sans-serif",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizes": [
+        "16px",
+        "14px"
+      ],
+      "lineHeights": [
+        1.5
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "p",
+        "li",
+        "a"
+      ]
+    },
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.6,
+        1.25,
+        1.2,
+        1.43
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+        "family": "Roboto",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF",
+        "localPath": "stardust/current/assets/fonts/roboto-latin-normal.woff2",
+        "sourceCssRule": "Google Fonts css2 Roboto latin normal",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnka.woff2",
+        "family": "Roboto",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF",
+        "localPath": "stardust/current/assets/fonts/roboto-latin-italic.woff2",
+        "sourceCssRule": "Google Fonts css2 Roboto latin italic",
+        "licensingFlag": "open"
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": "48px",
+        "fontWeight": 500
+      },
+      "h2": {
+        "fontSize": "30px",
+        "fontWeight": 500
+      },
+      "h3": {
+        "fontSize": "24px",
+        "fontWeight": 500
+      },
+      "h4": {
+        "fontSize": "20px",
+        "fontWeight": 700
+      },
+      "h5": {
+        "fontSize": "14px",
+        "fontWeight": 700
+      }
+    }
+  },
+  "spacing": {
+    "baseUnit": 5,
+    "scale": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      40
+    ],
+    "sectionPadding": "30px",
+    "containerMaxWidth": "1200px",
+    "gridGap": "30px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "8px",
+      "secondary": "12px",
+      "pill": "9999px",
+      "primarySources": [
+        "en-html",
+        "en-about-us-html"
+      ],
+      "occurrences": {
+        "8px": 119,
+        "4px": 86,
+        "12px": 56,
+        "10px": 52,
+        "9999px": 50,
+        "1.5px 1.5px 0px 0px": 40
+      }
+    },
+    "shadows": [
+      {
+        "value": "rgba(16, 24, 40, 0.05) 0px 1px 2px 0px",
+        "uses": "controls"
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.075) 0px 1px 1px 0px inset",
+        "uses": "cards"
+      }
+    ],
+    "gradients": [],
+    "patterns": [
+      {
+        "name": "card-grid",
+        "evidence": "3-up cps-card teasers on home, customer-support, about-us"
+      },
+      {
+        "name": "icon-tile-grid",
+        "evidence": "gray stepbox icon tiles on home; icon cards on construction-and-renovation"
+      },
+      {
+        "name": "title-bar",
+        "evidence": "dark-blue heading-banner bars on my-business"
+      },
+      {
+        "name": "link-list-box",
+        "evidence": "orange-headed listdynamic link lists on my-home, my-business, customer-support"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "5-column footer link groups on every page"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "6-item mega menu on every page"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#173464",
+        "color": "#ffffff",
+        "borderRadius": "8px",
+        "padding": "10px 16px",
+        "fontWeight": 700,
+        "shadow": null,
+        "hoverDelta": "to #647797"
+      },
+      "secondary": {
+        "background": "#e57310",
+        "color": "#ffffff",
+        "borderRadius": "8px",
+        "padding": "10px 16px",
+        "fontWeight": 700
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "12px",
+      "padding": "20px",
+      "shadow": "rgba(0, 0, 0, 0.075) 0px 1px 1px 0px inset",
+      "border": "1px solid #d3d3d3"
+    },
+    "inputs": {
+      "borderRadius": "8px",
+      "padding": "10px 14px",
+      "border": "1px solid #647797",
+      "focusRing": null
+    }
+  },
+  "systemComponents": [
+    {
+      "id": "site-header",
+      "role": "header",
+      "pages": "all",
+      "evidence": "logo, search, Español, Contact Us, Manage My Account on every page"
+    },
+    {
+      "id": "site-nav",
+      "role": "nav",
+      "pages": "all",
+      "evidence": "#navigationMenu mega menu, 6 items"
+    },
+    {
+      "id": "site-footer",
+      "role": "footer",
+      "pages": "all",
+      "evidence": "Manage My Account / My Home / My Business / About CPS Energy / Contact Us columns + social row"
+    }
+  ],
+  "iconFont": {
+    "family": "FontAwesome",
+    "filePath": null,
+    "glyphs": {},
+    "note": "declared; file 404 on origin"
+  },
+  "voice": {
+    "heroHeadline": "Help Shape the Future of STEP",
+    "firstParagraph": null,
+    "ctaSamples": [
+      "Take the survey today",
+      "Explore assistance programs",
+      "Donate to REAP"
+    ],
+    "heroImage": null,
+    "heroMedium": null
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "brand"
+}

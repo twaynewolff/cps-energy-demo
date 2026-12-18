@@ -1,0 +1,37 @@
+{
+ "source": "file:///workspace/b58953e7/stardust/.work/rollout/en-work-with-us-html/roundtrip-proto.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Let's Work Together"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Generating and delivering power is a 24/7 operation. It takes unique people and parts to make it happen. Check out a variety of job opportunities we currently have available. If your company is interested in doing business with CPS Energy, view our current bid opportunities to discover the materials and services our business demands."
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.wwu-col",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

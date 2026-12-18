@@ -1,0 +1,11 @@
+{
+  "/en/about-us": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-17T18:51:23.276Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

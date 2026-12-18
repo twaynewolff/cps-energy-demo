@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-title-bar",
+  "title": "Candidate title bar",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    }
+  ]
+}

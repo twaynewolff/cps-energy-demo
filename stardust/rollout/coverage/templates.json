@@ -1,0 +1,124 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-17T18:07:52.458Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T21:29:28.795Z",
+  "templates": [
+    {
+      "id": "en-about-us-html",
+      "representativeSlug": "en-about-us-html",
+      "pages": [
+        "en-about-us-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "cps-card-teaser",
+        "icon-tile",
+        "row-tile",
+        "two-column",
+        "video-embed"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-construction-and-renovation-html",
+      "representativeSlug": "en-construction-and-renovation-html",
+      "pages": [
+        "en-construction-and-renovation-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "icon-card"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-html",
+      "representativeSlug": "en-html",
+      "pages": [
+        "en-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "cps-card-teaser",
+        "home-hero",
+        "icon-tile"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-my-business-html",
+      "representativeSlug": "en-my-business-html",
+      "pages": [
+        "en-customer-support-html",
+        "en-my-business-html"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "image-tile",
+        "title-bar"
+      ],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-my-home-html",
+      "representativeSlug": "en-my-home-html",
+      "pages": [
+        "en-my-home-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "link-list"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-work-with-us-html",
+      "representativeSlug": "en-work-with-us-html",
+      "pages": [
+        "en-work-with-us-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "promo-columns"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

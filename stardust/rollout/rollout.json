@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-17T18:07:52.458Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.cpsenergy.com",
+    "da": {
+      "org": "aemcoder",
+      "site": "b58953e7",
+      "ref": "main"
+    },
+    "liveHost": "main--b58953e7--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 7,
+    "discovered": 7,
+    "capped": false,
+    "pageCap": 7
+  },
+  "lastRun": {
+    "at": "2026-12-17T21:29:28.795Z",
+    "pages": {
+      "total": 7,
+      "verified": 7,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 11,
+      "converted": 11,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

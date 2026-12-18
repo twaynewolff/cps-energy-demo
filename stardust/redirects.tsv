@@ -1,0 +1,10 @@
+# stardust/redirects.tsv — source path → delivered path (rollout B, path-safety: .html dropped)
+# seeded 2026-12-17 from stardust/state.json pages[] (7 in scope); wired into /redirects at D-site
+/en.html	/en
+/en/my-home.html	/en/my-home
+/en/my-business.html	/en/my-business
+/en/about-us.html	/en/about-us
+/en/work-with-us.html	/en/work-with-us
+/en/customer-support.html	/en/customer-support
+/en/construction-and-renovation.html	/en/construction-and-renovation
+/content/corporate/en/construction-and-renovation.html	/en/construction-and-renovation

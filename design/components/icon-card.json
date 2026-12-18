@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "icon-card",
+  "title": "Icon card",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "lead",
+      "selector": ".icon-card .icon-card-lead",
+      "description": "optional banner row: picture + visually hidden page heading (row holding an h1)"
+    },
+    {
+      "part": "grid",
+      "selector": ".icon-card .icon-card-grid",
+      "description": "tiles in rows of three, a 17px spacer between rows"
+    },
+    {
+      "part": "row",
+      "selector": ".icon-card .icon-card-row",
+      "repeats": true
+    },
+    {
+      "part": "tile",
+      "selector": ".icon-card .icon-card-tile",
+      "repeats": true,
+      "description": "fixed 230px gray tile; whole tile clickable via the overlay link"
+    },
+    {
+      "part": "icon",
+      "selector": ".icon-card .icon-card-icon"
+    },
+    {
+      "part": "title",
+      "selector": ".icon-card .icon-card-heading"
+    },
+    {
+      "part": "body",
+      "selector": ".icon-card .icon-card-body"
+    },
+    {
+      "part": "link",
+      "selector": ".icon-card .icon-card-footer"
+    }
+  ],
+  "properties": [
+    {
+      "name": "banner",
+      "type": "image"
+    },
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "of": [
+        {
+          "name": "icon",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

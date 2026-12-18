@@ -1,0 +1,221 @@
+/* image-tile — live cq-colctrl-lt1 columns of heroimage tiles + listdynamic .childNav */
+.image-tile .image-tile-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.image-tile .image-tile-col {
+  width: 100%;
+}
+
+/* live horiz_5 spacer above each tile title bar */
+.image-tile .image-tile-tile {
+  padding-top: 17.1406px;
+}
+
+.image-tile .image-tile-title {
+  padding: 15px 30px;
+  background-color: var(--colors-brand-blue-500);
+  color: #fff;
+}
+
+.image-tile .image-tile-title :is(h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 30px;
+}
+
+.image-tile .image-tile-card {
+  position: relative;
+}
+
+.image-tile .image-tile-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.image-tile .image-tile-link {
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+}
+
+.image-tile .image-tile-link p {
+  margin: 0;
+}
+
+.image-tile .image-tile-link a:any-link {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 3.75px;
+  background-color: #025e9d;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.image-tile .image-tile-link a:any-link:hover,
+.image-tile .image-tile-link a:any-link:focus {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+/* link list (live listdynamic .childNav): orange title bar, right-pointing carets */
+.image-tile .image-tile-list {
+  margin-bottom: 30px;
+}
+
+.image-tile .image-tile-list-title :is(p, h2, h3, h4) {
+  margin: 20px 0 10px;
+  padding: 5px 10px;
+  background-color: var(--colors-orange-500);
+  color: #fff;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.image-tile .image-tile-list-links :is(ul, ol) {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.image-tile .image-tile-list-links li {
+  margin: 0 0 6px 22px;
+  font-size: 14px;
+  line-height: 18px;
+  overflow-wrap: anywhere;
+}
+
+.image-tile .image-tile-list-links li::before {
+  content: "";
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin: 0 calc(10px + 0.278em) 0 -22px;
+  border-top: 4px solid var(--colors-orange-500);
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  vertical-align: middle;
+  transform: rotate(-90deg);
+}
+
+@media (width >= 768px) {
+  .image-tile .image-tile-grid {
+    flex-wrap: nowrap;
+  }
+
+  .image-tile .image-tile-col {
+    width: 33%;
+    max-width: 226px;
+  }
+}
+
+@media (width >= 992px) {
+  .image-tile .image-tile-grid {
+    gap: 32px;
+  }
+
+  .image-tile .image-tile-col {
+    max-width: 290px;
+  }
+}
+
+@media (width >= 1200px) {
+  .image-tile .image-tile-col {
+    max-width: 360px;
+  }
+}
+
+/* cards variant (live .cps-card.img-on-top teasers + .childNav, en-customer-support-html):
+   one block per live cq-colctrl row; `teasers` = the live .flex-teasers row (equal heights,
+   one spacer above the row, 20px below). The archetype (no variant) is untouched. */
+.image-tile.cards .image-tile-tile {
+  display: flex;
+  flex-direction: column;
+  margin: 17.1406px 0 15px;
+  padding-top: 0;
+  border: 1px solid #d3d3d3;
+  border-radius: 2.5px;
+  background-color: #fff;
+}
+
+.image-tile.cards .image-tile-card {
+  order: -1;
+}
+
+.image-tile.cards .image-tile-card p {
+  margin: 0;
+}
+
+.image-tile.cards .image-tile-card a:any-link {
+  display: block;
+}
+
+.image-tile.cards .image-tile-card img {
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.image-tile.cards .image-tile-title {
+  padding: 24px 24px 10px;
+  background-color: transparent;
+  color: var(--colors-brand-blue-500);
+}
+
+.image-tile.cards .image-tile-title p {
+  margin: 0 0 15px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22.8571px;
+}
+
+.image-tile.cards .image-tile-list-title h1 {
+  margin: 20px 0 10px;
+  padding: 5px 10px;
+  background-color: var(--colors-orange-500);
+  color: #fff;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.image-tile.cards.teasers {
+  margin-bottom: 20px;
+  padding-top: 17.1406px;
+}
+
+.image-tile.cards.teasers .image-tile-tile {
+  margin: 0 0 25px;
+}
+
+@media (width >= 768px) {
+  .image-tile.cards.teasers .image-tile-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .image-tile.cards.teasers .image-tile-tile {
+    flex: 1 0 auto;
+    margin: 0;
+  }
+
+  .image-tile.cards.teasers .image-tile-title {
+    padding-bottom: 25px;
+  }
+}

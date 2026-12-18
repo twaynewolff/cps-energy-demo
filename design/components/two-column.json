@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "two-column",
+  "title": "Two column",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "wide-right",
+      "class": "wide-right"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ".two-column .two-column-row",
+      "repeats": true,
+      "description": "one authored row: two cells side by side"
+    },
+    {
+      "part": "column",
+      "selector": ".two-column .two-column-col",
+      "repeats": true,
+      "description": "authored cell, content untouched (image, title, text, primary button)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "first",
+      "type": "richtext"
+    },
+    {
+      "name": "second",
+      "type": "richtext"
+    }
+  ]
+}

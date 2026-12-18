@@ -1,0 +1,131 @@
+{
+  "a": "stardust/replica/gates/all-360/en-customer-support-html/origin.png",
+  "b": "stardust/replica/gates/all-360/en-customer-support-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3440,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 20651,
+  "pct": 1.67,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-customer-support-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.32,
+  "textBoxes": 74,
+  "textPixels": 130715,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3440,
+      "pct": 3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.17,
+    "differingPixels": 2104,
+    "compared": {
+      "width": 360,
+      "height": 3441,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1748,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 1,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3440,
+        "pct": 0.5,
+        "unaligned": 3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-customer-support-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null
+}

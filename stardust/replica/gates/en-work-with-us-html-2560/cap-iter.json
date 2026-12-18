@@ -1,0 +1,244 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-17T17:50:45.674Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+      "http://localhost:8791/en-work-with-us-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+    "http://localhost:8791/en-work-with-us-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.body-ready",
+      "isBody": true,
+      "leaves": 59,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "fixed",
+        "selector": "body.body-ready > div.mm-page.mm-page-transform > div.header-wrap > div.header-container",
+        "tier": 3,
+        "share": 0.29,
+        "section": 1,
+        "w1": 1200,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body.body-ready > div.mm-page.mm-page-transform > div.content-wrap.container",
+        "tier": 2,
+        "share": 0.69,
+        "section": 1,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1013,
+        "via": "fixed",
+        "selector": "#navigationMenu",
+        "tier": 5,
+        "share": 0.1,
+        "section": 1,
+        "w1": 1013,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 555,
+        "via": "max-width",
+        "selector": "#maincontent > div.content_main.grid_12 > div.parsys-column.cq-colctrl-lt0 > div.parsys_column.cq-colctrl-lt0-c0",
+        "tier": 6,
+        "share": 0,
+        "section": 1,
+        "w1": 555,
+        "maxWidth": "555px"
+      },
+      {
+        "kind": "module",
+        "px": 555,
+        "via": "max-width",
+        "selector": "#maincontent > div.content_main.grid_12 > div.parsys-column.cq-colctrl-lt0 > div.parsys_column.cq-colctrl-lt0-c1",
+        "tier": 6,
+        "share": 0,
+        "section": 1,
+        "w1": 555,
+        "maxWidth": "555px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.body-ready > a.visually-hidden",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.body-ready > div.mm-page.mm-page-transform",
+        "px": 1200,
+        "capSelector": "body.body-ready > div.mm-page.mm-page-transform > div.header-wrap > div.header-container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1200,
+    "contentFrom": "module",
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 46
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page-work-with-us",
+      "isBody": true,
+      "leaves": 58,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "fixed",
+        "selector": "body.page-work-with-us > div.header-wrap > div.header-container",
+        "tier": 2,
+        "share": 0.28,
+        "section": 1,
+        "w1": 1200,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body.page-work-with-us > div.content-wrap",
+        "tier": 1,
+        "share": 0.71,
+        "section": 2,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 555,
+        "via": "max-width",
+        "selector": "#maincontent > div.wwu-cols > div.wwu-col",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 555,
+        "maxWidth": "555px"
+      },
+      {
+        "kind": "module",
+        "px": 555,
+        "via": "max-width",
+        "selector": "#maincontent > div.wwu-cols > div.wwu-col",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 555,
+        "maxWidth": "555px"
+      },
+      {
+        "kind": "module",
+        "px": 657,
+        "via": "fixed",
+        "selector": "div.footer-wrapper > div.footer > div.footer-options-container > div.footer-options",
+        "tier": 5,
+        "share": 0.12,
+        "section": 2,
+        "w1": 657,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.footer > div.footer-options-container > div.footer-options > div.footer-links",
+        "tier": 6,
+        "share": 0.12,
+        "section": 2,
+        "w1": 548,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.page-work-with-us > a.visually-hidden.skip-link",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.page-work-with-us > div.header-wrap",
+        "px": 1200,
+        "capSelector": "body.page-work-with-us > div.header-wrap > div.header-container"
+      },
+      {
+        "index": 2,
+        "selector": "body.page-work-with-us > div.content-wrap",
+        "px": 1200,
+        "capSelector": "body.page-work-with-us > div.content-wrap"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1200,
+    "contentFrom": "module",
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 32
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1200px = build 1200px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 2 vs build 3 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "1200px = 1200px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/en-work-with-us-html-2560/cap-iter.json"
+}

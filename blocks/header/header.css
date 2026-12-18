@@ -1,273 +1,627 @@
-/* header and nav layout */
-header .nav-wrapper {
-  background-color: var(--background-color);
+/* header — CPS Energy chrome, lifted from the gated canon.css § 4–6 (mobile-first).
+   Rows: navy mobile bar (< 1200) · navy masthead (>= 1200) · mega-menu row in the
+   white shell column (desktop click panels; off-canvas drawer < 1200) · 2px rule. */
+
+/* stylelint-disable no-descending-specificity -- chrome rules follow the canon.css order */
+
+/* the menu row's off-canvas drawer is positioned against the page (body), so the
+   shell column inside the header stays static */
+.header .content-wrap {
+  position: static;
+}
+
+.header .row-rule {
+  height: 2px;
+}
+
+/* mobile header bar (< 1200) */
+.header .header-bar-wrap {
+  display: block;
+  background-color: var(--colors-navy-deep);
+}
+
+.header .header-bar-inner {
   width: 100%;
-  z-index: 2;
-  position: fixed;
+  margin: 0 auto;
+  padding: 0 30px;
 }
 
-header nav {
-  box-sizing: border-box;
-  display: grid;
-  grid-template:
-    'hamburger brand tools' var(--nav-height)
-    'sections sections sections' 1fr / auto 1fr auto;
-  align-items: center;
-  gap: 0 24px;
-  margin: auto;
-  max-width: 1248px;
-  height: var(--nav-height);
-  padding: 0 24px;
-  font-family: var(--body-font-family);
-}
-
-header nav[aria-expanded='true'] {
-  grid-template:
-    'hamburger brand' var(--nav-height)
-    'sections sections' 1fr
-    'tools tools' var(--nav-height) / auto 1fr;
-  overflow-y: auto;
-  min-height: 100dvh;
-}
-
-@media (width >= 900px) {
-  header .nav-wrapper {
-    position: relative;
-  }
-
-  header nav {
-    display: flex;
-    justify-content: space-between;
-    gap: 0 32px;
-    max-width: 1264px;
-    padding: 0 32px;
-  }
-}
-
-header nav p {
-  margin: 0;
-  line-height: 1;
-}
-
-header nav a:any-link {
-  color: currentcolor;
-}
-
-/* hamburger */
-header nav .nav-hamburger {
-  grid-area: hamburger;
-  height: 22px;
+.header .mobile-header {
   display: flex;
+  justify-content: flex-end;
   align-items: center;
-}
-
-header nav .nav-hamburger button {
-  height: 22px;
+  gap: 16px;
+  height: 80px;
   margin: 0;
-  border: 0;
-  border-radius: 0;
   padding: 0;
-  background-color: var(--background-color);
-  color: inherit;
-  overflow: initial;
-  text-overflow: initial;
-  white-space: initial;
-}
-
-header nav .nav-hamburger-icon,
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  box-sizing: border-box;
-  display: block;
-  position: relative;
-  width: 20px;
-}
-
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  content: '';
-  position: absolute;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon,
-header nav[aria-expanded='false'] .nav-hamburger-icon::before,
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  height: 2px;
-  border-radius: 2px;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::before {
-  top: -6px;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  top: 6px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon {
-  height: 22px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::before,
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: 3px;
-  left: 1px;
-  transform: rotate(45deg);
-  transform-origin: 2px 1px;
-  width: 24px;
-  height: 2px;
-  border-radius: 2px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: unset;
-  bottom: 3px;
-  transform: rotate(-45deg);
-}
-
-@media (width >= 900px) {
-  header nav .nav-hamburger {
-    display: none;
-    visibility: hidden;
-  }
-}
-
-/* brand */
-header .nav-brand {
-  grid-area: brand;
-  flex-basis: 128px;
-  font-size: var(--heading-font-size-s);
-  font-weight: 700;
-  line-height: 1;
-}
-
-header nav .nav-brand img {
-  width: 128px;
-  height: auto;
-}
-
-/* sections */
-header nav .nav-sections {
-  grid-area: sections;
-  flex: 1 1 auto;
-  display: none;
-  visibility: hidden;
-}
-
-header nav[aria-expanded='true'] .nav-sections {
-  display: block;
-  visibility: visible;
-  align-self: start;
-}
-
-header nav .nav-sections ul {
   list-style: none;
-  padding-left: 0;
-  font-size: var(--body-font-size-s);
+  font-size: 14px;
+  line-height: 18px;
+  overflow-wrap: anywhere;
 }
 
-header nav .nav-sections ul > li {
-  font-weight: 500;
+.header .mobile-header > li {
+  margin: 0;
 }
 
-header nav .nav-sections .nav-drop > button {
-  all: unset;
-  display: inline-block;
-  position: relative;
-  padding-right: 16px;
+.header .mobile-header .mobile-logo {
+  margin-right: auto;
+}
+
+.header .mobile-header a {
+  padding: 10px 16px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-controls);
+  color: #fff;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.header .mobile-header .mobile-logo a {
+  padding: 10px 16px;
+  box-shadow: none;
+}
+
+.header .mobile-header .mobile-logo picture {
+  display: contents;
+}
+
+.header .mobile-header .mobile-logo img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.header .mobile-header .btn-icon {
+  display: flex;
+  margin: 0;
+  padding: 18px 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
   cursor: pointer;
 }
 
-header nav .nav-sections .nav-drop > button::after {
-  content: '';
-  position: absolute;
-  top: 0.5em;
-  right: 2px;
-  transform: rotate(135deg);
-  width: 6px;
-  height: 6px;
-  border: 2px solid currentcolor;
-  border-radius: 0 1px 0 0;
-  border-width: 2px 2px 0 0;
+.header .mobile-header .btn-icon-menu {
+  display: block;
+  width: 24px;
+  height: 24px;
+  padding: 0;
 }
 
-header nav .nav-sections .nav-drop > button[aria-expanded='true']::after {
-  top: unset;
-  bottom: 0.5em;
-  transform: rotate(315deg);
+.header .mobile-header .icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
 }
 
-header nav .nav-sections .nav-drop > button:focus-visible {
-  outline: 2px solid currentcolor;
-  outline-offset: 2px;
+.header .mobile-header .icon-search {
+  background-image: url("/icons/search-md.svg");
 }
 
-header nav .nav-sections ul > li > ul {
-  margin-top: 0;
+.header .mobile-header .icon-menu {
+  background-image: url("/icons/hamburger.svg");
 }
 
-header nav .nav-sections ul > li > ul > li {
-  font-weight: 400;
+.header .mobile-header .menu-opened .btn-icon-menu {
+  width: auto;
+  height: auto;
+  padding: 8px;
+  border-radius: 8px;
+  background: #fff;
 }
 
-header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
+.header .mobile-header .menu-opened .icon-menu {
+  background-image: url("/icons/x-close.svg");
+}
+
+.header .mobile-header .search-mobile {
+  display: block;
+}
+
+.header .mobile-header .search-tablet {
   display: none;
 }
 
-@media (width >= 900px) {
-  header nav .nav-sections {
-    display: block;
-    visibility: visible;
-    white-space: nowrap;
+.header .header-search-dropdown {
+  padding: 0 0 16px;
+}
+
+/* desktop masthead (>= 1200): logo column 300px | options 900px */
+.header .header-wrap {
+  display: none;
+  height: 80px;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: var(--colors-brand-blue-500);
+}
+
+.header .header-container {
+  width: 1200px;
+  max-width: 100%;
+  margin: auto;
+}
+
+.header .cps-masthead {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 48px;
+}
+
+.header .header-logo {
+  flex: 0 0 25%;
+  max-width: 25%;
+  align-self: stretch;
+  padding: 0 6px;
+}
+
+.header .header-logo a {
+  display: block;
+  width: 148px;
+  height: 48px;
+}
+
+.header .header-logo picture {
+  display: contents;
+}
+
+.header .header-logo img {
+  width: 93px;
+  height: 32px;
+  margin-left: 10px;
+  vertical-align: top;
+}
+
+.header .header-options {
+  flex: 0 0 75%;
+  max-width: 75%;
+}
+
+.header .header-options ul {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header .header-options p {
+  margin: 0;
+}
+
+/* search widget (dynamic-features row 5): three forms, one results list each */
+.header .header-search {
+  position: relative;
+}
+
+.header .header-search form {
+  margin: 0;
+}
+
+.header .header-search input.search-field {
+  display: inline-block;
+  width: 344px;
+  max-width: 344px;
+  height: 46px;
+  margin: 0;
+  padding: 10px 14px 10px 42px;
+  border: 1px solid var(--colors-brand-blue-300);
+  border-radius: 8px;
+  box-shadow: var(--shadow-controls);
+  background: #fff url("/icons/search-lg.svg") no-repeat 14px 50%;
+  color: var(--colors-charcoal-400);
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  appearance: none;
+  outline-offset: 0;
+}
+
+.header .header-search-dropdown input.search-field {
+  width: 100%;
+  max-width: 100%;
+}
+
+.header .header-search input::placeholder {
+  color: var(--colors-charcoal-400);
+  opacity: 1;
+}
+
+.header .header-lang a {
+  color: #fff;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+/* pill buttons: Contact Us; Manage My Account on non-home pages */
+.header .header-pill a {
+  display: inline;
+  padding: 10px 16px;
+  border: 1px solid var(--colors-brand-blue-25);
+  border-radius: 8px;
+  box-shadow: var(--shadow-controls);
+  background: var(--colors-brand-blue-400);
+  color: #fff;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.header .header-pill-mma a {
+  border-color: var(--colors-brand-blue-500);
+  background: #fff;
+  color: var(--colors-brand-blue-500);
+}
+
+/* mega-menu row — base = the off-canvas drawer (< 1200) */
+.header .cps-main-menu-row {
+  position: absolute;
+  z-index: 99;
+  inset: 80px 0 0 -99px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  overflow: auto;
+  background: #fff;
+  transform: translateX(-100%);
+  transition: transform 0.25s linear;
+}
+
+.header .cps-main-menu-row.open {
+  left: 0;
+  transform: translateX(0);
+  box-shadow: 6px -8px 2rem rgb(0 0 0 / 50%);
+}
+
+.header .cps-main-menu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+  margin: 0 0 10px;
+  padding: 16px 16px 24px;
+  list-style: none;
+}
+
+.header .cps-main-menu > li {
+  position: relative;
+  list-style: none;
+  color: var(--colors-sapphire);
+}
+
+.header .cps-main-menu > li > .menu-title {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 15px 20px 15px 16px;
+  border: 1px solid transparent;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--colors-sapphire);
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  overflow-wrap: break-word;
+  cursor: pointer;
+}
+
+.header .cps-main-menu > li > .menu-title:focus-visible {
+  outline: 0;
+  font-weight: bold;
+  border-bottom: 2px solid var(--colors-sapphire);
+}
+
+.header .cps-main-menu .caret {
+  position: absolute;
+  right: 10px;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-left: 0;
+  border: 0;
+  vertical-align: middle;
+  line-height: 20px;
+  background: url("/icons/mobile-nav.svg") no-repeat;
+}
+
+.header .cps-main-menu > li.active .caret {
+  background-image: url("/icons/expand-less.svg");
+}
+
+.header .cps-main-menu a {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+}
+
+.header .cps-main-menu a:hover,
+.header .cps-main-menu a:focus {
+  color: var(--colors-black-pearl) !important;
+  text-decoration: underline !important;
+}
+
+.header .cps-main-menu > li.active > .menu-title {
+  font-weight: bold;
+  border-bottom: 2px solid var(--colors-sapphire);
+}
+
+/* dropdown panel — opened on click (live: li.active + panel.open; no transition);
+   never shown inside the drawer */
+.header .cps-secondary-menu,
+.header .cps-secondary-menu.open {
+  display: none;
+  position: absolute;
+  z-index: 9;
+  top: 100%;
+  left: -999999999px;
+  width: 100%;
+  margin-top: -1px;
+  padding: 32px;
+  border: 1px solid #b7c0cf;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 16px -4px rgb(16 24 40 / 8%), 0 4px 6px -2px rgb(16 24 40 / 3%);
+  font-family: var(--font-family);
+}
+
+.header .cps-main-menu a.cps-secondary-menu-title-link {
+  display: inline-block;
+  width: auto;
+  color: var(--colors-brand-blue-800);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.header .cps-secondary-menu-title p {
+  margin: 0;
+}
+
+.header .cps-secondary-menu-row {
+  display: flex;
+  margin: 32px -15px 0;
+}
+
+.header .cps-secondary-menu-list {
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+  padding: 0 15px;
+  list-style: none;
+}
+
+.header .cps-secondary-menu-item {
+  list-style: none;
+}
+
+.header .cps-secondary-menu-item:not(:last-child) {
+  margin-bottom: 12px;
+}
+
+.header .cps-secondary-menu-item > a {
+  position: relative;
+  margin-bottom: 12px;
+  padding: 0;
+  color: #002c73;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.header .cps-secondary-menu-item > a em {
+  position: absolute;
+  right: -3px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 2px 8px;
+  border-radius: 16px;
+  background: #f5faf8;
+  color: #01835c;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 18px;
+  overflow-wrap: break-word;
+}
+
+.header .cps-third-menu-list {
+  padding: 0;
+  list-style: none;
+}
+
+.header .cps-third-menu-item {
+  margin-top: 10px;
+  list-style: none;
+}
+
+.header .cps-third-menu-item a {
+  padding: 0;
+  color: var(--colors-sapphire);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.header .cps-main-menu > .header-pill-mobile,
+.header .cps-main-menu > .cps-mobile-mma {
+  display: block;
+}
+
+.header .header-pill-mobile p {
+  margin: 0 0 10px;
+}
+
+/* Manage My Account sign-in (non-home chrome; hidden at rest, as live) */
+.header .cps-menu-heading-text {
+  margin: 21px 0 20px;
+  color: var(--colors-sapphire);
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header .mma-form .form-control {
+  display: block;
+  width: 100%;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.header .mma-form .login-btn {
+  display: inline-block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 6px 12px;
+  border: 0;
+  background: var(--colors-orange-500);
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.header .mma-form .icon-go-white {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  background-image: url("/icons/icon-go-white.svg");
+  transform: rotate(-90deg);
+}
+
+/* home page: no Manage My Account pill / drawer item (the hero carries the sign-in) */
+.header.no-mma .header-pill-mma,
+.header.no-mma .header-login-dropdown,
+.header.no-mma .cps-main-menu > .cps-mobile-mma {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .header .header-bar-inner {
+    max-width: 750px;
+    padding: 0 24px;
   }
 
-  header nav .nav-sections ul {
-    display: flex;
-    gap: 24px;
-    margin: 0;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li {
-    flex: 0 1 auto;
-    position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul {
+  .header .mobile-header .search-mobile {
     display: none;
-    position: relative;
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li > button[aria-expanded='true'] + ul {
+  .header .mobile-header .search-tablet {
     display: block;
-    position: absolute;
-    left: -24px;
-    width: 200px;
-    top: 150%;
-    padding: 16px;
-    background-color: var(--light-color);
-    white-space: initial;
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li > ul::before {
-    content: '';
-    position: absolute;
-    top: -8px;
-    left: 16px;
-    width: 0;
-    height: 0;
-    border-left: 8px solid transparent;
-    border-right: 8px solid transparent;
-    border-bottom: 8px solid var(--light-color);
+  .header .cps-main-menu-row {
+    left: calc((100% - 750px) / 2 - 99px);
+    right: calc((100% - 750px) / 2);
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li > ul > li {
-    padding: 8px 0;
+  .header .cps-main-menu-row.open {
+    left: calc((100% - 750px) / 2);
   }
 }
 
-/* tools */
-header nav .nav-tools {
-  grid-area: tools;
+@media (width >= 992px) {
+  .header .header-bar-inner {
+    max-width: 970px;
+  }
+
+  .header .cps-main-menu-row {
+    left: calc((100% - 970px) / 2 - 99px);
+    right: calc((100% - 970px) / 2);
+  }
+
+  .header .cps-main-menu-row.open {
+    left: calc((100% - 970px) / 2);
+  }
+}
+
+/* desktop (>= 1200): masthead + centred row of click-to-open mega menus */
+@media (width >= 1200px) {
+  .header .header-bar-wrap {
+    display: none;
+  }
+
+  .header .header-wrap {
+    display: flex;
+  }
+
+  .header .content-wrap {
+    position: relative;
+  }
+
+  .header .cps-main-menu-row,
+  .header .cps-main-menu-row.open {
+    position: static;
+    z-index: auto;
+    height: auto;
+    overflow: visible;
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+    transition: none;
+  }
+
+  .header .cps-main-menu {
+    flex-direction: row;
+    gap: 32px;
+    width: auto;
+    margin: 10px 0;
+    padding: 8px 2.5px;
+  }
+
+  .header .cps-main-menu > li {
+    position: static;
+  }
+
+  .header .cps-main-menu > li > .menu-title {
+    display: inline-block;
+    width: auto;
+    padding: 8px 5px 8px 12px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .header .cps-main-menu .caret {
+    position: static;
+    width: 12px;
+    height: 8px;
+    background-image: url("/icons/expand-more.svg");
+  }
+
+  .header .cps-main-menu > li.active .caret {
+    background-image: url("/icons/expand-less.svg");
+  }
+
+  .header .cps-secondary-menu.open {
+    display: block;
+    left: 0;
+  }
+
+  .header .cps-main-menu > .header-pill-mobile,
+  .header .cps-main-menu > .cps-mobile-mma {
+    display: none;
+  }
 }

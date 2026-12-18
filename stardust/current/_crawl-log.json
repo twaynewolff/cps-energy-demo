@@ -1,0 +1,372 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 7,
+    "selection": "pages",
+    "source": "pages",
+    "max": 25,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://www.cpsenergy.com/stardust-404-61947937",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 90000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 7,
+    "pagesWithSameSiteData": 7,
+    "pagesWithSearchForm": 7,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.cpsenergy.com",
+        "path": "/libs/granite/csrf/token.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.cpsenergy.com/libs/granite/csrf/token.json",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.cpsenergy.com",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://www.cpsenergy.com/cdn-cgi/rum",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "siteintercept.qualtrics.com",
+        "path": "/WRSiteInterceptEngine/Targeting.php",
+        "query": [
+          "Q_CLIENTTYPE",
+          "Q_CLIENTVERSION",
+          "Q_ZoneID"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "method": "PUT",
+        "host": "pdx1.sr.qualtrics.com",
+        "path": "/sr-data-ingestion-service/v2/sessions/validate",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/validate",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "method": "PUT",
+        "host": "pdx1.sr.qualtrics.com",
+        "path": "/sr-data-ingestion-service/v2/sessions/record-playback",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pdx1.sr.qualtrics.com/sr-data-ingestion-service/v2/sessions/record-playback",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "target.cpsenergy.com",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://target.cpsenergy.com/rest/v1/delivery",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "googleads.g.doubleclick.net",
+        "path": "/pagead/id",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://googleads.g.doubleclick.net/pagead/id",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.gstatic.com",
+        "path": "/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://www.gstatic.com/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "jnn-pa.googleapis.com",
+        "path": "/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "sameSite": false,
+        "example": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.youtube.com",
+        "path": "/youtubei/v1/log_event",
+        "query": [
+          "alt"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.youtube.com/youtubei/v1/log_event",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.youtube.com",
+        "path": "/embed/establish_zw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://www.youtube.com/embed/establish_zw",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "siteintercept.qualtrics.com",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "host": "zn8ikq1oprpwuxdyd-cpsenergy.siteintercept.qualtrics.com",
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "host": "zn3kagzzd8abzrq83-cpsenergy.siteintercept.qualtrics.com",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "host": "www.youtube.com",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      },
+      {
+        "host": "www.google.com",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      },
+      {
+        "host": "static.doubleclick.net",
+        "pages": 1,
+        "examples": [
+          "en-about-us-html"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [],
+    "formTargets": [
+      {
+        "action": "https://www.cpsenergy.com/content/corporate/en/search.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": true,
+        "fieldNames": [
+          "q"
+        ],
+        "pages": 7,
+        "examples": [
+          "en-my-home-html",
+          "en-html",
+          "en-my-business-html"
+        ]
+      },
+      {
+        "action": "nulllogin();",
+        "method": "get",
+        "sameOrigin": false,
+        "search": false,
+        "fieldNames": [
+          "appUname",
+          "appPwrd"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-17T16:51:47.250Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 7,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.cpsenergy.com/stardust-404-61947937",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 90000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "en-html",
+      "verdict": "ok",
+      "notes": "home: STEP hero banner, account login panel, 3 help cards, icon-tile grid, learn-more card row, footer — matches record (12 headings)"
+    },
+    {
+      "slug": "en-my-home-html",
+      "verdict": "ok",
+      "notes": "banner image + orange-headed link lists; no semantic headings on page (styled divs) — record has 0 headings, body 53 strings: consistent"
+    },
+    {
+      "slug": "en-my-business-html",
+      "verdict": "ok",
+      "notes": "title bar, energy-efficiency banner, 5 image tiles with titled bars, helpful-links box"
+    },
+    {
+      "slug": "en-about-us-html",
+      "verdict": "ok",
+      "notes": "intro+video, mission, core values icons, stats, customer-support cards, community/progress card rows, governance, helpful links"
+    },
+    {
+      "slug": "en-work-with-us-html",
+      "verdict": "ok",
+      "notes": "two large image promo tiles with green captions, Let’s Work Together text"
+    },
+    {
+      "slug": "en-customer-support-html",
+      "verdict": "ok",
+      "notes": "5 image tiles + Other Helpful Links box; crawler DUP flag is a false positive"
+    },
+    {
+      "slug": "en-construction-and-renovation-html",
+      "verdict": "ok",
+      "notes": "hero banner with title, 10 icon cards grid; crawler DUP flag is a false positive"
+    }
+  ]
+}

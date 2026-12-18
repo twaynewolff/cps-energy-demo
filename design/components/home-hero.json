@@ -1,0 +1,84 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "home-hero",
+  "title": "Home hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".home-hero .home-hero-media",
+      "description": "linked banner image; 8/12 from 1200px, full width below"
+    },
+    {
+      "part": "login",
+      "selector": ".home-hero .home-hero-login",
+      "description": "sign-in column; 4/12 from 1200px"
+    },
+    {
+      "part": "rule",
+      "selector": ".home-hero .home-hero-rule",
+      "description": "6px orange rule above the panel"
+    },
+    {
+      "part": "area",
+      "selector": ".home-hero .home-hero-area",
+      "description": "navy panel holding the form"
+    },
+    {
+      "part": "title",
+      "selector": ".home-hero .home-hero-title",
+      "description": "authored panel heading, 24px white"
+    },
+    {
+      "part": "field",
+      "selector": ".home-hero .home-hero-field",
+      "repeats": true,
+      "description": "username, password and button rows (generated form chrome)"
+    },
+    {
+      "part": "button",
+      "selector": ".home-hero .home-hero-btn",
+      "description": "orange italic Log In submit"
+    },
+    {
+      "part": "links",
+      "selector": ".home-hero .home-hero-links",
+      "description": "authored account links, two halves"
+    },
+    {
+      "part": "logged-in",
+      "selector": ".home-hero .home-hero-loggedin",
+      "description": "authored logged-in state, hidden at rest"
+    }
+  ],
+  "properties": [
+    {
+      "name": "banner",
+      "type": "image",
+      "description": "linked banner picture"
+    },
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "account-links",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "logged-in",
+      "type": "richtext",
+      "description": "second heading + its links, shown only when signed in"
+    }
+  ]
+}

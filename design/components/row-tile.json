@@ -1,0 +1,59 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "row-tile",
+  "title": "Row tile",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "column",
+      "selector": ".row-tile .row-tile-col",
+      "repeats": true,
+      "description": "half of the tiles, top to bottom"
+    },
+    {
+      "part": "tile",
+      "selector": ".row-tile .row-tile-tile",
+      "repeats": true
+    },
+    {
+      "part": "target",
+      "selector": ".row-tile .row-tile-target",
+      "repeats": true,
+      "description": "tile-wide link (card-as-link)"
+    },
+    {
+      "part": "icon",
+      "selector": ".row-tile .row-tile-icon",
+      "repeats": true
+    },
+    {
+      "part": "text",
+      "selector": ".row-tile .row-tile-text",
+      "repeats": true
+    },
+    {
+      "part": "more",
+      "selector": ".row-tile .row-tile-more",
+      "repeats": true,
+      "description": "\"More Info\" + arrow"
+    }
+  ],
+  "properties": [
+    {
+      "name": "icon",
+      "type": "image"
+    },
+    {
+      "name": "text",
+      "type": "richtext"
+    },
+    {
+      "name": "link",
+      "type": "link"
+    }
+  ]
+}

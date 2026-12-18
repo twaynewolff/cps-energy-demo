@@ -1,0 +1,5 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+clip-probe http://localhost:8791/en-work-with-us-html-proposed.html @ 1440px — docH 1379, 58 text nodes, 52 controls (HTTP 200, chrome)
+  (none)
+Clipped: 0 (text clipped 0, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/en-work-with-us-html-1440/clip-iter1.json

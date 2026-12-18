@@ -1,0 +1,18 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Content diff @ 1440px (profile "generic", roots: .content-wrap, header, footer)
+source side: the live snapshot stardust/replica/gates/en-html-1440/live-snapshot.json (frozen 2026-12-17T17:18:40.626Z) — no live navigation
+root ".content-wrap"
+  source: 229 text nodes — 14 headings, 0 eyebrows, 183 CTAs, 32 body; 23 img
+  build: 229 text nodes — 14 headings, 0 eyebrows, 183 CTAs, 32 body; 22 img
+  editable texts (outermost h*/p/ul/ol): source 35 / build 37
+  attributes (placeholder/aria-label/title): source 61 / build 61; icons: source 15 / build 15
+root "header"
+  source: 4 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 1 body; 1 img
+  build: 4 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

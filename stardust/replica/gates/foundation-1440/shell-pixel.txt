@@ -1,0 +1,7 @@
+A 1440x663  B 1440x663  → compare 1440x663, height delta 0px
+differing pixels: 3502 / 954720 = 0.37%  (threshold 10%) → PASS
+aligned: 0.37% = unaligned — alignment not used (no offset step found; candidate 0.37% with 0 steps)  [verdict on the aligned number]
+pixel: 0.37% (alignment not used — the unaligned number rules) → PASS
+diff image: stardust/replica/gates/foundation-1440/shell-diff.png
+  y      0–500: 0.0%
+  y    500–663: 1.4%

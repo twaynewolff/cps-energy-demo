@@ -1,0 +1,74 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-17T21:09:40.279Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/en-about-us-html-360/live-snapshot.json",
+  "capturedAt": "2026-12-17T17:41:24.043Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 2,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 2,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 5,
+   "structural": 2,
+   "missing": 2,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 16,
+   "textNodes": 127,
+   "controls": 77,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "p",
+    "path": "div.row-tile-tile > a.row-tile-target > div.row-tile-text > p",
+    "text": "our outage map provides real-time updates, enabling",
+    "cutMin": 4,
+    "cutMax": 46
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 333,
+   "textNodes": 293,
+   "controls": 228,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

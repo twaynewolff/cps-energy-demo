@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-17T17:38:31.629Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-17T17:39:13.173Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-17T17:40:11.529Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "capfix",
+          "at": "2026-12-17T18:01:27.597Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-17T18-45-31-723Z",
+          "at": "2026-12-17T18:46:17.109Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-17T18-46-58-497Z",
+          "at": "2026-12-17T18:47:18.320Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T19-41-09-870Z",
+          "at": "2026-12-17T19:42:32.851Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-17T21-09-13-389Z",
+          "at": "2026-12-17T21:10:26.912Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel/height pass on published origin; MISSING 2 = mobile-bar header links served inside <header> on EDS (chrome) vs outside the landmark live — documented content override",
+          "at": "2026-12-17T21:10:35.342Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

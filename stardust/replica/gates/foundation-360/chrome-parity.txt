@@ -1,0 +1,18 @@
+run-bg: fnd-chrome-360 launched 2026-12-17T18:31:43.593Z (timeout 900s, default): env STARDUST_STEALTH=0 node stardust/scripts/replica/chrome-parity.mjs https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink https://main--b58953e7--aemcoder.aem.page/drafts/foundation-shell --width 360 --region header=div.header-bar-wrap|header .header-bar-wrap --live-cache stardust/replica/gates/foundation-360/chrome-live-cache.json
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink
+  build: https://main--b58953e7--aemcoder.aem.page/drafts/foundation-shell
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  region live:  div.header-bar-wrap — given by --region, box 0,0 360×80
+  region build: header .header-bar-wrap — given by --region, box 0,0 360×80
+  advisory     REST STATE: 8 live / 8 build text(s) inside panels not shown at rest left out (live: zero-size clip 7, aria-hidden 1; build: zero-size clip 7, aria-hidden 1) — --strict-names counts them
+
+■ footer: ✓ parity — 26 paired of 26/26 texts, 0/0 icons
+  region live:  div.footer-navigation[role=contentinfo] — [role=contentinfo] landmark, the most links of 2, box 30,2347 300×1082; selector body > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5) > div:nth-of-type(1)
+  region build: div.footer-navigation[role=contentinfo] — [role=contentinfo] landmark, the most links of 2, box 30,266 300×1082; selector body > footer > div > div > div > div:nth-of-type(1)
+  advisory     REGION OFFSET: page Δy -2081px (2347→266) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 2 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.
+run-bg: fnd-chrome-360 ended exit=0

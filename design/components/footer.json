@@ -1,0 +1,74 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "columns",
+      "selector": ".footer .footer-navigation-content"
+    },
+    {
+      "part": "column",
+      "selector": ".footer .footer-navigation-options",
+      "repeats": true,
+      "description": "header link + link tiles"
+    },
+    {
+      "part": "legal",
+      "selector": ".footer .footer-links"
+    },
+    {
+      "part": "social",
+      "selector": ".footer .footer-social"
+    }
+  ],
+  "properties": [
+    {
+      "name": "columns",
+      "type": "list",
+      "of": [
+        {
+          "name": "header",
+          "type": "link"
+        },
+        {
+          "name": "tiles",
+          "type": "list",
+          "of": [
+            {
+              "name": "tile",
+              "type": "richtext"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "logo",
+      "type": "image"
+    },
+    {
+      "name": "legal",
+      "type": "text"
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "of": [
+        {
+          "name": "icon",
+          "type": "image"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

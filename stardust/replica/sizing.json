@@ -1,0 +1,214 @@
+{
+  "containerMaxWidth": "1200px",
+  "probeWidth": 2560,
+  "shellMaxWidth": "1200px",
+  "caps": [
+    {
+      "kind": "shell",
+      "px": 1200,
+      "via": "max-width",
+      "selector": "body.body-page-home.body-ready > div.mm-page.mm-page-transform > div.content-wrap.container",
+      "pages": [
+        "https://www.cpsenergy.com/en.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1200,
+      "via": "fixed",
+      "selector": "body.body-page-home.body-ready > div.mm-page.mm-page-transform > div.header-wrap > div.header-container",
+      "pages": [
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1100,
+      "via": "fixed",
+      "selector": "div.content_main.grid_12 > div.image > div.cmp-image > span.btn-left",
+      "pages": [
+        "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1013,
+      "via": "fixed",
+      "selector": "#navigationMenu",
+      "pages": [
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 768,
+      "via": "fixed",
+      "selector": "#maincontent > div.col-xl-8",
+      "pages": [
+        "https://www.cpsenergy.com/en.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 730,
+      "via": "max-width",
+      "selector": "#maincontent > div.content_main.grid_12 > div.parsys-column.cq-colctrl-lt3 > div.parsys_column.cq-colctrl-lt3-c1",
+      "pages": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 538,
+      "via": "fixed",
+      "selector": "div.content_main.grid_12 > div.text.parbase > div.cmp-text.duxp-cmp-text > div",
+      "pages": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 384,
+      "via": "fixed",
+      "selector": "#maincontent > div.col-xl-4",
+      "pages": [
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 353,
+      "via": "fixed",
+      "selector": "div.row > div.col-xl-12 > div.parsys-column.cq-colctrl-lt1 > div.parsys_column.cq-colctrl-lt1-c0",
+      "pages": [
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+        "https://www.cpsenergy.com/en/construction-and-renovation.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 292,
+      "via": "fixed",
+      "selector": "div > div.heading-text > h2.txt-dark-blue.text-center > b",
+      "pages": [
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 268,
+      "via": "fixed",
+      "selector": "#appAvail > div.row.z-container-flex > div.col-10",
+      "pages": [
+        "https://www.cpsenergy.com/en.html",
+        "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.cpsenergy.com/en.html",
+      "section": 0,
+      "selector": "body.body-page-home.body-ready > a.visually-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.cpsenergy.com/en.html",
+      "section": 1,
+      "selector": "body.body-page-home.body-ready > div.mm-page.mm-page-transform",
+      "px": 1200
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+      "section": 0,
+      "selector": "body.body-ready > a.visually-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+      "section": 1,
+      "selector": "body.body-ready > div.mm-page.mm-page-transform",
+      "px": 1200
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+      "section": 0,
+      "selector": "body.body-ready > a.visually-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+      "section": 1,
+      "selector": "body.body-ready > div.mm-page.mm-page-transform",
+      "px": 1200
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+      "section": 0,
+      "selector": "body.body-ready > a.visually-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+      "section": 1,
+      "selector": "body.body-ready > div.mm-page.mm-page-transform",
+      "px": 1200
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+      "section": 0,
+      "selector": "body.body-ready > a.visually-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+      "section": 1,
+      "selector": "body.body-ready > div.mm-page.mm-page-transform",
+      "px": 1200
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+      "section": 0,
+      "selector": "body.body-ready > a.visually-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.cpsenergy.com/en/construction-and-renovation.html",
+      "section": 1,
+      "selector": "body.body-ready > div.mm-page.mm-page-transform",
+      "px": 1200
+    }
+  ],
+  "capRegister": [
+    "shellMaxWidth differs between archetypes: 1200 (https://www.cpsenergy.com/en.html), fluid (https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink), fluid (https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink), fluid (https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink), fluid (https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink), fluid (https://www.cpsenergy.com/en/construction-and-renovation.html)"
+  ],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-17T16:58:32.724Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cpsenergy.com/en.html",
+      "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+      "https://www.cpsenergy.com/en/my-home.html?linkvar=footerlink",
+      "https://www.cpsenergy.com/en/my-business.html?linkvar=footerlink",
+      "https://www.cpsenergy.com/en/work-with-us.html?linkvar=footerlink",
+      "https://www.cpsenergy.com/en/construction-and-renovation.html"
+    ]
+  }
+}

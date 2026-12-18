@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video-embed",
+  "title": "Video embed",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "rule-below",
+      "class": "rule-below"
+    },
+    {
+      "name": "video-embed-with-copy",
+      "class": "video-embed-with-copy"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "copy",
+      "selector": ".video-embed .video-embed-copy",
+      "description": "optional copy column (page title + lead text), 1/3"
+    },
+    {
+      "part": "media",
+      "selector": ".video-embed .video-embed-media",
+      "description": "player column, 2/3"
+    },
+    {
+      "part": "caption",
+      "selector": ".video-embed .video-embed-caption",
+      "description": "authored video link, visually hidden"
+    },
+    {
+      "part": "player",
+      "selector": ".video-embed .video-embed-player",
+      "description": "iframe (YouTube/Vimeo, same src as live) or video"
+    }
+  ],
+  "properties": [
+    {
+      "name": "copy",
+      "type": "richtext"
+    },
+    {
+      "name": "video",
+      "type": "link"
+    }
+  ]
+}

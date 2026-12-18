@@ -1,0 +1,79 @@
+{
+  "round": "capfix",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/en-about-us-html-360/diff-capfix.png",
+    "json": "stardust/replica/gates/en-about-us-html-360/pixel-capfix.json",
+    "pct": 1.1,
+    "alignedPct": 0.51,
+    "alignedUsed": true,
+    "totalShift": 5,
+    "steps": [
+      {
+        "y": 3958,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4132,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 6238,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 6354,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 8402,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-17T17:41:30.714Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-about-us-html-360/content-diff-capfix.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-about-us-html-360/visual-diff-capfix.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-about-us-html-360/chrome-parity-capfix.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-about-us-html-360/clip-capfix.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/en-about-us-html-360/live-snapshot.json",
+    "capturedAt": "2026-12-17T17:41:24.043Z",
+    "contentHash": "sha256:d4d932a021bbffd18c8aef083a86fd6b472fb3c228ad97bd19eb1c7bd300e228"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-17T18:00:48.278Z"
+}

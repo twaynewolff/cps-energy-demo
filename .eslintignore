@@ -1,2 +1,2 @@
-helix-importer-ui
-*.min.js
+# gated replica artifacts and stardust tooling are not site runtime: lint:fix must never rewrite them
+stardust/

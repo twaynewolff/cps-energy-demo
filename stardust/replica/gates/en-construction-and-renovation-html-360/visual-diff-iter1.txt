@@ -1,0 +1,497 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-construction-and-renovation-html-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/en-construction-and-renovation-html-360/live-snapshot.json (frozen 2026-12-17T17:37:24.867Z) — no live navigation; proto-full.png = stardust/replica/gates/en-construction-and-renovation-html-360/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE: <h3> "Manage My Account" is 24px Roboto in build vs 20px Helvetica in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • FLUSH-LEFT TEXT: <p> "Contact Us" sits at left -542px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4024,
+  "textLen": 6278,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-group-4379.jpeg",
+    "natural": "1110x400",
+    "rendered": "300x108",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ApplyPermanentService.png",
+    "natural": "43x42",
+    "rendered": "43x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "StepByStepBox.png",
+    "natural": "54x52",
+    "rendered": "54x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "OnlineToolsBox.png",
+    "natural": "27x52",
+    "rendered": "27x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CSIComputer.png",
+    "natural": "52x51",
+    "rendered": "52x51",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DistributedGenerationBox.png",
+    "natural": "43x52",
+    "rendered": "43x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ResidentialSecurityLightingBox.png",
+    "natural": "37x52",
+    "rendered": "37x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "PoleAttachmentServicesBox.png",
+    "natural": "36x52",
+    "rendered": "36x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSEnergyInstallsInfra.png",
+    "natural": "47x42",
+    "rendered": "47x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSEnergyDesigns.png",
+    "natural": "47x42",
+    "rendered": "47x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSEnergyInstallsInfra.png",
+    "natural": "47x42",
+    "rendered": "47x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "20px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "left": -979
+   },
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "col-md-12",
+    "width": 427,
+    "left": -1001
+   },
+   {
+    "sel": "d-xl-none",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4023,
+  "textLen": 2545,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-group-4379.jpeg",
+    "natural": "1110x400",
+    "rendered": "300x108",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ApplyPermanentService.png",
+    "natural": "43x42",
+    "rendered": "43x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "StepByStepBox.png",
+    "natural": "54x52",
+    "rendered": "54x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "OnlineToolsBox.png",
+    "natural": "27x52",
+    "rendered": "27x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CSIComputer.png",
+    "natural": "52x51",
+    "rendered": "52x51",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DistributedGenerationBox.png",
+    "natural": "43x52",
+    "rendered": "43x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ResidentialSecurityLightingBox.png",
+    "natural": "37x52",
+    "rendered": "37x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "PoleAttachmentServicesBox.png",
+    "natural": "36x52",
+    "rendered": "36x52",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSEnergyInstallsInfra.png",
+    "natural": "47x42",
+    "rendered": "47x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSEnergyDesigns.png",
+    "natural": "47x42",
+    "rendered": "47x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSEnergyInstallsInfra.png",
+    "natural": "47x42",
+    "rendered": "47x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "24px",
+    "family": "Roboto",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "header-mma-mobile",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "header-pill",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   },
+   {
+    "sel": "richtext",
+    "width": 270,
+    "left": 46
+   }
+  ]
+ }
+}

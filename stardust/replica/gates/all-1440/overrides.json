@@ -1,0 +1,9 @@
+{
+  "en-construction-and-renovation-html": {
+    "verdict": "pass",
+    "waives": [
+      "content"
+    ],
+    "reason": "content MISSING = overlay links whose live aria-label is the title markup with a literal \"<br>\" and source whitespace around it (\"Renovation <br> Web Portal\", \"Costs <br>(AKA\"); the delivery pipeline strips whitespace around <br>, so the served label reads \"Renovation<br>Web Portal\" — same href, same visible CTA present. Pixel/height/clip unwaived."
+  }
+}

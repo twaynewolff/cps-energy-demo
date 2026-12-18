@@ -1,0 +1,627 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-html-360/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/en-html-360/live-snapshot.json (frozen 2026-12-17T17:18:50.874Z) — no live navigation; proto-full.png = stardust/replica/gates/en-html-360/baseline.png
+
+build red flags (advisory): 
+  • FLUSH-LEFT TEXT: <p> "Contact Us" sits at left -542px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 6777,
+  "textLen": 6120,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-stepsurvey-1024x408-en.jpeg",
+    "natural": "1024x408",
+    "rendered": "270x108",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "outagemaptile.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "assistance-image.png",
+    "natural": "414x228",
+    "rendered": "268x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSE-tile_REAP.jpg",
+    "natural": "414x228",
+    "rendered": "268x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSE-tile_Energy-Angels.jpg",
+    "natural": "414x228",
+    "rendered": "268x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Outage.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Ways%20to%20Pay.png",
+    "natural": "40x38",
+    "rendered": "40x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Supplier%20Information.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Construction%20and%20Renovation.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Careers.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-About%20Us.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Board%20Meetings.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Newsroom.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Call_811_ENG.jpg",
+    "natural": "1080x906",
+    "rendered": "260x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-Tile-Gas%20Safety.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Vision-2030-Pic-Tile-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-Tile-Green-Day-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Manage My Account",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You are currently logged in.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Welcome to CPS Energy!",
+    "color": "rgb(23, 52, 100)",
+    "fontSize": "36px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CPS Energy Services",
+    "color": "rgb(23, 52, 100)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "d-xl-none",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "text-white",
+    "width": 238,
+    "left": 61
+   },
+   {
+    "sel": "cmp-text",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "cmp-text",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "card-text",
+    "width": 220,
+    "left": 70
+   },
+   {
+    "sel": "card-text",
+    "width": 220,
+    "left": 70
+   },
+   {
+    "sel": "card-text",
+    "width": 220,
+    "left": 70
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 46
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 6777,
+  "textLen": 2564,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-stepsurvey-1024x408-en.jpeg",
+    "natural": "1024x408",
+    "rendered": "270x108",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "assistance-image.png",
+    "natural": "414x228",
+    "rendered": "268x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSE-tile_REAP.jpg",
+    "natural": "414x228",
+    "rendered": "268x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPSE-tile_Energy-Angels.jpg",
+    "natural": "414x228",
+    "rendered": "268x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Outage.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Ways%20to%20Pay.png",
+    "natural": "40x38",
+    "rendered": "40x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Supplier%20Information.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Construction%20and%20Renovation.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Careers.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-About%20Us.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Board%20Meetings.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Icon40x40-Newsroom.png",
+    "natural": "40x40",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Call_811_ENG.jpg",
+    "natural": "1080x906",
+    "rendered": "260x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-Tile-Gas%20Safety.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Vision-2030-Pic-Tile-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-Tile-Green-Day-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Manage My Account",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You are currently logged in.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Welcome to CPS Energy!",
+    "color": "rgb(23, 52, 100)",
+    "fontSize": "36px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CPS Energy Services",
+    "color": "rgb(23, 52, 100)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "header-pill",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "login-area",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "card-text",
+    "width": 220,
+    "left": 70
+   },
+   {
+    "sel": "card-text",
+    "width": 220,
+    "left": 70
+   },
+   {
+    "sel": "card-text",
+    "width": 220,
+    "left": 70
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 46
+   }
+  ]
+ }
+}

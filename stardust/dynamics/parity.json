@@ -1,0 +1,120 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics (rollout D2, hands-off)",
+    "writtenAt": "2026-12-17T21:40:00Z"
+  },
+  "method": "Search: the header forms submit to the source site search (as on the source; the new host index covers 7 pages and stays available for a later in-site search). Video: public YouTube embed. Other rows ship their interim tier as named owner decisions.",
+  "features": [
+    {
+      "id": "s-site-search",
+      "feature": "header site search",
+      "class": "S",
+      "pages": 7,
+      "disposition": "repoint-to-source",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "3 header search forms submit GET q to the source search page (whole-site corpus), as the source header does; header parity submit state compared on the published origin",
+      "environmentLimit": "source search backend is reCAPTCHA-gated (500 to the automated browser), so the results page itself is not replayed",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en",
+          "selector": "form[role=search][action$=\"/content/corporate/en/search.html\"] input[name=q]",
+          "min": 3
+        },
+        {
+          "type": "fetch-json",
+          "url": "/query-index.json",
+          "minRows": 7,
+          "expectKeys": [
+            "data",
+            "total"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-youtube",
+      "feature": "YouTube video (About Us intro)",
+      "class": "V",
+      "pages": 1,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "player iframe loads from youtube.com (click-to-play, as on the source)",
+      "checks": [
+        {
+          "type": "video-plays",
+          "path": "/en/about-us",
+          "iframeSelector": "iframe[src*='youtube']",
+          "playbackHost": "youtube\\.com"
+        }
+      ]
+    },
+    {
+      "id": "f-login",
+      "feature": "Manage My Account sign-in forms",
+      "class": "F",
+      "pages": 7,
+      "disposition": "rebuild-native",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "owner": "production sign-in endpoint on the new host; interim: the form posts to the source's existing endpoint",
+      "verifiedBy": "username + password fields present in the header",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/my-home",
+          "selector": "input#username, input[type=password]",
+          "min": 2
+        }
+      ]
+    },
+    {
+      "id": "a-delivery-api",
+      "feature": "Adobe Target offers (home)",
+      "class": "A",
+      "pages": 1,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "owner": "keep personalisation on the new host? interim: the captured default offer ships as content",
+      "checks": []
+    },
+    {
+      "id": "t-tags",
+      "feature": "tags and analytics",
+      "class": "T",
+      "pages": 7,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "owner": "which tags, property ids and analytics CNAME go live on the new host; interim: none loaded",
+      "checks": []
+    },
+    {
+      "id": "pages-clean",
+      "feature": "no script errors on delivered pages",
+      "class": "X",
+      "pages": 7,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "0 uncaught exceptions on 7 pages",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/en",
+            "/en/my-home",
+            "/en/my-business",
+            "/en/about-us",
+            "/en/work-with-us",
+            "/en/customer-support",
+            "/en/construction-and-renovation"
+          ]
+        }
+      ]
+    }
+  ]
+}

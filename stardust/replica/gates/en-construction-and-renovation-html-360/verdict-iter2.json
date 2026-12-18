@@ -1,0 +1,69 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/en-construction-and-renovation-html-360/diff-iter2.png",
+    "json": "stardust/replica/gates/en-construction-and-renovation-html-360/pixel-iter2.json",
+    "pct": 1.08,
+    "alignedPct": 0.28,
+    "alignedUsed": true,
+    "totalShift": 3,
+    "steps": [
+      {
+        "y": 2445,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2614,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2745,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-17T17:37:30.691Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-construction-and-renovation-html-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-construction-and-renovation-html-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-construction-and-renovation-html-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-construction-and-renovation-html-360/clip-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/en-construction-and-renovation-html-360/live-snapshot.json",
+    "capturedAt": "2026-12-17T17:37:24.867Z",
+    "contentHash": "sha256:d93aa5bf55a799338a691f6e2b44992bf138ed1a771a9009cda109419cfb0555"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-17T17:39:13.137Z"
+}

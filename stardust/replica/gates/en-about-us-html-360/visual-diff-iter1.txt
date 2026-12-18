@@ -1,0 +1,888 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-about-us-html-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/en-about-us-html-360/live-snapshot.json (frozen 2026-12-17T17:41:24.043Z) — no live navigation; proto-full.png = stardust/replica/gates/en-about-us-html-360/baseline.png
+
+build red flags (advisory): 
+  • FLUSH-LEFT TEXT: <p> "Contact Us" sits at left -542px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 10271,
+  "textLen": 7946,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vision2027-core-values-1200px.jpeg",
+    "natural": "1200x216",
+    "rendered": "300x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cityskyscrapers-700x600.jpeg",
+    "natural": "700x600",
+    "rendered": "300x257",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-factsheet-50x50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-companyfinancials-50x50.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_50X50_construction_and_renovation%20copy.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "award_50x50.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-outage-50x50.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-wayspay-50x50px.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-customerAssistance-50x50px.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-savingsprogram-50x50px.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-upcoming-events-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "crusgivingcommunityinvestment-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-environment-700x600px.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "PicTile-Vision-2030-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-SA-Skyline-Gen-Plan-700x600.png",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-tile-Knowledge-Is-Power-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-Tile-HORIZON2050-700X600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_seniorleadership-50x50.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_bot_50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_botmaterial_50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_CIC_50x50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "color": "rgb(0, 44, 115)",
+    "fontSize": "20px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "About us",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "48px",
+    "family": "Roboto",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our Mission",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Core Values",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What Not-For-Profit Means",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "By the Numbers",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Customer Support",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Community",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Energizing Progress",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Governance & Leadership",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Helpful links",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Manage My Account",
+    "left": -979
+   },
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "col-md-12",
+    "width": 427,
+    "left": -1001
+   },
+   {
+    "sel": "d-xl-none",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "duxp-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "cmp-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "heading-text-nohairline",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "cmp-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "heading-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "heading-text-nohairline",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "cmp-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "heading-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 31
+   },
+   {
+    "sel": "col-12",
+    "width": 262,
+    "left": 31
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 10270,
+  "textLen": 4181,
+  "images": [
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-dark-bg.svg",
+    "natural": "93x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vision2027-core-values-1200px.jpeg",
+    "natural": "1200x216",
+    "rendered": "300x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cityskyscrapers-700x600.jpeg",
+    "natural": "700x600",
+    "rendered": "300x257",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-factsheet-50x50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-companyfinancials-50x50.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_50X50_construction_and_renovation%20copy.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "award_50x50.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-outage-50x50.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-wayspay-50x50px.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-customerAssistance-50x50px.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-savingsprogram-50x50px.jpg",
+    "natural": "50x50",
+    "rendered": "70x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow-right.svg",
+    "natural": "21x20",
+    "rendered": "21x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-upcoming-events-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "crusgivingcommunityinvestment-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-environment-700x600px.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "PicTile-Vision-2030-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pic-tile-SA-Skyline-Gen-Plan-700x600.png",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-tile-Knowledge-Is-Power-700x600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Pic-Tile-HORIZON2050-700X600.jpg",
+    "natural": "700x600",
+    "rendered": "260x223",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_seniorleadership-50x50.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_bot_50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_botmaterial_50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_CIC_50x50px.png",
+    "natural": "50x50",
+    "rendered": "50x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CPS-Logo-light-bg.svg",
+    "natural": "94x32",
+    "rendered": "93x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Social-icon-fb.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Socialicon-X.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "25x18",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Insta.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkdin.svg",
+    "natural": "25x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "About us",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "48px",
+    "family": "Roboto",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our Mission",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Core Values",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What Not-For-Profit Means",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "By the Numbers",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Customer Support",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Community",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Energizing Progress",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Governance & Leadership",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "30px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Helpful links",
+    "color": "rgb(13, 29, 55)",
+    "fontSize": "24px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Contact Us",
+    "left": -542
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "header-pill",
+    "width": 427,
+    "left": -542
+   },
+   {
+    "sel": "about-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "about-intro",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sec-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "rich-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sec-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sec-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "rich-text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sec-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 31
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 31
+   },
+   {
+    "sel": "gray-tile",
+    "width": 262,
+    "left": 31
+   }
+  ]
+ }
+}

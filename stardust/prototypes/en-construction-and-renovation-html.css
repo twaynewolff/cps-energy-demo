@@ -1,0 +1,63 @@
+/* ==========================================================================
+   en-construction-and-renovation-html (card-hub archetype) — page-specific.
+   Shared chrome + modules (.gray-tile, .cols-3, .spacer-5) live in canon.css.
+   ========================================================================== */
+
+.row-rule { height: 2px; }
+.cr-page { display: block; }
+
+/* Hero banner: live span.btn-left (display:table) around an inline img —
+   natural width, shrinks to the column; the table line leaves a gap below. */
+.cr-hero { display: table; margin: 0 0 20px; }
+.cr-hero img { display: block; width: 100%; max-width: 1110px; height: auto; }
+
+/* Icon tiles: live .parsys-column .gray-tile (fixed 230px, Bootstrap col-12 gutters) */
+.cr-tiles .stepbox::after { content: ""; display: table; clear: both; }
+.cr-tiles .gray-tile {
+  float: left; height: 230px; min-height: 0;
+  padding: 10px 15px 7px; margin: 1px;
+  color: var(--colors-brand-blue-500); cursor: pointer;
+}
+.cr-tiles .gray-tile .lrg-btn { cursor: pointer; }
+.cr-tiles .gray-tile .h4 { margin: 5px 0 10px; }
+.cr-tiles .gray-tile .richtext p { margin: 0 0 10px; }
+.cr-tiles .step-footer a.gt-link {
+  padding-bottom: 5px; color: #0077c4; font-weight: bold; text-decoration: none;
+}
+
+/* Non-home header: Manage My Account login dropdown (desktop, hidden at rest as
+   live .header-options-login-dropdown.visually-hidden) and the mobile-only
+   MMA item in the off-canvas nav (live li.d-xl-none). */
+.header-mma-mobile { display: none; }
+@media (max-width: 1199.98px) { .cps-main-menu > .header-mma-mobile { display: block; } }
+.header-mma-mobile .cps-menu-heading-text {
+  margin: 21px 0 20px; font-family: var(--font-body); font-size: 20px; font-weight: 700; color: var(--colors-sapphire, #002c73);
+}
+.header-login-dropdown .login-btn, .header-mma-mobile .login-btn {
+  display: inline-block; width: 100%; margin: 10px 0; padding: 6px 12px;
+  font-family: inherit; font-size: 14px; font-weight: 400; line-height: 1.428571429; white-space: nowrap;
+  color: #fff; text-align: center; text-decoration: none; cursor: pointer;
+  background: #e57310; border: 0;
+}
+.header-login-dropdown .icon-go-white, .header-mma-mobile .icon-go-white {
+  display: inline-block; width: 24px; height: 24px; vertical-align: middle;
+  background: url("assets/content/dam/global/icons/icon-go-white.svg") no-repeat;
+}
+.header-login-dropdown .form-control, .header-mma-mobile .form-control {
+  display: block; width: 100%; height: 34px; padding: 6px 12px;
+  font-size: 14px; font-weight: 400; line-height: 1.428571429; color: #555;
+  background-color: #fff; background-clip: padding-box;
+  border: 1px solid #ccc; border-radius: 4px; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+  -webkit-appearance: none; appearance: none;
+  transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+.header-login-dropdown .form-control:focus, .header-mma-mobile .form-control:focus {
+  border-color: #66afe9; outline: 0; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 8px rgba(102, 175, 233, .6);
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-login-dropdown .form-control, .header-mma-mobile .form-control { transition: none; }
+}
+
+/* Interaction (observed live): tile link hover colour; MMA pill click moves
+   focus into the (visually hidden) login form. */
+.cr-tiles .step-footer a.gt-link:hover, .cr-tiles .step-footer a.gt-link:focus { color: var(--colors-black-pearl, #000f27); }

@@ -1,0 +1,69 @@
+/* ==========================================================================
+   en-my-business-html (tile-hub archetype) — page-specific sections only.
+   Shared chrome + modules live in canon.css.
+   ========================================================================== */
+
+/* Page head: thin rule under the mega-menu row ---------------------------- */
+.row-rule { height: 2px; }
+.content-main { width: 100%; }
+
+/* Title bar: navy h1 (live .heading-banner.title-h1) + dodger-blue strip --- */
+.heading-banner.title-h1 { padding: 30px; font-size: 36px; line-height: 45px; }
+.heading-banner.title-h3 { padding: 15px 30px; font-size: 24px; line-height: 30px; }
+.bg-dodger-blue { color: #fff; background-color: #025e9d; }
+.heading-rule { height: 18px; }
+
+/* Banner image (live adaptiveimage: rendition at natural size, capped) ---- */
+.banner-image { margin-bottom: 20px; }
+.banner-image img { display: block; max-width: 100%; height: auto; }
+
+/* Module: image tile (live heroimage .t2-banner) --------------------------
+   Navy h3 bar above; image fills the column; dodger-blue "Learn More"
+   button pinned 30px from the tile's bottom-right corner. */
+.image-tile { position: relative; }
+.image-tile img { display: block; width: 100%; height: auto; }
+.image-tile__link { position: absolute; right: 30px; bottom: 30px; }
+.btn-tile {
+  display: inline-block; margin: 10px 0; padding: 6px 12px;
+  font-family: var(--font-body); font-size: 14px; font-weight: 400; line-height: 20px;
+  color: #fff; text-align: center; text-decoration: none; white-space: nowrap; vertical-align: middle;
+  background-color: #025e9d; border: 0; border-radius: 3.75px;
+}
+.btn-tile:hover, .btn-tile:focus { color: #fff; text-decoration: none; }
+
+/* Module: link list (live listdynamic .childNav) — reusable ---------------
+   Orange title bar (p.h3), caret bullets rotated to point right,
+   14/18 sapphire links, 6px between items. */
+.link-list { margin-bottom: 30px; }
+.link-list__title { padding: 5px 10px; color: #fff; background-color: var(--colors-orange-500); }
+.link-list ul { padding-left: 0; list-style: none; }
+.link-list li { margin: 0 0 6px 22px; font-size: 14px; line-height: 18px; word-break: break-word; }
+.link-list .caret {
+  display: inline-block; width: 0; height: 0; margin: 0 10px 0 -22px; vertical-align: middle;
+  color: var(--colors-orange-500);
+  border-top: 4px solid; border-right: 4px solid transparent; border-left: 4px solid transparent;
+  transform: rotate(-90deg);
+}
+
+/* Manage My Account sign-in (non-home chrome; hidden at rest) -------------
+   Desktop: .header-login-dropdown (visually hidden until the MMA pill opens it).
+   Mobile: the off-canvas "Manage My Account" item (< 1200 only). */
+.cps-mobile-mma { display: none; }
+@media (max-width: 1199.98px) { .cps-main-menu > .cps-mobile-mma { display: block; } }
+.mma-btn .icon {
+  display: inline-block; width: 24px; height: 24px; vertical-align: middle;
+  background-image: url("assets/content/dam/global/icons/icon-go-white.svg");
+}
+.cps-mobile-mma .cps-menu-heading-text {
+  margin: 21px 0 20px; font-family: var(--font-body); font-size: 20px; font-weight: 700; color: var(--colors-sapphire);
+}
+.header-login-dropdown .form-control {
+  display: block; width: 100%; padding: 6px 12px; border: 1px solid #ccc; border-radius: 4px;
+  transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+.header-login-dropdown .form-control:focus {
+  border-color: #66afe9; outline: 0; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 8px rgba(102, 175, 233, .6);
+}
+
+/* Tile button hover (observed on live: opacity 1 → .8, no transition) */
+.btn-tile:hover { opacity: .8; }

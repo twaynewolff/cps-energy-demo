@@ -1,0 +1,154 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2415,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 10321,
+  "pct": 0.17,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/en-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2415,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.17,
+    "differingPixels": 10321,
+    "compared": {
+      "width": 2560,
+      "height": 2415,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2415,
+        "pct": 0.3,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.17,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--b58953e7--aemcoder.aem.live/en",
+    "key": {
+      "v": 3,
+      "build": "https://main--b58953e7--aemcoder.aem.live/en",
+      "source": "https://www.cpsenergy.com/en.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "6f8973ba14952e74",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "82533a253f38b6c7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "111afd2db2fe6597",
+      "shared code": "0421d64a2a8af665",
+      "block cps-card-teaser": "9dce3b75bfd51ac7",
+      "block home-hero": "93aed8ac9ba6a7d9",
+      "block icon-tile": "1c7bbe15a68c89ae"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 82,
+          "controls": 60,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-17T21:13:58.229Z"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.cpsenergy.com/en/about-us.html?linkvar=footerlink",
+  "width": 360,
+  "vh": 900,
+  "height": 10351,
+  "chunks": 12,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      10000,
+      300000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/en-about-us-html-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-17T17:41:24.043Z",
+    "contentHash": "sha256:d4d932a021bbffd18c8aef083a86fd6b472fb3c228ad97bd19eb1c7bd300e228"
+  },
+  "at": "2026-12-17T17:41:30.714Z"
+}
